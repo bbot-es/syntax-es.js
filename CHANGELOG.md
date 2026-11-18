@@ -5,7 +5,7 @@
 - Centralizada la interpretación antes alojada en pedidos: cardinales, fracciones
   exactas y conversiones con equivalencias aportadas por cada artículo.
 - Límites comerciales siguen en Alma; los alias incompatibles conservan la duda.
-- Primera candidata pública preparada para el canal `next`; publicación npm pendiente.
+- Primera candidata pública publicada en npm bajo el canal `next`.
 - Historial original recuperado, metadatos dirigidos a GitLab y 149 pruebas superadas.
 - Tarball verificado mediante instalación limpia, API principal y consola.
 

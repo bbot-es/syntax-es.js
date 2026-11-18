@@ -14,10 +14,10 @@ estructurada que tu aplicación puede consultar y explicar.
 [Corrector](#corrector-ortográfico) · [Numeral](#numeral-cantidades-por-frase) ·
 [Publicación en npm](PUBLICACION.md) · [Criterios y límites](CRITERIOS.md)
 
-> **Estado del proyecto.** Esta documentación corresponde a la candidata pública
-> `2.0.0-beta.1`, preparada y todavía no publicada. En npm, `latest` sigue siendo
-> `1.0.5` (comprobado el 18 de noviembre de 2026). Los ejemplos siguientes usan
-> el código de este directorio; no son instrucciones para la API antigua de npm.
+> **Estado del proyecto.** `2.0.0-beta.1` está publicada en npm bajo la etiqueta
+> `next`. Instálala con `npm install syntax-es.js@next`. La etiqueta `latest`
+> continúa en `1.0.5` hasta validar la edición estable (comprobado el 18 de
+> noviembre de 2026).
 
 ## Qué puedes hacer
 

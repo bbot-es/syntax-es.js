@@ -5,11 +5,10 @@
 [Volver al README](README.md) · [Cambios del laboratorio](CHANGELOG.md) ·
 [Criterios lingüísticos](CRITERIOS.md)
 
-Podemos continuar el proyecto sin la máquina anterior. Tenemos el paquete
-original identificado y una copia de trabajo con las mejoras. Lo pendiente es
-terminar la edición independiente, conservar su código en un repositorio propio
-y preparar la sesión de publicación en esta máquina. Ricardo confirma que es
-`softman65` y que conserva acceso a su cuenta.
+El proyecto continúa sin depender de la máquina anterior. El paquete original
+está identificado, el código se conserva en el proyecto privado de GitLab y la
+primera candidata con las mejoras se publicó en npm el 18/11/2026. Ricardo
+confirmó la cuenta `softman65` y activó 2FA para aprobar la publicación.
 
 ## 1. Punto de partida comprobado
 
@@ -18,10 +17,10 @@ y preparar la sesión de publicación en esta máquina. Ricardo confirma que es
 | Nombre en npm | `syntax-es.js` |
 | Versión pública marcada como `latest` | `1.0.5`, publicada el 05/12/2021 |
 | Mantenedor que figura en npm | `softman65` |
-| Cuenta del autor | Ricardo confirma ser `softman65` y conservar acceso; la sesión npm de publicación local se comprobará al publicar |
+| Cuenta del autor | `softman65`, sesión y permiso de publicación comprobados |
 | Repositorio anunciado por el paquete público | `https://github.com/Softman65/Syntax-es.js` |
-| Copia de trabajo | `2.0.0-beta.1`, pública y preparada para el canal `next` |
-| Publicación de las mejoras | Todavía no realizada |
+| Candidata pública | `2.0.0-beta.1`, publicada bajo el canal `next` |
+| Etiquetas npm | `next: 2.0.0-beta.1`; `latest: 1.0.5` |
 | Nuevo proyecto GitLab | Creado como proyecto privado `team-party/syntax-es.js` el 18/11/2026 |
 
 Los datos públicos proceden del [registro de npm](https://registry.npmjs.org/syntax-es.js).
@@ -31,9 +30,9 @@ la versión original se identifican en [UPSTREAM.json](UPSTREAM.json).
 
 **GitLab y npm son cuentas diferentes.** Conservaremos el código en el proyecto
 elegido y publicaremos sobre el mismo paquete npm con la cuenta `softman65`.
-El acceso confirmado por Ricardo permite continuar sin plantear una recuperación
-de cuenta. Al publicar se verificará la sesión npm de esta máquina y el permiso
-sobre el paquete; no se ha iniciado una sesión nueva durante esta documentación.
+El acceso confirmado por Ricardo permitió continuar sin recuperar la cuenta de
+GitHub. La sesión npm, la propiedad del paquete y el segundo factor quedaron
+comprobados durante la publicación.
 
 ## 2. Repositorio: no hace falta empezar por un fork
 
@@ -83,7 +82,8 @@ a la API actual ni debe presentarse como funcional.
 
 El cargador dejó de consultar `process.app` y la descripción del paquete es de
 uso general. El README presenta la integración empresarial como un ejemplo
-adicional. Queda completar la revisión de compatibilidad antes de publicar.
+adicional. La beta publicada permite completar la revisión de compatibilidad
+antes de promover una edición estable.
 
 ## 4. Documentación que acompañará la versión
 
@@ -106,8 +106,8 @@ de precisión con frases nuevas.
 
 El laboratorio ya cambia interfaces respecto de `1.0.5`. Por eso se propone
 una nueva versión mayor: **`2.0.0-beta.1` para pruebas y después `2.0.0`**.
-Es una propuesta, no una versión asignada ni publicada. Antes de fijarla se
-comprobarán las versiones ya existentes y la compatibilidad final. npm describe
+La beta ya está publicada; `2.0.0` se reservará para la edición estable después
+de comprobar compatibilidad y resultados. npm describe
 este criterio en su [guía de versionado](https://docs.npmjs.com/about-semantic-versioning/).
 
 La copia de trabajo ya incluye el cargador autónomo, el corrector opcional,
@@ -136,11 +136,12 @@ Comprobación realizada para `2.0.0-beta.1` el 18/11/2026: 149 pruebas superadas
 tarball generado con `npm pack` e instalación local en un consumidor vacío. Se
 verificaron el constructor sin BitBot, el numeral, el corrector, la sintaxis, las
 alternativas, las excepciones y la consola `syntax-es --version`. El consumidor
-instaló y devolvió la versión `2.0.0-beta.1`. No se publicó en el registro.
+instaló y devolvió la versión `2.0.0-beta.1`. Después se publicó mediante staging,
+aprobación 2FA y la etiqueta `next`.
 
 ## 6. Cuenta npm y publicación
 
-Cuando la distribución esté lista, el mantenedor iniciará sesión en su equipo:
+Para futuras publicaciones, el mantenedor iniciará sesión en su equipo:
 
 ```sh
 npm login
@@ -153,15 +154,16 @@ segundo factor se introducen en el flujo oficial de npm, no en el código ni en
 esta documentación. La publicación interactiva utilizará la autenticación
 requerida en ese momento; consultar [acceso con 2FA](https://docs.npmjs.com/accessing-npm-using-2fa/).
 
-Con la versión beta ya preparada, el flujo será:
+El flujo empleado para la beta fue:
 
 ```sh
-npm publish --dry-run
-npm publish --tag next
+npm publish --dry-run --tag next --access public
+npm stage publish --tag next --access public
+# revisión y aprobación 2FA de la versión staged
 ```
 
-Estos comandos son una guía futura: no se han ejecutado para publicar la beta.
-La etiqueta `next` permitirá probarla sin cambiar `latest`.
+La publicación se aprobó el 18/11/2026. La etiqueta `next` permite probarla sin
+cambiar `latest`.
 Tras validar la edición estable, se publicará su versión con la etiqueta
 `latest` y se conservará la etiqueta Git correspondiente. Las publicaciones
 usan números de versión nuevos; no se sustituye el contenido de `1.0.5`.
@@ -173,7 +175,7 @@ recuperación. Se puede valorar después de completar una publicación manual.
 
 ## 7. Instalar globalmente cuando esté publicada
 
-Para probar la futura beta, una vez exista la etiqueta:
+Para probar la beta publicada:
 
 ```sh
 npm install -g syntax-es.js@next
@@ -188,8 +190,7 @@ npm ls -g syntax-es.js --depth=0
 
 **Ahora mismo `@latest` instalaría `1.0.5`, no estas mejoras.** En Developed se
 usará el npm de la misma instalación de Node que ejecuta BitBot. El comando
-global de consola `syntax-es` está preparado en esta copia; estará disponible
-desde el registro npm cuando publiquemos esta edición.
+global de consola `syntax-es` está incluido en la edición publicada.
 
 Instalar globalmente tampoco convierte el paquete en una dependencia local de
 todos los proyectos. Una aplicación Node normal lo declarará con
@@ -201,7 +202,6 @@ describe el uso de `-g`.
 ## 8. Siguiente trabajo
 
 El corrector, el numeral, el cargador autónomo, el alias de entrada y la consola
-global están implementados. El historial de GitHub se ha recuperado y la rama
-`release/2.0.0-beta.1` está preparada localmente. Quedan subir la rama,
-comprobar el acceso npm y publicar `next`. La evaluación
-lingüística más amplia seguirá después de probar la beta.
+global están implementados. El historial de GitHub se recuperó, GitLab conserva
+las ramas `main` y `release/2.0.0-beta.1`, y npm publica la beta mediante `next`.
+La evaluación lingüística más amplia continúa durante las pruebas de la beta.
