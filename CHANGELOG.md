@@ -3,7 +3,7 @@
 - Primera edición estable de la nueva API independiente.
 - Promueve íntegramente `2.0.0-beta.1` después de superar las 149 pruebas y la
   instalación limpia del paquete; no introduce cambios funcionales adicionales.
-- Publicación preparada para el canal npm `latest`.
+- Publicada en npm mediante el canal `latest`.
 
 ## 2.0.0-beta.1 — 18-11-2026
 

@@ -7,8 +7,8 @@
 
 El proyecto continúa sin depender de la máquina anterior. El paquete original
 está identificado, el código se conserva en el proyecto privado de GitLab y la
-primera candidata con las mejoras se publicó en npm el 18/11/2026 y quedó
-validada para preparar `2.0.0` como edición estable. Ricardo confirmó la cuenta
+primera candidata con las mejoras se publicó en npm el 18/11/2026. Tras validarla,
+`2.0.0` se publicó como edición estable ese mismo día. Ricardo confirmó la cuenta
 `softman65` y activó 2FA para aprobar las publicaciones.
 
 ## 1. Punto de partida comprobado
@@ -16,12 +16,12 @@ validada para preparar `2.0.0` como edición estable. Ricardo confirmó la cuent
 | Elemento | Situación |
 | --- | --- |
 | Nombre en npm | `syntax-es.js` |
-| Versión estable preparada para `latest` | `2.0.0` |
+| Versión estable publicada como `latest` | `2.0.0` |
 | Mantenedor que figura en npm | `softman65` |
 | Cuenta del autor | `softman65`, sesión y permiso de publicación comprobados |
 | Repositorio anunciado por el paquete público | `https://github.com/Softman65/Syntax-es.js` |
 | Candidata pública | `2.0.0-beta.1`, publicada bajo el canal `next` |
-| Etiquetas npm previstas tras publicar | `next: 2.0.0-beta.1`; `latest: 2.0.0` |
+| Etiquetas npm | `next: 2.0.0-beta.1`; `latest: 2.0.0` |
 | Nuevo proyecto GitLab | Creado como proyecto privado `team-party/syntax-es.js` el 18/11/2026 |
 
 Los datos públicos proceden del [registro de npm](https://registry.npmjs.org/syntax-es.js).
@@ -138,6 +138,10 @@ verificaron el constructor sin BitBot, el numeral, el corrector, la sintaxis, la
 alternativas, las excepciones y la consola `syntax-es --version`. El consumidor
 instaló y devolvió la versión `2.0.0-beta.1`. Después se publicó mediante staging,
 aprobación 2FA y la etiqueta `next`.
+
+La misma distribución se verificó de nuevo como `2.0.0`, se instaló en un
+consumidor vacío y se publicó con aprobación 2FA bajo la etiqueta `latest` el
+18/11/2026.
 
 ## 6. Cuenta npm y publicación
 
