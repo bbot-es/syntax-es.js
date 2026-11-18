@@ -1,6 +1,6 @@
 {
   "name": "syntax-es.js",
-  "version": "2.0.0-beta.1",
+  "version": "2.0.0",
   "private": false,
   "description": "Numerales, corrección ortográfica, morfología, sintaxis parcial y relaciones léxicas del castellano",
   "author": "Ricardo Benitez",
@@ -60,6 +60,6 @@
   ],
   "publishConfig": {
     "access": "public",
-    "tag": "next"
+    "tag": "latest"
   }
 }

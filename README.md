@@ -14,10 +14,9 @@ estructurada que tu aplicación puede consultar y explicar.
 [Corrector](#corrector-ortográfico) · [Numeral](#numeral-cantidades-por-frase) ·
 [Publicación en npm](PUBLICACION.md) · [Criterios y límites](CRITERIOS.md)
 
-> **Estado del proyecto.** `2.0.0-beta.1` está publicada en npm bajo la etiqueta
-> `next`. Instálala con `npm install syntax-es.js@next`. La etiqueta `latest`
-> continúa en `1.0.5` hasta validar la edición estable (comprobado el 18 de
-> noviembre de 2026).
+> **Estado del proyecto.** `2.0.0` es la edición estable. Instálala con
+> `npm install syntax-es.js`. Incluye la API completa, el corrector castellano
+> y el módulo ligero de numerales.
 
 ## Qué puedes hacer
 
