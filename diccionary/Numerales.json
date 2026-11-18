@@ -1,5 +1,5 @@
 {
-  "litro" : 1000,
+  "litro": 1000,
   "media": 0.5,
   "medio": 0.5,
   "un": 1,
@@ -16,7 +16,6 @@
   "diez": 10,
   "once": 11,
   "doce": 12,
-
   "docena": 12,
   "docenas": 12,
   "docenica": 12,
@@ -27,7 +26,6 @@
   "docenitas": 12,
   "docenina": 12,
   "doceninas": 12,
-
   "trece": 13,
   "catorce": 14,
   "quince": 15,

@@ -1,0 +1,1016 @@
+{
+  "descripcion": "Correcciones explícitas y vocabulario común. Ampliable; no contiene acciones ni reglas de negocio.",
+  "lexico": [
+    {
+      "forma": "me",
+      "type": "pronombre",
+      "mode": "personal_atono",
+      "persona": 1,
+      "numero": "singular",
+      "reemplazar": true
+    },
+    {
+      "forma": "te",
+      "type": "pronombre",
+      "mode": "personal_atono",
+      "persona": 2,
+      "numero": "singular"
+    },
+    {
+      "forma": "se",
+      "type": "pronombre",
+      "mode": "personal_atono",
+      "persona": 3,
+      "numero": "invariable"
+    },
+    {
+      "forma": "nos",
+      "type": "pronombre",
+      "mode": "personal_atono",
+      "persona": 1,
+      "numero": "plural"
+    },
+    {
+      "forma": "os",
+      "type": "pronombre",
+      "mode": "personal_atono",
+      "persona": 2,
+      "numero": "plural"
+    },
+    {
+      "forma": "lo",
+      "type": "pronombre",
+      "mode": "personal_atono",
+      "persona": 3,
+      "numero": "singular"
+    },
+    {
+      "forma": "la",
+      "type": "pronombre",
+      "mode": "personal_atono",
+      "persona": 3,
+      "numero": "singular"
+    },
+    {
+      "forma": "los",
+      "type": "pronombre",
+      "mode": "personal_atono",
+      "persona": 3,
+      "numero": "plural"
+    },
+    {
+      "forma": "las",
+      "type": "pronombre",
+      "mode": "personal_atono",
+      "persona": 3,
+      "numero": "plural"
+    },
+    {
+      "forma": "le",
+      "type": "pronombre",
+      "mode": "personal_atono",
+      "persona": 3,
+      "numero": "singular"
+    },
+    {
+      "forma": "les",
+      "type": "pronombre",
+      "mode": "personal_atono",
+      "persona": 3,
+      "numero": "plural"
+    },
+    {
+      "forma": "mi",
+      "type": "determinante",
+      "mode": "posesivo",
+      "persona": 1,
+      "numero": "singular"
+    },
+    {
+      "forma": "mis",
+      "type": "determinante",
+      "mode": "posesivo",
+      "persona": 1,
+      "numero": "plural"
+    },
+    {
+      "forma": "tu",
+      "type": "determinante",
+      "mode": "posesivo",
+      "persona": 2,
+      "numero": "singular"
+    },
+    {
+      "forma": "tus",
+      "type": "determinante",
+      "mode": "posesivo",
+      "persona": 2,
+      "numero": "plural"
+    },
+    {
+      "forma": "su",
+      "type": "determinante",
+      "mode": "posesivo",
+      "persona": 3,
+      "numero": "singular"
+    },
+    {
+      "forma": "sus",
+      "type": "determinante",
+      "mode": "posesivo",
+      "persona": 3,
+      "numero": "plural"
+    },
+    {
+      "forma": "mí",
+      "type": "pronombre",
+      "mode": "personal_tonico"
+    },
+    {
+      "forma": "ti",
+      "type": "pronombre",
+      "mode": "personal_tonico"
+    },
+    {
+      "forma": "sí",
+      "type": "pronombre",
+      "mode": "personal_tonico"
+    },
+    {
+      "forma": "sí",
+      "type": "adverbio",
+      "mode": "afirmacion"
+    },
+    {
+      "forma": "qué",
+      "type": "pronombre",
+      "mode": "interrogativo"
+    },
+    {
+      "forma": "quién",
+      "type": "pronombre",
+      "mode": "interrogativo"
+    },
+    {
+      "forma": "quiénes",
+      "type": "pronombre",
+      "mode": "interrogativo"
+    },
+    {
+      "forma": "cuál",
+      "type": "pronombre",
+      "mode": "interrogativo"
+    },
+    {
+      "forma": "cuáles",
+      "type": "pronombre",
+      "mode": "interrogativo"
+    },
+    {
+      "forma": "cuándo",
+      "type": "adverbio",
+      "mode": "interrogativo"
+    },
+    {
+      "forma": "dónde",
+      "type": "adverbio",
+      "mode": "interrogativo"
+    },
+    {
+      "forma": "cómo",
+      "type": "adverbio",
+      "mode": "interrogativo"
+    },
+    {
+      "forma": "hola",
+      "type": "interjeccion"
+    },
+    {
+      "forma": "adiós",
+      "type": "interjeccion"
+    },
+    {
+      "forma": "cita",
+      "type": "sustantivo",
+      "lema": "cita",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "citas",
+      "type": "sustantivo",
+      "lema": "cita",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "reserva",
+      "type": "sustantivo",
+      "lema": "reserva",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "reservas",
+      "type": "sustantivo",
+      "lema": "reserva",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "lista",
+      "type": "sustantivo",
+      "lema": "lista",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "listas",
+      "type": "sustantivo",
+      "lema": "lista",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "servicio",
+      "type": "sustantivo",
+      "lema": "servicio",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "servicios",
+      "type": "sustantivo",
+      "lema": "servicio",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "producto",
+      "type": "sustantivo",
+      "lema": "producto",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "productos",
+      "type": "sustantivo",
+      "lema": "producto",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "cliente",
+      "type": "sustantivo",
+      "lema": "cliente",
+      "genero": "comun",
+      "numero": "singular"
+    },
+    {
+      "forma": "clientes",
+      "type": "sustantivo",
+      "lema": "cliente",
+      "genero": "comun",
+      "numero": "plural"
+    },
+    {
+      "forma": "hora",
+      "type": "sustantivo",
+      "lema": "hora",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "horas",
+      "type": "sustantivo",
+      "lema": "hora",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "minuto",
+      "type": "sustantivo",
+      "lema": "minuto",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "minutos",
+      "type": "sustantivo",
+      "lema": "minuto",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "día",
+      "type": "sustantivo",
+      "lema": "día",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "días",
+      "type": "sustantivo",
+      "lema": "día",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "semana",
+      "type": "sustantivo",
+      "lema": "semana",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "semanas",
+      "type": "sustantivo",
+      "lema": "semana",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "mes",
+      "type": "sustantivo",
+      "lema": "mes",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "meses",
+      "type": "sustantivo",
+      "lema": "mes",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "año",
+      "type": "sustantivo",
+      "lema": "año",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "años",
+      "type": "sustantivo",
+      "lema": "año",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "fecha",
+      "type": "sustantivo",
+      "lema": "fecha",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "fechas",
+      "type": "sustantivo",
+      "lema": "fecha",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "tarde",
+      "type": "sustantivo",
+      "lema": "tarde",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "tardes",
+      "type": "sustantivo",
+      "lema": "tarde",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "mañana",
+      "type": "sustantivo",
+      "lema": "mañana",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "mañanas",
+      "type": "sustantivo",
+      "lema": "mañana",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "horario",
+      "type": "sustantivo",
+      "lema": "horario",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "horarios",
+      "type": "sustantivo",
+      "lema": "horario",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "nombre",
+      "type": "sustantivo",
+      "lema": "nombre",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "nombres",
+      "type": "sustantivo",
+      "lema": "nombre",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "número",
+      "type": "sustantivo",
+      "lema": "número",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "números",
+      "type": "sustantivo",
+      "lema": "número",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "persona",
+      "type": "sustantivo",
+      "lema": "persona",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "personas",
+      "type": "sustantivo",
+      "lema": "persona",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "información",
+      "type": "sustantivo",
+      "lema": "información",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "informaciones",
+      "type": "sustantivo",
+      "lema": "información",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "hay",
+      "type": "verbo",
+      "lema": "haber",
+      "mode": "indicativo",
+      "tiempo": "Presente",
+      "persona": 3,
+      "numero": "singular"
+    },
+    {
+      "forma": "lunes",
+      "type": "sustantivo",
+      "lema": "lunes",
+      "numero": "singular",
+      "genero": "masculino"
+    },
+    {
+      "forma": "martes",
+      "type": "sustantivo",
+      "lema": "martes",
+      "numero": "singular",
+      "genero": "masculino"
+    },
+    {
+      "forma": "miércoles",
+      "type": "sustantivo",
+      "lema": "miércoles",
+      "numero": "singular",
+      "genero": "masculino"
+    },
+    {
+      "forma": "jueves",
+      "type": "sustantivo",
+      "lema": "jueves",
+      "numero": "singular",
+      "genero": "masculino"
+    },
+    {
+      "forma": "viernes",
+      "type": "sustantivo",
+      "lema": "viernes",
+      "numero": "singular",
+      "genero": "masculino"
+    },
+    {
+      "forma": "sábado",
+      "type": "sustantivo",
+      "lema": "sábado",
+      "numero": "singular",
+      "genero": "masculino"
+    },
+    {
+      "forma": "domingo",
+      "type": "sustantivo",
+      "lema": "domingo",
+      "numero": "singular",
+      "genero": "masculino"
+    },
+    {
+      "forma": "sesión",
+      "lema": "sesión",
+      "type": "sustantivo",
+      "numero": "singular",
+      "genero": "femenino"
+    },
+    {
+      "forma": "sesiones",
+      "lema": "sesión",
+      "type": "sustantivo",
+      "numero": "plural",
+      "genero": "femenino"
+    },
+    {
+      "forma": "actividad",
+      "lema": "actividad",
+      "type": "sustantivo",
+      "numero": "singular",
+      "genero": "femenino"
+    },
+    {
+      "forma": "actividades",
+      "lema": "actividad",
+      "type": "sustantivo",
+      "numero": "plural",
+      "genero": "femenino"
+    },
+    {
+      "forma": "pedido",
+      "lema": "pedido",
+      "type": "sustantivo",
+      "numero": "singular",
+      "genero": "masculino"
+    },
+    {
+      "forma": "pedidos",
+      "lema": "pedido",
+      "type": "sustantivo",
+      "numero": "plural",
+      "genero": "masculino"
+    },
+    {
+      "forma": "ubicación",
+      "lema": "ubicación",
+      "type": "sustantivo",
+      "numero": "singular",
+      "genero": "femenino"
+    },
+    {
+      "forma": "ubicaciones",
+      "lema": "ubicación",
+      "type": "sustantivo",
+      "numero": "plural",
+      "genero": "femenino"
+    },
+    {
+      "forma": "clienta",
+      "type": "sustantivo",
+      "lema": "clienta",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "clientas",
+      "type": "sustantivo",
+      "lema": "clienta",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "niño",
+      "type": "sustantivo",
+      "lema": "niño",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "niños",
+      "type": "sustantivo",
+      "lema": "niño",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "niña",
+      "type": "sustantivo",
+      "lema": "niña",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "niñas",
+      "type": "sustantivo",
+      "lema": "niña",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "monitor",
+      "type": "sustantivo",
+      "lema": "monitor",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "monitores",
+      "type": "sustantivo",
+      "lema": "monitor",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "monitora",
+      "type": "sustantivo",
+      "lema": "monitora",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "monitoras",
+      "type": "sustantivo",
+      "lema": "monitora",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "gimnasio",
+      "type": "sustantivo",
+      "lema": "gimnasio",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "gimnasios",
+      "type": "sustantivo",
+      "lema": "gimnasio",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "libro",
+      "type": "sustantivo",
+      "lema": "libro",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "libros",
+      "type": "sustantivo",
+      "lema": "libro",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "carta",
+      "type": "sustantivo",
+      "lema": "carta",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "cartas",
+      "type": "sustantivo",
+      "lema": "carta",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "casa",
+      "type": "sustantivo",
+      "lema": "casa",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "casas",
+      "type": "sustantivo",
+      "lema": "casa",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "oficina",
+      "type": "sustantivo",
+      "lema": "oficina",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "oficinas",
+      "type": "sustantivo",
+      "lema": "oficina",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "tienda",
+      "type": "sustantivo",
+      "lema": "tienda",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "tiendas",
+      "type": "sustantivo",
+      "lema": "tienda",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "parque",
+      "type": "sustantivo",
+      "lema": "parque",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "parques",
+      "type": "sustantivo",
+      "lema": "parque",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "al",
+      "type": "preposicion",
+      "contraccion": [
+        "a",
+        "el"
+      ]
+    },
+    {
+      "forma": "del",
+      "type": "preposicion",
+      "contraccion": [
+        "de",
+        "el"
+      ]
+    },
+    {
+      "forma": "que",
+      "type": "pronombre",
+      "mode": "relativo",
+      "numero": "invariable"
+    },
+    {
+      "forma": "quien",
+      "type": "pronombre",
+      "mode": "relativo",
+      "numero": "invariable"
+    },
+    {
+      "forma": "quienes",
+      "type": "pronombre",
+      "mode": "relativo",
+      "numero": "plural"
+    },
+    {
+      "forma": "pues",
+      "type": "conjuncion",
+      "mode": "subordinante"
+    },
+    {
+      "forma": "cuando",
+      "type": "conjuncion",
+      "mode": "subordinante"
+    },
+    {
+      "forma": "mientras",
+      "type": "conjuncion",
+      "mode": "subordinante"
+    },
+    {
+      "forma": "cuyo",
+      "type": "determinante",
+      "mode": "relativo",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "cuya",
+      "type": "determinante",
+      "mode": "relativo",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "cuyos",
+      "type": "determinante",
+      "mode": "relativo",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "cuyas",
+      "type": "determinante",
+      "mode": "relativo",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "durante",
+      "type": "preposicion"
+    },
+    {
+      "forma": "todo",
+      "type": "determinante",
+      "mode": "cuantificador",
+      "lema": "todo",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "toda",
+      "type": "determinante",
+      "mode": "cuantificador",
+      "lema": "todo",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "todos",
+      "type": "determinante",
+      "mode": "cuantificador",
+      "lema": "todo",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "todas",
+      "type": "determinante",
+      "mode": "cuantificador",
+      "lema": "todo",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "tanto",
+      "type": "determinante",
+      "mode": "cuantificador",
+      "lema": "tanto",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "tanta",
+      "type": "determinante",
+      "mode": "cuantificador",
+      "lema": "tanto",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "tantos",
+      "type": "determinante",
+      "mode": "cuantificador",
+      "lema": "tanto",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "tantas",
+      "type": "determinante",
+      "mode": "cuantificador",
+      "lema": "tanto",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "mismo",
+      "type": "determinante",
+      "mode": "cuantificador",
+      "lema": "mismo",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "misma",
+      "type": "determinante",
+      "mode": "cuantificador",
+      "lema": "mismo",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "mismos",
+      "type": "determinante",
+      "mode": "cuantificador",
+      "lema": "mismo",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "mismas",
+      "type": "determinante",
+      "mode": "cuantificador",
+      "lema": "mismo",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "esa",
+      "type": "determinante",
+      "mode": "demostrativo",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "ese",
+      "type": "determinante",
+      "mode": "demostrativo",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "esas",
+      "type": "determinante",
+      "mode": "demostrativo",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "esos",
+      "type": "determinante",
+      "mode": "demostrativo",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "esta",
+      "type": "determinante",
+      "mode": "demostrativo",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "este",
+      "type": "determinante",
+      "mode": "demostrativo",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "estas",
+      "type": "determinante",
+      "mode": "demostrativo",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "estos",
+      "type": "determinante",
+      "mode": "demostrativo",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "forma": "aquella",
+      "type": "determinante",
+      "mode": "demostrativo",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "forma": "aquel",
+      "type": "determinante",
+      "mode": "demostrativo",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "forma": "aquellas",
+      "type": "determinante",
+      "mode": "demostrativo",
+      "genero": "femenino",
+      "numero": "plural"
+    },
+    {
+      "forma": "aquellos",
+      "type": "determinante",
+      "mode": "demostrativo",
+      "genero": "masculino",
+      "numero": "plural"
+    }
+  ]
+}

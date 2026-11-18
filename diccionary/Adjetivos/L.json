@@ -1,127 +1,502 @@
 [
-  [ "juveniles", "AQ0CP0" ],
-  [ "laboral", "AQ0CS0" ],
-  [ "laborales", "AQ0CP0" ],
-  [ "lacustre", "AQ0CS0" ],
-  [ "lacustres", "AQ0CP0" ],
-  [ "lamentable", "AQ0CS0" ],
-  [ "lamentables", "AQ0CP0" ],
-  [ "larga", "AQ0FS0" ],
-  [ "largas", "AQ0FP0" ],
-  [ "largo", "AQ0MS0" ],
-  [ "largos", "AQ0MP0" ],
-  [ "latente", "AQ0CS0" ],
-  [ "latentes", "AQ0CP0" ],
-  [ "lateral", "AQ0CS0" ],
-  [ "laterales", "AQ0CP0" ],
-  [ "latina", "AQ0FS0" ],
-  [ "latinas", "AQ0FP0" ],
-  [ "latino", "AQ0MS0" ],
-  [ "latinos", "AQ0MP0" ],
-  [ "legal", "AQ0CS0" ],
-  [ "legales", "AQ0CP0" ],
-  [ "legítima", "AQ0FS0" ],
-  [ "legítimas", "AQ0FP0" ],
-  [ "legítimo", "AQ0MS0" ],
-  [ "legítimos", "AQ0MP0" ],
-  [ "lejana", "AQ0FS0" ],
-  [ "lejanas", "AQ0FP0" ],
-  [ "lejano", "AQ0MS0" ],
-  [ "lejanos", "AQ0MP0" ],
-  [ "lenta", "AQ0FS0" ],
-  [ "lentas", "AQ0FP0" ],
-  [ "lento", "AQ0MS0" ],
-  [ "lentos", "AQ0MP0" ],
-  [ "lesbiana", "AQ0FS0" ],
-  [ "lesbianas", "AQ0FP0" ],
-  [ "lesbiano", "AQ0MS0" ],
-  [ "lesbianos", "AQ0MP0" ],
-  [ "leve", "AQ0CS0" ],
-  [ "leves", "AQ0CP0" ],
-  [ "léxica", "AQ0FS0" ],
-  [ "léxicas", "AQ0FP0" ],
-  [ "léxico", "AQ0MS0" ],
-  [ "lexicográfica", "AQ0FS0" ],
-  [ "lexicográficas", "AQ0FP0" ],
-  [ "lexicográfico", "AQ0MS0" ],
-  [ "lexicográficos", "AQ0MP0" ],
-  [ "léxicos", "AQ0MP0" ],
-  [ "liberal", "AQ0CS0" ],
-  [ "liberales", "AQ0CP0" ],
-  [ "libre", "AQ0CS0" ],
-  [ "libres", "AQ0CP0" ],
-  [ "lícita", "AQ0FS0" ],
-  [ "lícitas", "AQ0FP0" ],
-  [ "lícito", "AQ0MS0" ],
-  [ "lícitos", "AQ0MP0" ],
-  [ "ligera", "AQ0FS0" ],
-  [ "ligeras", "AQ0FP0" ],
-  [ "ligero", "AQ0MS0" ],
-  [ "ligeros", "AQ0MP0" ],
-  [ "limpia", "AQ0FS0" ],
-  [ "limpias", "AQ0FP0" ],
-  [ "limpio", "AQ0MS0" ],
-  [ "limpios", "AQ0MP0" ],
-  [ "linda", "AQ0FS0" ],
-  [ "lindas", "AQ0FP0" ],
-  [ "lindo", "AQ0MS0" ],
-  [ "lindos", "AQ0MP0" ],
-  [ "lingüística", "AQ0FS0" ],
-  [ "lingüísticas", "AQ0FP0" ],
-  [ "lingüístico", "AQ0MS0" ],
-  [ "lingüísticos", "AQ0MP0" ],
-  [ "líquida", "AQ0FS0" ],
-  [ "líquidas", "AQ0FP0" ],
-  [ "líquido", "AQ0MS0" ],
-  [ "líquidos", "AQ0MP0" ],
-  [ "lisa", "AQ0FS0" ],
-  [ "lisas", "AQ0FP0" ],
-  [ "liso", "AQ0MS0" ],
-  [ "lisos", "AQ0MP0" ],
-  [ "lista", "AQ0FS0" ],
-  [ "listas", "AQ0FP0" ],
-  [ "listo", "AQ0MS0" ],
-  [ "listos", "AQ0MP0" ],
-  [ "literaria", "AQ0FS0" ],
-  [ "literarias", "AQ0FP0" ],
-  [ "literario", "AQ0MS0" ],
-  [ "literarios", "AQ0MP0" ],
-  [ "litúrgica", "AQ0FS0" ],
-  [ "litúrgicas", "AQ0FP0" ],
-  [ "litúrgico", "AQ0MS0" ],
-  [ "litúrgicos", "AQ0MP0" ],
-  [ "llamativa", "AQ0FS0" ],
-  [ "llamativas", "AQ0FP0" ],
-  [ "llamativo", "AQ0MS0" ],
-  [ "llamativos", "AQ0MP0" ],
-  [ "llana", "AQ0FS0" ],
-  [ "llanas", "AQ0FP0" ],
-  [ "llano", "AQ0MS0" ],
-  [ "llanos", "AQ0MP0" ],
-  [ "llena", "AQ0FS0" ],
-  [ "llenas", "AQ0FP0" ],
-  [ "lleno", "AQ0MS0" ],
-  [ "llenos", "AQ0MP0" ],
-  [ "lluviosa", "AQ0FS0" ],
-  [ "lluviosas", "AQ0FP0" ],
-  [ "lluvioso", "AQ0MS0" ],
-  [ "lluviosos", "AQ0MP0" ],
-  [ "loca", "AQ0FS0" ],
-  [ "local", "AQ0CS0" ],
-  [ "locales", "AQ0CP0" ],
-  [ "locas", "AQ0FP0" ],
-  [ "loco", "AQ0MS0" ],
-  [ "locos", "AQ0MP0" ],
-  [ "lógica", "AQ0FS0" ],
-  [ "lógicas", "AQ0FP0" ],
-  [ "lógico", "AQ0MS0" ],
-  [ "lógicos", "AQ0MP0" ],
-  [ "lujosa", "AQ0FS0" ],
-  [ "lujosas", "AQ0FP0" ],
-  [ "lujoso", "AQ0MS0" ],
-  [ "lujosos", "AQ0MP0" ],
-  [ "luminosa", "AQ0FS0" ],
-  [ "luminosas", "AQ0FP0" ],
-  [ "luminoso", "AQ0MS0" ],
-  [ "luminosos", "AQ0MP0" ]
+  [
+    "juveniles",
+    "AQ0CP0"
+  ],
+  [
+    "laboral",
+    "AQ0CS0"
+  ],
+  [
+    "laborales",
+    "AQ0CP0"
+  ],
+  [
+    "lacustre",
+    "AQ0CS0"
+  ],
+  [
+    "lacustres",
+    "AQ0CP0"
+  ],
+  [
+    "lamentable",
+    "AQ0CS0"
+  ],
+  [
+    "lamentables",
+    "AQ0CP0"
+  ],
+  [
+    "larga",
+    "AQ0FS0"
+  ],
+  [
+    "largas",
+    "AQ0FP0"
+  ],
+  [
+    "largo",
+    "AQ0MS0"
+  ],
+  [
+    "largos",
+    "AQ0MP0"
+  ],
+  [
+    "latente",
+    "AQ0CS0"
+  ],
+  [
+    "latentes",
+    "AQ0CP0"
+  ],
+  [
+    "lateral",
+    "AQ0CS0"
+  ],
+  [
+    "laterales",
+    "AQ0CP0"
+  ],
+  [
+    "latina",
+    "AQ0FS0"
+  ],
+  [
+    "latinas",
+    "AQ0FP0"
+  ],
+  [
+    "latino",
+    "AQ0MS0"
+  ],
+  [
+    "latinos",
+    "AQ0MP0"
+  ],
+  [
+    "legal",
+    "AQ0CS0"
+  ],
+  [
+    "legales",
+    "AQ0CP0"
+  ],
+  [
+    "legÃ­tima",
+    "AQ0FS0"
+  ],
+  [
+    "legÃ­timas",
+    "AQ0FP0"
+  ],
+  [
+    "legÃ­timo",
+    "AQ0MS0"
+  ],
+  [
+    "legÃ­timos",
+    "AQ0MP0"
+  ],
+  [
+    "lejana",
+    "AQ0FS0"
+  ],
+  [
+    "lejanas",
+    "AQ0FP0"
+  ],
+  [
+    "lejano",
+    "AQ0MS0"
+  ],
+  [
+    "lejanos",
+    "AQ0MP0"
+  ],
+  [
+    "lenta",
+    "AQ0FS0"
+  ],
+  [
+    "lentas",
+    "AQ0FP0"
+  ],
+  [
+    "lento",
+    "AQ0MS0"
+  ],
+  [
+    "lentos",
+    "AQ0MP0"
+  ],
+  [
+    "lesbiana",
+    "AQ0FS0"
+  ],
+  [
+    "lesbianas",
+    "AQ0FP0"
+  ],
+  [
+    "lesbiano",
+    "AQ0MS0"
+  ],
+  [
+    "lesbianos",
+    "AQ0MP0"
+  ],
+  [
+    "leve",
+    "AQ0CS0"
+  ],
+  [
+    "leves",
+    "AQ0CP0"
+  ],
+  [
+    "lÃ©xica",
+    "AQ0FS0"
+  ],
+  [
+    "lÃ©xicas",
+    "AQ0FP0"
+  ],
+  [
+    "lÃ©xico",
+    "AQ0MS0"
+  ],
+  [
+    "lexicogrÃ¡fica",
+    "AQ0FS0"
+  ],
+  [
+    "lexicogrÃ¡ficas",
+    "AQ0FP0"
+  ],
+  [
+    "lexicogrÃ¡fico",
+    "AQ0MS0"
+  ],
+  [
+    "lexicogrÃ¡ficos",
+    "AQ0MP0"
+  ],
+  [
+    "lÃ©xicos",
+    "AQ0MP0"
+  ],
+  [
+    "liberal",
+    "AQ0CS0"
+  ],
+  [
+    "liberales",
+    "AQ0CP0"
+  ],
+  [
+    "libre",
+    "AQ0CS0"
+  ],
+  [
+    "libres",
+    "AQ0CP0"
+  ],
+  [
+    "lÃ­cita",
+    "AQ0FS0"
+  ],
+  [
+    "lÃ­citas",
+    "AQ0FP0"
+  ],
+  [
+    "lÃ­cito",
+    "AQ0MS0"
+  ],
+  [
+    "lÃ­citos",
+    "AQ0MP0"
+  ],
+  [
+    "ligera",
+    "AQ0FS0"
+  ],
+  [
+    "ligeras",
+    "AQ0FP0"
+  ],
+  [
+    "ligero",
+    "AQ0MS0"
+  ],
+  [
+    "ligeros",
+    "AQ0MP0"
+  ],
+  [
+    "limpia",
+    "AQ0FS0"
+  ],
+  [
+    "limpias",
+    "AQ0FP0"
+  ],
+  [
+    "limpio",
+    "AQ0MS0"
+  ],
+  [
+    "limpios",
+    "AQ0MP0"
+  ],
+  [
+    "linda",
+    "AQ0FS0"
+  ],
+  [
+    "lindas",
+    "AQ0FP0"
+  ],
+  [
+    "lindo",
+    "AQ0MS0"
+  ],
+  [
+    "lindos",
+    "AQ0MP0"
+  ],
+  [
+    "lingÃ¼Ã­stica",
+    "AQ0FS0"
+  ],
+  [
+    "lingÃ¼Ã­sticas",
+    "AQ0FP0"
+  ],
+  [
+    "lingÃ¼Ã­stico",
+    "AQ0MS0"
+  ],
+  [
+    "lingÃ¼Ã­sticos",
+    "AQ0MP0"
+  ],
+  [
+    "lÃ­quida",
+    "AQ0FS0"
+  ],
+  [
+    "lÃ­quidas",
+    "AQ0FP0"
+  ],
+  [
+    "lÃ­quido",
+    "AQ0MS0"
+  ],
+  [
+    "lÃ­quidos",
+    "AQ0MP0"
+  ],
+  [
+    "lisa",
+    "AQ0FS0"
+  ],
+  [
+    "lisas",
+    "AQ0FP0"
+  ],
+  [
+    "liso",
+    "AQ0MS0"
+  ],
+  [
+    "lisos",
+    "AQ0MP0"
+  ],
+  [
+    "lista",
+    "AQ0FS0"
+  ],
+  [
+    "listas",
+    "AQ0FP0"
+  ],
+  [
+    "listo",
+    "AQ0MS0"
+  ],
+  [
+    "listos",
+    "AQ0MP0"
+  ],
+  [
+    "literaria",
+    "AQ0FS0"
+  ],
+  [
+    "literarias",
+    "AQ0FP0"
+  ],
+  [
+    "literario",
+    "AQ0MS0"
+  ],
+  [
+    "literarios",
+    "AQ0MP0"
+  ],
+  [
+    "litÃºrgica",
+    "AQ0FS0"
+  ],
+  [
+    "litÃºrgicas",
+    "AQ0FP0"
+  ],
+  [
+    "litÃºrgico",
+    "AQ0MS0"
+  ],
+  [
+    "litÃºrgicos",
+    "AQ0MP0"
+  ],
+  [
+    "llamativa",
+    "AQ0FS0"
+  ],
+  [
+    "llamativas",
+    "AQ0FP0"
+  ],
+  [
+    "llamativo",
+    "AQ0MS0"
+  ],
+  [
+    "llamativos",
+    "AQ0MP0"
+  ],
+  [
+    "llana",
+    "AQ0FS0"
+  ],
+  [
+    "llanas",
+    "AQ0FP0"
+  ],
+  [
+    "llano",
+    "AQ0MS0"
+  ],
+  [
+    "llanos",
+    "AQ0MP0"
+  ],
+  [
+    "llena",
+    "AQ0FS0"
+  ],
+  [
+    "llenas",
+    "AQ0FP0"
+  ],
+  [
+    "lleno",
+    "AQ0MS0"
+  ],
+  [
+    "llenos",
+    "AQ0MP0"
+  ],
+  [
+    "lluviosa",
+    "AQ0FS0"
+  ],
+  [
+    "lluviosas",
+    "AQ0FP0"
+  ],
+  [
+    "lluvioso",
+    "AQ0MS0"
+  ],
+  [
+    "lluviosos",
+    "AQ0MP0"
+  ],
+  [
+    "loca",
+    "AQ0FS0"
+  ],
+  [
+    "local",
+    "AQ0CS0"
+  ],
+  [
+    "locales",
+    "AQ0CP0"
+  ],
+  [
+    "locas",
+    "AQ0FP0"
+  ],
+  [
+    "loco",
+    "AQ0MS0"
+  ],
+  [
+    "locos",
+    "AQ0MP0"
+  ],
+  [
+    "lÃ³gica",
+    "AQ0FS0"
+  ],
+  [
+    "lÃ³gicas",
+    "AQ0FP0"
+  ],
+  [
+    "lÃ³gico",
+    "AQ0MS0"
+  ],
+  [
+    "lÃ³gicos",
+    "AQ0MP0"
+  ],
+  [
+    "lujosa",
+    "AQ0FS0"
+  ],
+  [
+    "lujosas",
+    "AQ0FP0"
+  ],
+  [
+    "lujoso",
+    "AQ0MS0"
+  ],
+  [
+    "lujosos",
+    "AQ0MP0"
+  ],
+  [
+    "luminosa",
+    "AQ0FS0"
+  ],
+  [
+    "luminosas",
+    "AQ0FP0"
+  ],
+  [
+    "luminoso",
+    "AQ0MS0"
+  ],
+  [
+    "luminosos",
+    "AQ0MP0"
+  ]
 ]

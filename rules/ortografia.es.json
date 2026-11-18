@@ -1,0 +1,8 @@
+{
+  "maxCache": 512,
+  "maxExcepciones": 256,
+  "maxLongitudPalabra": 24,
+  "minLongitudPalabra": 4,
+  "maxPalabrasDesconocidas": 8,
+  "maxAlternativas": 5
+}

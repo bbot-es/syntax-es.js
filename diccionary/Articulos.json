@@ -1,7 +1,15 @@
 {
   "rule": {
-    "determinado": { "genero": { "numero": "" } },
-    "indeterminado": { "genero": { "numero": "" } }
+    "determinado": {
+      "genero": {
+        "numero": ""
+      }
+    },
+    "indeterminado": {
+      "genero": {
+        "numero": ""
+      }
+    }
   },
   "determinado": {
     "masculino": {
@@ -13,7 +21,7 @@
       "plural": "las"
     },
     "neutro": {
-      "singular":  "lo" 
+      "singular": "lo"
     }
   },
   "indeterminado": {
@@ -25,6 +33,5 @@
       "singular": "una",
       "plural": "unas"
     }
-
   }
 }

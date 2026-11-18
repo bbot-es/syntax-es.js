@@ -1,204 +1,810 @@
 [
-  [ "objetiva", "AQ0FS0" ],
-  [ "objetivas", "AQ0FP0" ],
-  [ "objetivo", "AQ0MS0" ],
-  [ "objetivos", "AQ0MP0" ],
-  [ "obligatoria", "AQ0FS0" ],
-  [ "obligatorias", "AQ0FP0" ],
-  [ "obligatorio", "AQ0MS0" ],
-  [ "obligatorios", "AQ0MP0" ],
-  [ "obrera", "AQ0FS0" ],
-  [ "obreras", "AQ0FP0" ],
-  [ "obrero", "AQ0MS0" ],
-  [ "obreros", "AQ0MP0" ],
-  [ "observable", "AQ0CS0" ],
-  [ "observables", "AQ0CP0" ],
-  [ "obvia", "AQ0FS0" ],
-  [ "obvias", "AQ0FP0" ],
-  [ "obvio", "AQ0MS0" ],
-  [ "obvios", "AQ0MP0" ],
-  [ "occidental", "AQ0CS0" ],
-  [ "occidentales", "AQ0CP0" ],
-  [ "oce·nica", "AQ0FS0" ],
-  [ "oce·nicas", "AQ0FP0" ],
-  [ "oce·nico", "AQ0MS0" ],
-  [ "oce·nicos", "AQ0MP0" ],
-  [ "ochava", "AO0FS0" ],
-  [ "ochavas", "AO0FP0" ],
-  [ "ochavo", "AO0MS0" ],
-  [ "ochavos", "AO0MP0" ],
-  [ "ochentaicincoava", "AO0FS0" ],
-  [ "ochentaicincoavas", "AO0FP0" ],
-  [ "ochentaicincoavo", "AO0MS0" ],
-  [ "ochentaicincoavos", "AO0MP0" ],
-  [ "ochentaicuatroava", "AO0FS0" ],
-  [ "ochentaicuatroavas", "AO0FP0" ],
-  [ "ochentaicuatroavo", "AO0MS0" ],
-  [ "ochentaicuatroavos", "AO0MP0" ],
-  [ "ochentaidosava", "AO0FS0" ],
-  [ "ochentaidosavas", "AO0FP0" ],
-  [ "ochentaidosavo", "AO0MS0" ],
-  [ "ochentaidosavos", "AO0MP0" ],
-  [ "ochentainueveava", "AO0FS0" ],
-  [ "ochentainueveavas", "AO0FP0" ],
-  [ "ochentainueveavo", "AO0MS0" ],
-  [ "ochentainueveavos", "AO0MP0" ],
-  [ "ochentaiochava", "AO0FS0" ],
-  [ "ochentaiochavas", "AO0FP0" ],
-  [ "ochentaiochavo", "AO0MS0" ],
-  [ "ochentaiochavos", "AO0MP0" ],
-  [ "ochentaiseisava", "AO0FS0" ],
-  [ "ochentaiseisavas", "AO0FP0" ],
-  [ "ochentaiseisavo", "AO0MS0" ],
-  [ "ochentaiseisavos", "AO0MP0" ],
-  [ "ochentaisieteava", "AO0FS0" ],
-  [ "ochentaisieteavas", "AO0FP0" ],
-  [ "ochentaisieteavo", "AO0MS0" ],
-  [ "ochentaisieteavos", "AO0MP0" ],
-  [ "ochentaitresava", "AO0FS0" ],
-  [ "ochentaitresavas", "AO0FP0" ],
-  [ "ochentaitresavo", "AO0MS0" ],
-  [ "ochentaitresavos", "AO0MP0" ],
-  [ "ochentaiunava", "AO0FS0" ],
-  [ "ochentaiunavas", "AO0FP0" ],
-  [ "ochentaiunavo", "AO0MS0" ],
-  [ "ochentaiunavos", "AO0MP0" ],
-  [ "ochentava", "AO0FS0" ],
-  [ "ochentavas", "AO0FP0" ],
-  [ "ochentavo", "AO0MS0" ],
-  [ "ochentavos", "AO0MP0" ],
-  [ "ochocientosava", "AO0FS0" ],
-  [ "ochocientosavas", "AO0FP0" ],
-  [ "ochocientosavo", "AO0MS0" ],
-  [ "ochocientosavos", "AO0MP0" ],
-  [ "octagÈsima", "AO0FS0" ],
-  [ "octagÈsimas", "AO0FP0" ],
-  [ "octagÈsimo", "AO0MS0" ],
-  [ "octagÈsimos", "AO0MP0" ],
-  [ "octava", "AO0FS0" ],
-  [ "octavas", "AO0FP0" ],
-  [ "octavo", "AO0MS0" ],
-  [ "octavos", "AO0MP0" ],
-  [ "octingentÈsima", "AO0FS0" ],
-  [ "octingentÈsimas", "AO0FP0" ],
-  [ "octingentÈsimo", "AO0MS0" ],
-  [ "octingentÈsimos", "AO0MP0" ],
-  [ "octogÈsima", "AO0FS0" ],
-  [ "octogÈsimas", "AO0FP0" ],
-  [ "octogÈsimo", "AO0MS0" ],
-  [ "octogesimoctava", "AO0FS0" ],
-  [ "octogesimoctavas", "AO0FP0" ],
-  [ "octogesimoctavo", "AO0MS0" ],
-  [ "octogesimoctavos", "AO0MP0" ],
-  [ "octogesimocuarta", "AO0FS0" ],
-  [ "octogesimocuartas", "AO0FP0" ],
-  [ "octogesimocuarto", "AO0MS0" ],
-  [ "octogesimocuartos", "AO0MP0" ],
-  [ "octogesimonona", "AO0FS0" ],
-  [ "octogesimononas", "AO0FP0" ],
-  [ "octogesimonono", "AO0MS0" ],
-  [ "octogesimononos", "AO0MP0" ],
-  [ "octogesimonovena", "AO0FS0" ],
-  [ "octogesimonovenas", "AO0FP0" ],
-  [ "octogesimonoveno", "AO0MS0" ],
-  [ "octogesimonovenos", "AO0MP0" ],
-  [ "octogesimoprimera", "AO0FS0" ],
-  [ "octogesimoprimeras", "AO0FP0" ],
-  [ "octogesimoprimero", "AO0MS0" ],
-  [ "octogesimoprimeros", "AO0MP0" ],
-  [ "octogesimoquinta", "AO0FS0" ],
-  [ "octogesimoquintas", "AO0FP0" ],
-  [ "octogesimoquinto", "AO0MS0" ],
-  [ "octogesimoquintos", "AO0MP0" ],
-  [ "octogÈsimos", "AO0MP0" ],
-  [ "octogesimosegunda", "AO0FS0" ],
-  [ "octogesimosegundas", "AO0FP0" ],
-  [ "octogesimosegundo", "AO0MS0" ],
-  [ "octogesimosegundos", "AO0MP0" ],
-  [ "octogesimosÈptima", "AO0FS0" ],
-  [ "octogesimosÈptimas", "AO0FP0" ],
-  [ "octogesimosÈptimo", "AO0MS0" ],
-  [ "octogesimosÈptimos", "AO0MP0" ],
-  [ "octogesimosexta", "AO0FS0" ],
-  [ "octogesimosextas", "AO0FP0" ],
-  [ "octogesimosexto", "AO0MS0" ],
-  [ "octogesimosextos", "AO0MP0" ],
-  [ "octogesimotercera", "AO0FS0" ],
-  [ "octogesimoterceras", "AO0FP0" ],
-  [ "octogesimotercero", "AO0MS0" ],
-  [ "octogesimoterceros", "AO0MP0" ],
-  [ "Ûctupla", "AQ0FS0" ],
-  [ "Ûctuplas", "AQ0FP0" ],
-  [ "Ûctuple", "AQ0CS0" ],
-  [ "Ûctuples", "AQ0CP0" ],
-  [ "Ûctuplo", "AQ0MS0" ],
-  [ "Ûctuplos", "AQ0MP0" ],
-  [ "oculta", "AQ0FS0" ],
-  [ "ocultas", "AQ0FP0" ],
-  [ "oculto", "AQ0MS0" ],
-  [ "ocultos", "AQ0MP0" ],
-  [ "ofensiva", "AQ0FS0" ],
-  [ "ofensivas", "AQ0FP0" ],
-  [ "ofensivo", "AQ0MS0" ],
-  [ "ofensivos", "AQ0MP0" ],
-  [ "oficial", "AQ0CS0" ],
-  [ "oficiales", "AQ0CP0" ],
-  [ "onceava", "AO0FS0" ],
-  [ "onceavas", "AO0FP0" ],
-  [ "onceavo", "AO0MS0" ],
-  [ "onceavos", "AO0MP0" ],
-  [ "ontolÛgica", "AQ0FS0" ],
-  [ "ontolÛgicas", "AQ0FP0" ],
-  [ "ontolÛgico", "AQ0MS0" ],
-  [ "ontolÛgicos", "AQ0MP0" ],
-  [ "opaca", "AQ0FS0" ],
-  [ "opacas", "AQ0FP0" ],
-  [ "opaco", "AQ0MS0" ],
-  [ "opacos", "AQ0MP0" ],
-  [ "operativa", "AQ0FS0" ],
-  [ "operativas", "AQ0FP0" ],
-  [ "operativo", "AQ0MS0" ],
-  [ "operativos", "AQ0MP0" ],
-  [ "oportuna", "AQ0FS0" ],
-  [ "oportunas", "AQ0FP0" ],
-  [ "oportuno", "AQ0MS0" ],
-  [ "oportunos", "AQ0MP0" ],
-  [ "Ûptica", "AQ0FS0" ],
-  [ "Ûpticas", "AQ0FP0" ],
-  [ "Ûptico", "AQ0MS0" ],
-  [ "Ûpticos", "AQ0MP0" ],
-  [ "oral", "AQ0CS0" ],
-  [ "orales", "AQ0CP0" ],
-  [ "ordinaria", "AQ0FS0" ],
-  [ "ordinarias", "AQ0FP0" ],
-  [ "ordinario", "AQ0MS0" ],
-  [ "ordinarios", "AQ0MP0" ],
-  [ "org·nica", "AQ0FS0" ],
-  [ "org·nicas", "AQ0FP0" ],
-  [ "org·nico", "AQ0MS0" ],
-  [ "org·nicos", "AQ0MP0" ],
-  [ "organizativa", "AQ0FS0" ],
-  [ "organizativas", "AQ0FP0" ],
-  [ "organizativo", "AQ0MS0" ],
-  [ "organizativos", "AQ0MP0" ],
-  [ "orgullosa", "AQ0FS0" ],
-  [ "orgullosas", "AQ0FP0" ],
-  [ "orgulloso", "AQ0MS0" ],
-  [ "orgullosos", "AQ0MP0" ],
-  [ "oriental", "AQ0CS0" ],
-  [ "orientales", "AQ0CP0" ],
-  [ "original", "AQ0CS0" ],
-  [ "originales", "AQ0CP0" ],
-  [ "originaria", "AQ0FS0" ],
-  [ "originarias", "AQ0FP0" ],
-  [ "originario", "AQ0MS0" ],
-  [ "originarios", "AQ0MP0" ],
-  [ "ortogr·fica", "AQ0FS0" ],
-  [ "ortogr·ficas", "AQ0FP0" ],
-  [ "ortogr·fico", "AQ0MS0" ],
-  [ "ortogr·ficos", "AQ0MP0" ],
-  [ "oscura", "AQ0FS0" ],
-  [ "oscuras", "AQ0FP0" ],
-  [ "oscuro", "AQ0MS0" ],
-  [ "oscuros", "AQ0MP0" ]
+  [
+    "objetiva",
+    "AQ0FS0"
+  ],
+  [
+    "objetivas",
+    "AQ0FP0"
+  ],
+  [
+    "objetivo",
+    "AQ0MS0"
+  ],
+  [
+    "objetivos",
+    "AQ0MP0"
+  ],
+  [
+    "obligatoria",
+    "AQ0FS0"
+  ],
+  [
+    "obligatorias",
+    "AQ0FP0"
+  ],
+  [
+    "obligatorio",
+    "AQ0MS0"
+  ],
+  [
+    "obligatorios",
+    "AQ0MP0"
+  ],
+  [
+    "obrera",
+    "AQ0FS0"
+  ],
+  [
+    "obreras",
+    "AQ0FP0"
+  ],
+  [
+    "obrero",
+    "AQ0MS0"
+  ],
+  [
+    "obreros",
+    "AQ0MP0"
+  ],
+  [
+    "observable",
+    "AQ0CS0"
+  ],
+  [
+    "observables",
+    "AQ0CP0"
+  ],
+  [
+    "obvia",
+    "AQ0FS0"
+  ],
+  [
+    "obvias",
+    "AQ0FP0"
+  ],
+  [
+    "obvio",
+    "AQ0MS0"
+  ],
+  [
+    "obvios",
+    "AQ0MP0"
+  ],
+  [
+    "occidental",
+    "AQ0CS0"
+  ],
+  [
+    "occidentales",
+    "AQ0CP0"
+  ],
+  [
+    "oce√°nica",
+    "AQ0FS0"
+  ],
+  [
+    "oce√°nicas",
+    "AQ0FP0"
+  ],
+  [
+    "oce√°nico",
+    "AQ0MS0"
+  ],
+  [
+    "oce√°nicos",
+    "AQ0MP0"
+  ],
+  [
+    "ochava",
+    "AO0FS0"
+  ],
+  [
+    "ochavas",
+    "AO0FP0"
+  ],
+  [
+    "ochavo",
+    "AO0MS0"
+  ],
+  [
+    "ochavos",
+    "AO0MP0"
+  ],
+  [
+    "ochentaicincoava",
+    "AO0FS0"
+  ],
+  [
+    "ochentaicincoavas",
+    "AO0FP0"
+  ],
+  [
+    "ochentaicincoavo",
+    "AO0MS0"
+  ],
+  [
+    "ochentaicincoavos",
+    "AO0MP0"
+  ],
+  [
+    "ochentaicuatroava",
+    "AO0FS0"
+  ],
+  [
+    "ochentaicuatroavas",
+    "AO0FP0"
+  ],
+  [
+    "ochentaicuatroavo",
+    "AO0MS0"
+  ],
+  [
+    "ochentaicuatroavos",
+    "AO0MP0"
+  ],
+  [
+    "ochentaidosava",
+    "AO0FS0"
+  ],
+  [
+    "ochentaidosavas",
+    "AO0FP0"
+  ],
+  [
+    "ochentaidosavo",
+    "AO0MS0"
+  ],
+  [
+    "ochentaidosavos",
+    "AO0MP0"
+  ],
+  [
+    "ochentainueveava",
+    "AO0FS0"
+  ],
+  [
+    "ochentainueveavas",
+    "AO0FP0"
+  ],
+  [
+    "ochentainueveavo",
+    "AO0MS0"
+  ],
+  [
+    "ochentainueveavos",
+    "AO0MP0"
+  ],
+  [
+    "ochentaiochava",
+    "AO0FS0"
+  ],
+  [
+    "ochentaiochavas",
+    "AO0FP0"
+  ],
+  [
+    "ochentaiochavo",
+    "AO0MS0"
+  ],
+  [
+    "ochentaiochavos",
+    "AO0MP0"
+  ],
+  [
+    "ochentaiseisava",
+    "AO0FS0"
+  ],
+  [
+    "ochentaiseisavas",
+    "AO0FP0"
+  ],
+  [
+    "ochentaiseisavo",
+    "AO0MS0"
+  ],
+  [
+    "ochentaiseisavos",
+    "AO0MP0"
+  ],
+  [
+    "ochentaisieteava",
+    "AO0FS0"
+  ],
+  [
+    "ochentaisieteavas",
+    "AO0FP0"
+  ],
+  [
+    "ochentaisieteavo",
+    "AO0MS0"
+  ],
+  [
+    "ochentaisieteavos",
+    "AO0MP0"
+  ],
+  [
+    "ochentaitresava",
+    "AO0FS0"
+  ],
+  [
+    "ochentaitresavas",
+    "AO0FP0"
+  ],
+  [
+    "ochentaitresavo",
+    "AO0MS0"
+  ],
+  [
+    "ochentaitresavos",
+    "AO0MP0"
+  ],
+  [
+    "ochentaiunava",
+    "AO0FS0"
+  ],
+  [
+    "ochentaiunavas",
+    "AO0FP0"
+  ],
+  [
+    "ochentaiunavo",
+    "AO0MS0"
+  ],
+  [
+    "ochentaiunavos",
+    "AO0MP0"
+  ],
+  [
+    "ochentava",
+    "AO0FS0"
+  ],
+  [
+    "ochentavas",
+    "AO0FP0"
+  ],
+  [
+    "ochentavo",
+    "AO0MS0"
+  ],
+  [
+    "ochentavos",
+    "AO0MP0"
+  ],
+  [
+    "ochocientosava",
+    "AO0FS0"
+  ],
+  [
+    "ochocientosavas",
+    "AO0FP0"
+  ],
+  [
+    "ochocientosavo",
+    "AO0MS0"
+  ],
+  [
+    "ochocientosavos",
+    "AO0MP0"
+  ],
+  [
+    "octag√©sima",
+    "AO0FS0"
+  ],
+  [
+    "octag√©simas",
+    "AO0FP0"
+  ],
+  [
+    "octag√©simo",
+    "AO0MS0"
+  ],
+  [
+    "octag√©simos",
+    "AO0MP0"
+  ],
+  [
+    "octava",
+    "AO0FS0"
+  ],
+  [
+    "octavas",
+    "AO0FP0"
+  ],
+  [
+    "octavo",
+    "AO0MS0"
+  ],
+  [
+    "octavos",
+    "AO0MP0"
+  ],
+  [
+    "octingent√©sima",
+    "AO0FS0"
+  ],
+  [
+    "octingent√©simas",
+    "AO0FP0"
+  ],
+  [
+    "octingent√©simo",
+    "AO0MS0"
+  ],
+  [
+    "octingent√©simos",
+    "AO0MP0"
+  ],
+  [
+    "octog√©sima",
+    "AO0FS0"
+  ],
+  [
+    "octog√©simas",
+    "AO0FP0"
+  ],
+  [
+    "octog√©simo",
+    "AO0MS0"
+  ],
+  [
+    "octogesimoctava",
+    "AO0FS0"
+  ],
+  [
+    "octogesimoctavas",
+    "AO0FP0"
+  ],
+  [
+    "octogesimoctavo",
+    "AO0MS0"
+  ],
+  [
+    "octogesimoctavos",
+    "AO0MP0"
+  ],
+  [
+    "octogesimocuarta",
+    "AO0FS0"
+  ],
+  [
+    "octogesimocuartas",
+    "AO0FP0"
+  ],
+  [
+    "octogesimocuarto",
+    "AO0MS0"
+  ],
+  [
+    "octogesimocuartos",
+    "AO0MP0"
+  ],
+  [
+    "octogesimonona",
+    "AO0FS0"
+  ],
+  [
+    "octogesimononas",
+    "AO0FP0"
+  ],
+  [
+    "octogesimonono",
+    "AO0MS0"
+  ],
+  [
+    "octogesimononos",
+    "AO0MP0"
+  ],
+  [
+    "octogesimonovena",
+    "AO0FS0"
+  ],
+  [
+    "octogesimonovenas",
+    "AO0FP0"
+  ],
+  [
+    "octogesimonoveno",
+    "AO0MS0"
+  ],
+  [
+    "octogesimonovenos",
+    "AO0MP0"
+  ],
+  [
+    "octogesimoprimera",
+    "AO0FS0"
+  ],
+  [
+    "octogesimoprimeras",
+    "AO0FP0"
+  ],
+  [
+    "octogesimoprimero",
+    "AO0MS0"
+  ],
+  [
+    "octogesimoprimeros",
+    "AO0MP0"
+  ],
+  [
+    "octogesimoquinta",
+    "AO0FS0"
+  ],
+  [
+    "octogesimoquintas",
+    "AO0FP0"
+  ],
+  [
+    "octogesimoquinto",
+    "AO0MS0"
+  ],
+  [
+    "octogesimoquintos",
+    "AO0MP0"
+  ],
+  [
+    "octog√©simos",
+    "AO0MP0"
+  ],
+  [
+    "octogesimosegunda",
+    "AO0FS0"
+  ],
+  [
+    "octogesimosegundas",
+    "AO0FP0"
+  ],
+  [
+    "octogesimosegundo",
+    "AO0MS0"
+  ],
+  [
+    "octogesimosegundos",
+    "AO0MP0"
+  ],
+  [
+    "octogesimos√©ptima",
+    "AO0FS0"
+  ],
+  [
+    "octogesimos√©ptimas",
+    "AO0FP0"
+  ],
+  [
+    "octogesimos√©ptimo",
+    "AO0MS0"
+  ],
+  [
+    "octogesimos√©ptimos",
+    "AO0MP0"
+  ],
+  [
+    "octogesimosexta",
+    "AO0FS0"
+  ],
+  [
+    "octogesimosextas",
+    "AO0FP0"
+  ],
+  [
+    "octogesimosexto",
+    "AO0MS0"
+  ],
+  [
+    "octogesimosextos",
+    "AO0MP0"
+  ],
+  [
+    "octogesimotercera",
+    "AO0FS0"
+  ],
+  [
+    "octogesimoterceras",
+    "AO0FP0"
+  ],
+  [
+    "octogesimotercero",
+    "AO0MS0"
+  ],
+  [
+    "octogesimoterceros",
+    "AO0MP0"
+  ],
+  [
+    "√≥ctupla",
+    "AQ0FS0"
+  ],
+  [
+    "√≥ctuplas",
+    "AQ0FP0"
+  ],
+  [
+    "√≥ctuple",
+    "AQ0CS0"
+  ],
+  [
+    "√≥ctuples",
+    "AQ0CP0"
+  ],
+  [
+    "√≥ctuplo",
+    "AQ0MS0"
+  ],
+  [
+    "√≥ctuplos",
+    "AQ0MP0"
+  ],
+  [
+    "oculta",
+    "AQ0FS0"
+  ],
+  [
+    "ocultas",
+    "AQ0FP0"
+  ],
+  [
+    "oculto",
+    "AQ0MS0"
+  ],
+  [
+    "ocultos",
+    "AQ0MP0"
+  ],
+  [
+    "ofensiva",
+    "AQ0FS0"
+  ],
+  [
+    "ofensivas",
+    "AQ0FP0"
+  ],
+  [
+    "ofensivo",
+    "AQ0MS0"
+  ],
+  [
+    "ofensivos",
+    "AQ0MP0"
+  ],
+  [
+    "oficial",
+    "AQ0CS0"
+  ],
+  [
+    "oficiales",
+    "AQ0CP0"
+  ],
+  [
+    "onceava",
+    "AO0FS0"
+  ],
+  [
+    "onceavas",
+    "AO0FP0"
+  ],
+  [
+    "onceavo",
+    "AO0MS0"
+  ],
+  [
+    "onceavos",
+    "AO0MP0"
+  ],
+  [
+    "ontol√≥gica",
+    "AQ0FS0"
+  ],
+  [
+    "ontol√≥gicas",
+    "AQ0FP0"
+  ],
+  [
+    "ontol√≥gico",
+    "AQ0MS0"
+  ],
+  [
+    "ontol√≥gicos",
+    "AQ0MP0"
+  ],
+  [
+    "opaca",
+    "AQ0FS0"
+  ],
+  [
+    "opacas",
+    "AQ0FP0"
+  ],
+  [
+    "opaco",
+    "AQ0MS0"
+  ],
+  [
+    "opacos",
+    "AQ0MP0"
+  ],
+  [
+    "operativa",
+    "AQ0FS0"
+  ],
+  [
+    "operativas",
+    "AQ0FP0"
+  ],
+  [
+    "operativo",
+    "AQ0MS0"
+  ],
+  [
+    "operativos",
+    "AQ0MP0"
+  ],
+  [
+    "oportuna",
+    "AQ0FS0"
+  ],
+  [
+    "oportunas",
+    "AQ0FP0"
+  ],
+  [
+    "oportuno",
+    "AQ0MS0"
+  ],
+  [
+    "oportunos",
+    "AQ0MP0"
+  ],
+  [
+    "√≥ptica",
+    "AQ0FS0"
+  ],
+  [
+    "√≥pticas",
+    "AQ0FP0"
+  ],
+  [
+    "√≥ptico",
+    "AQ0MS0"
+  ],
+  [
+    "√≥pticos",
+    "AQ0MP0"
+  ],
+  [
+    "oral",
+    "AQ0CS0"
+  ],
+  [
+    "orales",
+    "AQ0CP0"
+  ],
+  [
+    "ordinaria",
+    "AQ0FS0"
+  ],
+  [
+    "ordinarias",
+    "AQ0FP0"
+  ],
+  [
+    "ordinario",
+    "AQ0MS0"
+  ],
+  [
+    "ordinarios",
+    "AQ0MP0"
+  ],
+  [
+    "org√°nica",
+    "AQ0FS0"
+  ],
+  [
+    "org√°nicas",
+    "AQ0FP0"
+  ],
+  [
+    "org√°nico",
+    "AQ0MS0"
+  ],
+  [
+    "org√°nicos",
+    "AQ0MP0"
+  ],
+  [
+    "organizativa",
+    "AQ0FS0"
+  ],
+  [
+    "organizativas",
+    "AQ0FP0"
+  ],
+  [
+    "organizativo",
+    "AQ0MS0"
+  ],
+  [
+    "organizativos",
+    "AQ0MP0"
+  ],
+  [
+    "orgullosa",
+    "AQ0FS0"
+  ],
+  [
+    "orgullosas",
+    "AQ0FP0"
+  ],
+  [
+    "orgulloso",
+    "AQ0MS0"
+  ],
+  [
+    "orgullosos",
+    "AQ0MP0"
+  ],
+  [
+    "oriental",
+    "AQ0CS0"
+  ],
+  [
+    "orientales",
+    "AQ0CP0"
+  ],
+  [
+    "original",
+    "AQ0CS0"
+  ],
+  [
+    "originales",
+    "AQ0CP0"
+  ],
+  [
+    "originaria",
+    "AQ0FS0"
+  ],
+  [
+    "originarias",
+    "AQ0FP0"
+  ],
+  [
+    "originario",
+    "AQ0MS0"
+  ],
+  [
+    "originarios",
+    "AQ0MP0"
+  ],
+  [
+    "ortogr√°fica",
+    "AQ0FS0"
+  ],
+  [
+    "ortogr√°ficas",
+    "AQ0FP0"
+  ],
+  [
+    "ortogr√°fico",
+    "AQ0MS0"
+  ],
+  [
+    "ortogr√°ficos",
+    "AQ0MP0"
+  ],
+  [
+    "oscura",
+    "AQ0FS0"
+  ],
+  [
+    "oscuras",
+    "AQ0FP0"
+  ],
+  [
+    "oscuro",
+    "AQ0MS0"
+  ],
+  [
+    "oscuros",
+    "AQ0MP0"
+  ]
 ]

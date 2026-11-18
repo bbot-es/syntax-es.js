@@ -1,169 +1,670 @@
 [
-  [ "extremos", "AQ0MP0" ],
-  [ "f·cil", "AQ0CS0" ],
-  [ "f·ciles", "AQ0CP0" ],
-  [ "falsa", "AQ0FS0" ],
-  [ "falsas", "AQ0FP0" ],
-  [ "falso", "AQ0MS0" ],
-  [ "falsos", "AQ0MP0" ],
-  [ "falta", "AQ0FS0" ],
-  [ "faltas", "AQ0FP0" ],
-  [ "falto", "AQ0MS0" ],
-  [ "faltos", "AQ0MP0" ],
-  [ "familiar", "AQ0CS0" ],
-  [ "familiares", "AQ0CP0" ],
-  [ "famosa", "AQ0FS0" ],
-  [ "famosas", "AQ0FP0" ],
-  [ "famoso", "AQ0MS0" ],
-  [ "famosos", "AQ0MP0" ],
-  [ "fan·tica", "AQ0FS0" ],
-  [ "fan·ticas", "AQ0FP0" ],
-  [ "fan·tico", "AQ0MS0" ],
-  [ "fan·ticos", "AQ0MP0" ],
-  [ "fant·stica", "AQ0FS0" ],
-  [ "fant·sticas", "AQ0FP0" ],
-  [ "fant·stico", "AQ0MS0" ],
-  [ "fant·sticos", "AQ0MP0" ],
-  [ "fascinante", "AQ0CS0" ],
-  [ "fascinantes", "AQ0CP0" ],
-  [ "fatal", "AQ0CS0" ],
-  [ "fatales", "AQ0CP0" ],
-  [ "favorable", "AQ0CS0" ],
-  [ "favorables", "AQ0CP0" ],
-  [ "favorita", "AQ0FS0" ],
-  [ "favoritas", "AQ0FP0" ],
-  [ "favorito", "AQ0MS0" ],
-  [ "favoritos", "AQ0MP0" ],
-  [ "fea", "AQ0FS0" ],
-  [ "feas", "AQ0FP0" ],
-  [ "felice", "AQ0CS0" ],
-  [ "felices", "AQ0CP0" ],
-  [ "feliz", "AQ0CS0" ],
-  [ "femenina", "AQ0FS0" ],
-  [ "femeninas", "AQ0FP0" ],
-  [ "femenino", "AQ0MS0" ],
-  [ "femeninos", "AQ0MP0" ],
-  [ "feo", "AQ0MS0" ],
-  [ "feos", "AQ0MP0" ],
-  [ "fÈrtil", "AQ0CS0" ],
-  [ "fÈrtiles", "AQ0CP0" ],
-  [ "feudal", "AQ0CS0" ],
-  [ "feudales", "AQ0CP0" ],
-  [ "ficticia", "AQ0FS0" ],
-  [ "ficticias", "AQ0FP0" ],
-  [ "ficticio", "AQ0MS0" ],
-  [ "ficticios", "AQ0MP0" ],
-  [ "fiel", "AQ0CS0" ],
-  [ "fieles", "AQ0CP0" ],
-  [ "fija", "AQ0FS0" ],
-  [ "fijas", "AQ0FP0" ],
-  [ "fijo", "AQ0MS0" ],
-  [ "fijos", "AQ0MP0" ],
-  [ "filosÛfica", "AQ0FS0" ],
-  [ "filosÛficas", "AQ0FP0" ],
-  [ "filosÛfico", "AQ0MS0" ],
-  [ "filosÛficos", "AQ0MP0" ],
-  [ "fina", "AQ0FS0" ],
-  [ "final", "AQ0CS0" ],
-  [ "finales", "AQ0CP0" ],
-  [ "financiera", "AQ0FS0" ],
-  [ "financieras", "AQ0FP0" ],
-  [ "financiero", "AQ0MS0" ],
-  [ "financieros", "AQ0MP0" ],
-  [ "finas", "AQ0FP0" ],
-  [ "fino", "AQ0MS0" ],
-  [ "finos", "AQ0MP0" ],
-  [ "firme", "AQ0CS0" ],
-  [ "firmes", "AQ0CP0" ],
-  [ "fiscal", "AQ0CS0" ],
-  [ "fiscales", "AQ0CP0" ],
-  [ "fÌsica", "AQ0FS0" ],
-  [ "fÌsicas", "AQ0FP0" ],
-  [ "fÌsico", "AQ0MS0" ],
-  [ "fÌsicos", "AQ0MP0" ],
-  [ "fisiolÛgica", "AQ0FS0" ],
-  [ "fisiolÛgicas", "AQ0FP0" ],
-  [ "fisiolÛgico", "AQ0MS0" ],
-  [ "fisiolÛgicos", "AQ0MP0" ],
-  [ "flaca", "AQ0FS0" ],
-  [ "flacas", "AQ0FP0" ],
-  [ "flaco", "AQ0MS0" ],
-  [ "flacos", "AQ0MP0" ],
-  [ "flamenca", "AQ0FS0" ],
-  [ "flamencas", "AQ0FP0" ],
-  [ "flamenco", "AQ0MS0" ],
-  [ "flamencos", "AQ0MP0" ],
-  [ "flexible", "AQ0CS0" ],
-  [ "flexibles", "AQ0CP0" ],
-  [ "floja", "AQ0FS0" ],
-  [ "flojas", "AQ0FP0" ],
-  [ "flojo", "AQ0MS0" ],
-  [ "flojos", "AQ0MP0" ],
-  [ "floral", "AQ0CS0" ],
-  [ "florales", "AQ0CP0" ],
-  [ "fluvial", "AQ0CS0" ],
-  [ "fluviales", "AQ0CP0" ],
-  [ "fonÈtica", "AQ0FS0" ],
-  [ "fonÈticas", "AQ0FP0" ],
-  [ "fonÈtico", "AQ0MS0" ],
-  [ "fonÈticos", "AQ0MP0" ],
-  [ "forastera", "AQ0FS0" ],
-  [ "forasteras", "AQ0FP0" ],
-  [ "forastero", "AQ0MS0" ],
-  [ "forasteros", "AQ0MP0" ],
-  [ "forestal", "AQ0CS0" ],
-  [ "forestales", "AQ0CP0" ],
-  [ "formal", "AQ0CS0" ],
-  [ "formales", "AQ0CP0" ],
-  [ "fotogr·fica", "AQ0FS0" ],
-  [ "fotogr·ficas", "AQ0FP0" ],
-  [ "fotogr·fico", "AQ0MS0" ],
-  [ "fotogr·ficos", "AQ0MP0" ],
-  [ "fr·gil", "AQ0CS0" ],
-  [ "fr·giles", "AQ0CP0" ],
-  [ "franca", "AQ0FS0" ],
-  [ "francas", "AQ0FP0" ],
-  [ "francÈs", "AQ0MS0" ],
-  [ "francesa", "AQ0FS0" ],
-  [ "francesas", "AQ0FP0" ],
-  [ "franceses", "AQ0MP0" ],
-  [ "franco", "AQ0MS0" ],
-  [ "francos", "AQ0MP0" ],
-  [ "frecuente", "AQ0CS0" ],
-  [ "frecuentes", "AQ0CP0" ],
-  [ "fresca", "AQ0FS0" ],
-  [ "frescas", "AQ0FP0" ],
-  [ "fresco", "AQ0MS0" ],
-  [ "frescos", "AQ0MP0" ],
-  [ "frÌa", "AQ0FS0" ],
-  [ "frÌas", "AQ0FP0" ],
-  [ "frÌo", "AQ0MS0" ],
-  [ "frÌos", "AQ0MP0" ],
-  [ "fronteriza", "AQ0FS0" ],
-  [ "fronterizas", "AQ0FP0" ],
-  [ "fronterizo", "AQ0MS0" ],
-  [ "fronterizos", "AQ0MP0" ],
-  [ "fuerte", "AQ0CS0" ],
-  [ "fuertes", "AQ0CP0" ],
-  [ "fugaces", "AQ0CP0" ],
-  [ "fugaz", "AQ0CS0" ],
-  [ "full_time", "AQ0CN0" ],
-  [ "funcional", "AQ0CS0" ],
-  [ "funcionales", "AQ0CP0" ],
-  [ "fundamental", "AQ0CS0" ],
-  [ "fundamentales", "AQ0CP0" ],
-  [ "f˙nebre", "AQ0CS0" ],
-  [ "f˙nebres", "AQ0CP0" ],
-  [ "furiosa", "AQ0FS0" ],
-  [ "furiosas", "AQ0FP0" ],
-  [ "furioso", "AQ0MS0" ],
-  [ "furiosos", "AQ0MP0" ],
-  [ "futbolÌstica", "AQ0FS0" ],
-  [ "futbolÌsticas", "AQ0FP0" ],
-  [ "futbolÌstico", "AQ0MS0" ],
-  [ "futbolÌsticos", "AQ0MP0" ],
-  [ "futura", "AQ0FS0" ],
-  [ "futuras", "AQ0FP0" ],
-  [ "futuro", "AQ0MS0" ],
-  [ "futuros", "AQ0MP0" ]
+  [
+    "extremos",
+    "AQ0MP0"
+  ],
+  [
+    "f√°cil",
+    "AQ0CS0"
+  ],
+  [
+    "f√°ciles",
+    "AQ0CP0"
+  ],
+  [
+    "falsa",
+    "AQ0FS0"
+  ],
+  [
+    "falsas",
+    "AQ0FP0"
+  ],
+  [
+    "falso",
+    "AQ0MS0"
+  ],
+  [
+    "falsos",
+    "AQ0MP0"
+  ],
+  [
+    "falta",
+    "AQ0FS0"
+  ],
+  [
+    "faltas",
+    "AQ0FP0"
+  ],
+  [
+    "falto",
+    "AQ0MS0"
+  ],
+  [
+    "faltos",
+    "AQ0MP0"
+  ],
+  [
+    "familiar",
+    "AQ0CS0"
+  ],
+  [
+    "familiares",
+    "AQ0CP0"
+  ],
+  [
+    "famosa",
+    "AQ0FS0"
+  ],
+  [
+    "famosas",
+    "AQ0FP0"
+  ],
+  [
+    "famoso",
+    "AQ0MS0"
+  ],
+  [
+    "famosos",
+    "AQ0MP0"
+  ],
+  [
+    "fan√°tica",
+    "AQ0FS0"
+  ],
+  [
+    "fan√°ticas",
+    "AQ0FP0"
+  ],
+  [
+    "fan√°tico",
+    "AQ0MS0"
+  ],
+  [
+    "fan√°ticos",
+    "AQ0MP0"
+  ],
+  [
+    "fant√°stica",
+    "AQ0FS0"
+  ],
+  [
+    "fant√°sticas",
+    "AQ0FP0"
+  ],
+  [
+    "fant√°stico",
+    "AQ0MS0"
+  ],
+  [
+    "fant√°sticos",
+    "AQ0MP0"
+  ],
+  [
+    "fascinante",
+    "AQ0CS0"
+  ],
+  [
+    "fascinantes",
+    "AQ0CP0"
+  ],
+  [
+    "fatal",
+    "AQ0CS0"
+  ],
+  [
+    "fatales",
+    "AQ0CP0"
+  ],
+  [
+    "favorable",
+    "AQ0CS0"
+  ],
+  [
+    "favorables",
+    "AQ0CP0"
+  ],
+  [
+    "favorita",
+    "AQ0FS0"
+  ],
+  [
+    "favoritas",
+    "AQ0FP0"
+  ],
+  [
+    "favorito",
+    "AQ0MS0"
+  ],
+  [
+    "favoritos",
+    "AQ0MP0"
+  ],
+  [
+    "fea",
+    "AQ0FS0"
+  ],
+  [
+    "feas",
+    "AQ0FP0"
+  ],
+  [
+    "felice",
+    "AQ0CS0"
+  ],
+  [
+    "felices",
+    "AQ0CP0"
+  ],
+  [
+    "feliz",
+    "AQ0CS0"
+  ],
+  [
+    "femenina",
+    "AQ0FS0"
+  ],
+  [
+    "femeninas",
+    "AQ0FP0"
+  ],
+  [
+    "femenino",
+    "AQ0MS0"
+  ],
+  [
+    "femeninos",
+    "AQ0MP0"
+  ],
+  [
+    "feo",
+    "AQ0MS0"
+  ],
+  [
+    "feos",
+    "AQ0MP0"
+  ],
+  [
+    "f√©rtil",
+    "AQ0CS0"
+  ],
+  [
+    "f√©rtiles",
+    "AQ0CP0"
+  ],
+  [
+    "feudal",
+    "AQ0CS0"
+  ],
+  [
+    "feudales",
+    "AQ0CP0"
+  ],
+  [
+    "ficticia",
+    "AQ0FS0"
+  ],
+  [
+    "ficticias",
+    "AQ0FP0"
+  ],
+  [
+    "ficticio",
+    "AQ0MS0"
+  ],
+  [
+    "ficticios",
+    "AQ0MP0"
+  ],
+  [
+    "fiel",
+    "AQ0CS0"
+  ],
+  [
+    "fieles",
+    "AQ0CP0"
+  ],
+  [
+    "fija",
+    "AQ0FS0"
+  ],
+  [
+    "fijas",
+    "AQ0FP0"
+  ],
+  [
+    "fijo",
+    "AQ0MS0"
+  ],
+  [
+    "fijos",
+    "AQ0MP0"
+  ],
+  [
+    "filos√≥fica",
+    "AQ0FS0"
+  ],
+  [
+    "filos√≥ficas",
+    "AQ0FP0"
+  ],
+  [
+    "filos√≥fico",
+    "AQ0MS0"
+  ],
+  [
+    "filos√≥ficos",
+    "AQ0MP0"
+  ],
+  [
+    "fina",
+    "AQ0FS0"
+  ],
+  [
+    "final",
+    "AQ0CS0"
+  ],
+  [
+    "finales",
+    "AQ0CP0"
+  ],
+  [
+    "financiera",
+    "AQ0FS0"
+  ],
+  [
+    "financieras",
+    "AQ0FP0"
+  ],
+  [
+    "financiero",
+    "AQ0MS0"
+  ],
+  [
+    "financieros",
+    "AQ0MP0"
+  ],
+  [
+    "finas",
+    "AQ0FP0"
+  ],
+  [
+    "fino",
+    "AQ0MS0"
+  ],
+  [
+    "finos",
+    "AQ0MP0"
+  ],
+  [
+    "firme",
+    "AQ0CS0"
+  ],
+  [
+    "firmes",
+    "AQ0CP0"
+  ],
+  [
+    "fiscal",
+    "AQ0CS0"
+  ],
+  [
+    "fiscales",
+    "AQ0CP0"
+  ],
+  [
+    "f√≠sica",
+    "AQ0FS0"
+  ],
+  [
+    "f√≠sicas",
+    "AQ0FP0"
+  ],
+  [
+    "f√≠sico",
+    "AQ0MS0"
+  ],
+  [
+    "f√≠sicos",
+    "AQ0MP0"
+  ],
+  [
+    "fisiol√≥gica",
+    "AQ0FS0"
+  ],
+  [
+    "fisiol√≥gicas",
+    "AQ0FP0"
+  ],
+  [
+    "fisiol√≥gico",
+    "AQ0MS0"
+  ],
+  [
+    "fisiol√≥gicos",
+    "AQ0MP0"
+  ],
+  [
+    "flaca",
+    "AQ0FS0"
+  ],
+  [
+    "flacas",
+    "AQ0FP0"
+  ],
+  [
+    "flaco",
+    "AQ0MS0"
+  ],
+  [
+    "flacos",
+    "AQ0MP0"
+  ],
+  [
+    "flamenca",
+    "AQ0FS0"
+  ],
+  [
+    "flamencas",
+    "AQ0FP0"
+  ],
+  [
+    "flamenco",
+    "AQ0MS0"
+  ],
+  [
+    "flamencos",
+    "AQ0MP0"
+  ],
+  [
+    "flexible",
+    "AQ0CS0"
+  ],
+  [
+    "flexibles",
+    "AQ0CP0"
+  ],
+  [
+    "floja",
+    "AQ0FS0"
+  ],
+  [
+    "flojas",
+    "AQ0FP0"
+  ],
+  [
+    "flojo",
+    "AQ0MS0"
+  ],
+  [
+    "flojos",
+    "AQ0MP0"
+  ],
+  [
+    "floral",
+    "AQ0CS0"
+  ],
+  [
+    "florales",
+    "AQ0CP0"
+  ],
+  [
+    "fluvial",
+    "AQ0CS0"
+  ],
+  [
+    "fluviales",
+    "AQ0CP0"
+  ],
+  [
+    "fon√©tica",
+    "AQ0FS0"
+  ],
+  [
+    "fon√©ticas",
+    "AQ0FP0"
+  ],
+  [
+    "fon√©tico",
+    "AQ0MS0"
+  ],
+  [
+    "fon√©ticos",
+    "AQ0MP0"
+  ],
+  [
+    "forastera",
+    "AQ0FS0"
+  ],
+  [
+    "forasteras",
+    "AQ0FP0"
+  ],
+  [
+    "forastero",
+    "AQ0MS0"
+  ],
+  [
+    "forasteros",
+    "AQ0MP0"
+  ],
+  [
+    "forestal",
+    "AQ0CS0"
+  ],
+  [
+    "forestales",
+    "AQ0CP0"
+  ],
+  [
+    "formal",
+    "AQ0CS0"
+  ],
+  [
+    "formales",
+    "AQ0CP0"
+  ],
+  [
+    "fotogr√°fica",
+    "AQ0FS0"
+  ],
+  [
+    "fotogr√°ficas",
+    "AQ0FP0"
+  ],
+  [
+    "fotogr√°fico",
+    "AQ0MS0"
+  ],
+  [
+    "fotogr√°ficos",
+    "AQ0MP0"
+  ],
+  [
+    "fr√°gil",
+    "AQ0CS0"
+  ],
+  [
+    "fr√°giles",
+    "AQ0CP0"
+  ],
+  [
+    "franca",
+    "AQ0FS0"
+  ],
+  [
+    "francas",
+    "AQ0FP0"
+  ],
+  [
+    "franc√©s",
+    "AQ0MS0"
+  ],
+  [
+    "francesa",
+    "AQ0FS0"
+  ],
+  [
+    "francesas",
+    "AQ0FP0"
+  ],
+  [
+    "franceses",
+    "AQ0MP0"
+  ],
+  [
+    "franco",
+    "AQ0MS0"
+  ],
+  [
+    "francos",
+    "AQ0MP0"
+  ],
+  [
+    "frecuente",
+    "AQ0CS0"
+  ],
+  [
+    "frecuentes",
+    "AQ0CP0"
+  ],
+  [
+    "fresca",
+    "AQ0FS0"
+  ],
+  [
+    "frescas",
+    "AQ0FP0"
+  ],
+  [
+    "fresco",
+    "AQ0MS0"
+  ],
+  [
+    "frescos",
+    "AQ0MP0"
+  ],
+  [
+    "fr√≠a",
+    "AQ0FS0"
+  ],
+  [
+    "fr√≠as",
+    "AQ0FP0"
+  ],
+  [
+    "fr√≠o",
+    "AQ0MS0"
+  ],
+  [
+    "fr√≠os",
+    "AQ0MP0"
+  ],
+  [
+    "fronteriza",
+    "AQ0FS0"
+  ],
+  [
+    "fronterizas",
+    "AQ0FP0"
+  ],
+  [
+    "fronterizo",
+    "AQ0MS0"
+  ],
+  [
+    "fronterizos",
+    "AQ0MP0"
+  ],
+  [
+    "fuerte",
+    "AQ0CS0"
+  ],
+  [
+    "fuertes",
+    "AQ0CP0"
+  ],
+  [
+    "fugaces",
+    "AQ0CP0"
+  ],
+  [
+    "fugaz",
+    "AQ0CS0"
+  ],
+  [
+    "full_time",
+    "AQ0CN0"
+  ],
+  [
+    "funcional",
+    "AQ0CS0"
+  ],
+  [
+    "funcionales",
+    "AQ0CP0"
+  ],
+  [
+    "fundamental",
+    "AQ0CS0"
+  ],
+  [
+    "fundamentales",
+    "AQ0CP0"
+  ],
+  [
+    "f√∫nebre",
+    "AQ0CS0"
+  ],
+  [
+    "f√∫nebres",
+    "AQ0CP0"
+  ],
+  [
+    "furiosa",
+    "AQ0FS0"
+  ],
+  [
+    "furiosas",
+    "AQ0FP0"
+  ],
+  [
+    "furioso",
+    "AQ0MS0"
+  ],
+  [
+    "furiosos",
+    "AQ0MP0"
+  ],
+  [
+    "futbol√≠stica",
+    "AQ0FS0"
+  ],
+  [
+    "futbol√≠sticas",
+    "AQ0FP0"
+  ],
+  [
+    "futbol√≠stico",
+    "AQ0MS0"
+  ],
+  [
+    "futbol√≠sticos",
+    "AQ0MP0"
+  ],
+  [
+    "futura",
+    "AQ0FS0"
+  ],
+  [
+    "futuras",
+    "AQ0FP0"
+  ],
+  [
+    "futuro",
+    "AQ0MS0"
+  ],
+  [
+    "futuros",
+    "AQ0MP0"
+  ]
 ]

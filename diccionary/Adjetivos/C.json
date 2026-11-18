@@ -1,545 +1,2174 @@
 [
-  [ "calc·rea", "AQ0FS0" ],
-  [ "calc·reas", "AQ0FP0" ],
-  [ "calc·reo", "AQ0MS0" ],
-  [ "calc·reos", "AQ0MP0" ],
-  [ "c·lida", "AQ0FS0" ],
-  [ "c·lidas", "AQ0FP0" ],
-  [ "c·lido", "AQ0MS0" ],
-  [ "c·lidos", "AQ0MP0" ],
-  [ "caliente", "AQ0CS0" ],
-  [ "calientes", "AQ0CP0" ],
-  [ "callejera", "AQ0FS0" ],
-  [ "callejeras", "AQ0FP0" ],
-  [ "callejero", "AQ0MS0" ],
-  [ "callejeros", "AQ0MP0" ],
-  [ "calva", "AQ0FS0" ],
-  [ "calvas", "AQ0FP0" ],
-  [ "calvo", "AQ0MS0" ],
-  [ "calvos", "AQ0MP0" ],
-  [ "campesina", "AQ0FS0" ],
-  [ "campesinas", "AQ0FP0" ],
-  [ "campesino", "AQ0MS0" ],
-  [ "campesinos", "AQ0MP0" ],
-  [ "cantante", "AQ0CS0" ],
-  [ "cantantes", "AQ0CP0" ],
-  [ "capaces", "AQ0CP0" ],
-  [ "capaz", "AQ0CS0" ],
-  [ "capital", "AQ0CS0" ],
-  [ "capitales", "AQ0CP0" ],
-  [ "caprichosa", "AQ0FS0" ],
-  [ "caprichosas", "AQ0FP0" ],
-  [ "caprichoso", "AQ0MS0" ],
-  [ "caprichosos", "AQ0MP0" ],
-  [ "cara", "AQ0FS0" ],
-  [ "caracterÌstica", "AQ0FS0" ],
-  [ "caracterÌsticas", "AQ0FP0" ],
-  [ "caracterÌstico", "AQ0MS0" ],
-  [ "caracterÌsticos", "AQ0MP0" ],
-  [ "caras", "AQ0FP0" ],
-  [ "cardÌaca", "AQ0FS0" ],
-  [ "cardÌacas", "AQ0FP0" ],
-  [ "cardÌaco", "AQ0MS0" ],
-  [ "cardÌacos", "AQ0MP0" ],
-  [ "cariÒosa", "AQ0FS0" ],
-  [ "cariÒosas", "AQ0FP0" ],
-  [ "cariÒoso", "AQ0MS0" ],
-  [ "cariÒosos", "AQ0MP0" ],
-  [ "caro", "AQ0MS0" ],
-  [ "caros", "AQ0MP0" ],
-  [ "castellana", "AQ0FS0" ],
-  [ "castellanas", "AQ0FP0" ],
-  [ "castellano", "AQ0MS0" ],
-  [ "castellanos", "AQ0MP0" ],
-  [ "casual", "AQ0CS0" ],
-  [ "casuales", "AQ0CP0" ],
-  [ "catal·n", "AQ0MS0" ],
-  [ "catalana", "AQ0FS0" ],
-  [ "catalanas", "AQ0FP0" ],
-  [ "catalanes", "AQ0MP0" ],
-  [ "catalanista", "AQ0CS0" ],
-  [ "catalanistas", "AQ0CP0" ],
-  [ "catalanohablante", "AQ0CS0" ],
-  [ "catalanohablantes", "AQ0CP0" ],
-  [ "catÛlica", "AQ0FS0" ],
-  [ "catÛlicas", "AQ0FP0" ],
-  [ "catÛlico", "AQ0MS0" ],
-  [ "catÛlicos", "AQ0MP0" ],
-  [ "catorceava", "AO0FS0" ],
-  [ "catorceavas", "AO0FP0" ],
-  [ "catorceavo", "AO0MS0" ],
-  [ "catorceavos", "AO0MP0" ],
-  [ "causal", "AQ0CS0" ],
-  [ "causales", "AQ0CP0" ],
-  [ "cÈlebre", "AQ0CS0" ],
-  [ "cÈlebres", "AQ0CP0" ],
-  [ "celeste", "AQ0CS0" ],
-  [ "celestes", "AQ0CP0" ],
-  [ "celosa", "AQ0FS0" ],
-  [ "celosas", "AQ0FP0" ],
-  [ "celoso", "AQ0MS0" ],
-  [ "celosos", "AQ0MP0" ],
-  [ "celular", "AQ0CS0" ],
-  [ "celulares", "AQ0CP0" ],
-  [ "centÈsima", "AO0FS0" ],
-  [ "centÈsimas", "AO0FP0" ],
-  [ "centÈsimo", "AO0MS0" ],
-  [ "centÈsimos", "AO0MP0" ],
-  [ "central", "AQ0CS0" ],
-  [ "centrales", "AQ0CP0" ],
-  [ "c?ntupla", "AQ0FS0" ],
-  [ "c?ntuplas", "AQ0FP0" ],
-  [ "c?ntuple", "AQ0CS0" ],
-  [ "c?ntuples", "AQ0CP0" ],
-  [ "c?ntuplo", "AQ0MS0" ],
-  [ "c?ntuplos", "AQ0MP0" ],
-  [ "cercana", "AQ0FS0" ],
-  [ "cercanas", "AQ0FP0" ],
-  [ "cercano", "AQ0MS0" ],
-  [ "cercanos", "AQ0MP0" ],
-  [ "cerebral", "AQ0CS0" ],
-  [ "cerebrales", "AQ0CP0" ],
-  [ "cerrada", "AQ0FSP" ],
-  [ "cerradas", "AQ0FPP" ],
-  [ "cerrado", "AQ0MSP" ],
-  [ "cerrados", "AQ0MPP" ],
-  [ "certera", "AQ0FS0" ],
-  [ "certeras", "AQ0FP0" ],
-  [ "certero", "AQ0MS0" ],
-  [ "certeros", "AQ0MP0" ],
-  [ "china", "AQ0FS0" ],
-  [ "chinas", "AQ0FP0" ],
-  [ "chino", "AQ0MS0" ],
-  [ "chinos", "AQ0MP0" ],
-  [ "ciega", "AQ0FS0" ],
-  [ "ciegas", "AQ0FP0" ],
-  [ "ciego", "AQ0MS0" ],
-  [ "ciegos", "AQ0MP0" ],
-  [ "cienmilÈsima", "AO0FS0" ],
-  [ "cienmilÈsimas", "AO0FP0" ],
-  [ "cienmilÈsimo", "AO0MS0" ],
-  [ "cienmilÈsimos", "AO0MP0" ],
-  [ "cienmillonÈsima", "AO0FS0" ],
-  [ "cienmillonÈsimas", "AO0FP0" ],
-  [ "cienmillonÈsimo", "AO0MS0" ],
-  [ "cienmillonÈsimos", "AO0MP0" ],
-  [ "cienmilmillonÈsima", "AO0FS0" ],
-  [ "cienmilmillonÈsimas", "AO0FP0" ],
-  [ "cienmilmillonÈsimo", "AO0MS0" ],
-  [ "cienmilmillonÈsimos", "AO0MP0" ],
-  [ "cientÌfica", "AQ0FS0" ],
-  [ "cientÌficas", "AQ0FP0" ],
-  [ "cientÌfico", "AQ0MS0" ],
-  [ "cientÌficos", "AQ0MP0" ],
-  [ "cierta", "AQ0FS0" ],
-  [ "ciertas", "AQ0FP0" ],
-  [ "cierto", "AQ0MS0" ],
-  [ "ciertos", "AQ0MP0" ],
-  [ "cincuentaicincoava", "AO0FS0" ],
-  [ "cincuentaicincoavas", "AO0FP0" ],
-  [ "cincuentaicincoavo", "AO0MS0" ],
-  [ "cincuentaicincoavos", "AO0MP0" ],
-  [ "cincuentaicuatroava", "AO0FS0" ],
-  [ "cincuentaicuatroavas", "AO0FP0" ],
-  [ "cincuentaicuatroavo", "AO0MS0" ],
-  [ "cincuentaicuatroavos", "AO0MP0" ],
-  [ "cincuentaidosava", "AO0FS0" ],
-  [ "cincuentaidosavas", "AO0FP0" ],
-  [ "cincuentaidosavo", "AO0MS0" ],
-  [ "cincuentaidosavos", "AO0MP0" ],
-  [ "cincuentainueveava", "AO0FS0" ],
-  [ "cincuentainueveavas", "AO0FP0" ],
-  [ "cincuentainueveavo", "AO0MS0" ],
-  [ "cincuentainueveavos", "AO0MP0" ],
-  [ "cincuentaiochava", "AO0FS0" ],
-  [ "cincuentaiochavas", "AO0FP0" ],
-  [ "cincuentaiochavo", "AO0MS0" ],
-  [ "cincuentaiochavos", "AO0MP0" ],
-  [ "cincuentaiseisava", "AO0FS0" ],
-  [ "cincuentaiseisavas", "AO0FP0" ],
-  [ "cincuentaiseisavo", "AO0MS0" ],
-  [ "cincuentaiseisavos", "AO0MP0" ],
-  [ "cincuentaisieteava", "AO0FS0" ],
-  [ "cincuentaisieteavas", "AO0FP0" ],
-  [ "cincuentaisieteavo", "AO0MS0" ],
-  [ "cincuentaisieteavos", "AO0MP0" ],
-  [ "cincuentaitresava", "AO0FS0" ],
-  [ "cincuentaitresavas", "AO0FP0" ],
-  [ "cincuentaitresavo", "AO0MS0" ],
-  [ "cincuentaitresavos", "AO0MP0" ],
-  [ "cincuentaiunava", "AO0FS0" ],
-  [ "cincuentaiunavas", "AO0FP0" ],
-  [ "cincuentaiunavo", "AO0MS0" ],
-  [ "cincuentaiunavos", "AO0MP0" ],
-  [ "cincuentava", "AO0FS0" ],
-  [ "cincuentavas", "AO0FP0" ],
-  [ "cincuentavo", "AO0MS0" ],
-  [ "cincuentavos", "AO0MP0" ],
-  [ "cincuentÈsima", "AO0FS0" ],
-  [ "cincuentÈsimas", "AO0FP0" ],
-  [ "cincuentÈsimo", "AO0MS0" ],
-  [ "cincuentÈsimos", "AO0MP0" ],
-  [ "cinematogr·fica", "AQ0FS0" ],
-  [ "cinematogr·ficas", "AQ0FP0" ],
-  [ "cinematogr·fico", "AQ0MS0" ],
-  [ "cinematogr·ficos", "AQ0MP0" ],
-  [ "civil", "AQ0CS0" ],
-  [ "civiles", "AQ0CP0" ],
-  [ "clara", "AQ0FS0" ],
-  [ "claras", "AQ0FP0" ],
-  [ "claro", "AQ0MS0" ],
-  [ "claros", "AQ0MP0" ],
-  [ "cl·sica", "AQ0FS0" ],
-  [ "cl·sicas", "AQ0FP0" ],
-  [ "cl·sico", "AQ0MS0" ],
-  [ "cl·sicos", "AQ0MP0" ],
-  [ "clasista", "AQ0CS0" ],
-  [ "clasistas", "AQ0CP0" ],
-  [ "clim·tica", "AQ0FS0" ],
-  [ "clim·ticas", "AQ0FP0" ],
-  [ "clim·tico", "AQ0MS0" ],
-  [ "clim·ticos", "AQ0MP0" ],
-  [ "clÌnica", "AQ0FS0" ],
-  [ "clÌnicas", "AQ0FP0" ],
-  [ "clÛnico", "AQ0MS0" ],
-  [ "clÛnicos", "AQ0MP0" ],
-  [ "cognitiva", "AQ0FS0" ],
-  [ "cognitivas", "AQ0FP0" ],
-  [ "cognitivo", "AQ0MS0" ],
-  [ "cognitivos", "AQ0MP0" ],
-  [ "coherente", "AQ0CS0" ],
-  [ "coherentes", "AQ0CP0" ],
-  [ "colectiva", "AQ0FS0" ],
-  [ "colectivas", "AQ0FP0" ],
-  [ "colectivo", "AQ0MS0" ],
-  [ "colectivos", "AQ0MP0" ],
-  [ "colega", "AQ0CS0" ],
-  [ "colegas", "AQ0CP0" ],
-  [ "coloquial", "AQ0CS0" ],
-  [ "coloquiales", "AQ0CP0" ],
-  [ "colosal", "AQ0CS0" ],
-  [ "colosales", "AQ0CP0" ],
-  [ "comarcal", "AQ0CS0" ],
-  [ "comarcales", "AQ0CP0" ],
-  [ "comercial", "AQ0CS0" ],
-  [ "comerciales", "AQ0CP0" ],
-  [ "cÛmoda", "AQ0FS0" ],
-  [ "cÛmodas", "AQ0FP0" ],
-  [ "cÛmodo", "AQ0MS0" ],
-  [ "cÛmodos", "AQ0MP0" ],
-  [ "compacta", "AQ0FS0" ],
-  [ "compactas", "AQ0FP0" ],
-  [ "compacto", "AQ0MS0" ],
-  [ "compactos", "AQ0MP0" ],
-  [ "comparable", "AQ0CS0" ],
-  [ "comparables", "AQ0CP0" ],
-  [ "compatible", "AQ0CS0" ],
-  [ "compatibles", "AQ0CP0" ],
-  [ "compleja", "AQ0FS0" ],
-  [ "complejas", "AQ0FP0" ],
-  [ "complejo", "AQ0MS0" ],
-  [ "complejos", "AQ0MP0" ],
-  [ "complementaria", "AQ0FS0" ],
-  [ "complementarias", "AQ0FP0" ],
-  [ "complementario", "AQ0MS0" ],
-  [ "complementarios", "AQ0MP0" ],
-  [ "completa", "AQ0FS0" ],
-  [ "completas", "AQ0FP0" ],
-  [ "completo", "AQ0MS0" ],
-  [ "completos", "AQ0MP0" ],
-  [ "complicada", "AQ0FSP" ],
-  [ "complicadas", "AQ0FPP" ],
-  [ "complicado", "AQ0MSP" ],
-  [ "complicados", "AQ0MPP" ],
-  [ "comprensible", "AQ0CS0" ],
-  [ "comprensibles", "AQ0CP0" ],
-  [ "comprensiva", "AQ0FS0" ],
-  [ "comprensivas", "AQ0FP0" ],
-  [ "comprensivo", "AQ0MS0" ],
-  [ "comprensivos", "AQ0MP0" ],
-  [ "com˙n", "AQ0CS0" ],
-  [ "comunes", "AQ0CP0" ],
-  [ "comunista", "AQ0CS0" ],
-  [ "comunistas", "AQ0CP0" ],
-  [ "comunitaria", "AQ0FS0" ],
-  [ "comunitarias", "AQ0FP0" ],
-  [ "comunitario", "AQ0MS0" ],
-  [ "comunitarios", "AQ0MP0" ],
-  [ "conceptual", "AQ0CS0" ],
-  [ "conceptuales", "AQ0CP0" ],
-  [ "concreta", "AQ0FS0" ],
-  [ "concretas", "AQ0FP0" ],
-  [ "concreto", "AQ0MS0" ],
-  [ "concretos", "AQ0MP0" ],
-  [ "confusa", "AQ0FS0" ],
-  [ "confusas", "AQ0FP0" ],
-  [ "confuso", "AQ0MS0" ],
-  [ "confusos", "AQ0MP0" ],
-  [ "conjunta", "AQ0FS0" ],
-  [ "conjuntas", "AQ0FP0" ],
-  [ "conjunto", "AQ0MS0" ],
-  [ "conjuntos", "AQ0MP0" ],
-  [ "consciente", "AQ0CS0" ],
-  [ "conscientes", "AQ0CP0" ],
-  [ "consecuente", "AQ0CS0" ],
-  [ "consecuentes", "AQ0CP0" ],
-  [ "consecutiva", "AQ0FS0" ],
-  [ "consecutivas", "AQ0FP0" ],
-  [ "consecutivo", "AQ0MS0" ],
-  [ "consecutivos", "AQ0MP0" ],
-  [ "conservador", "AQ0MS0" ],
-  [ "conservadora", "AQ0FS0" ],
-  [ "conservadoras", "AQ0FP0" ],
-  [ "conservadores", "AQ0MP0" ],
-  [ "considerable", "AQ0CS0" ],
-  [ "considerables", "AQ0CP0" ],
-  [ "consiguiente", "AQ0CS0" ],
-  [ "consiguientes", "AQ0CP0" ],
-  [ "consistente", "AQ0CS0" ],
-  [ "consistentes", "AQ0CP0" ],
-  [ "constante", "AQ0CS0" ],
-  [ "constantes", "AQ0CP0" ],
-  [ "constitucional", "AQ0CS0" ],
-  [ "constitucionales", "AQ0CP0" ],
-  [ "contempor·nea", "AQ0FS0" ],
-  [ "contempor·neas", "AQ0FP0" ],
-  [ "contempor·neo", "AQ0MS0" ],
-  [ "contempor·neos", "AQ0MP0" ],
-  [ "contenta", "AQ0FS0" ],
-  [ "contentas", "AQ0FP0" ],
-  [ "contento", "AQ0MS0" ],
-  [ "contentos", "AQ0MP0" ],
-  [ "continental", "AQ0CS0" ],
-  [ "continentales", "AQ0CP0" ],
-  [ "continua", "AQ0FS0" ],
-  [ "continuas", "AQ0FP0" ],
-  [ "continuo", "AQ0MS0" ],
-  [ "continuos", "AQ0MP0" ],
-  [ "contractual", "AQ0CS0" ],
-  [ "contractuales", "AQ0CP0" ],
-  [ "contradictoria", "AQ0FS0" ],
-  [ "contradictorias", "AQ0FP0" ],
-  [ "contradictorio", "AQ0MS0" ],
-  [ "contradictorios", "AQ0MP0" ],
-  [ "contraria", "AQ0FS0" ],
-  [ "contrarias", "AQ0FP0" ],
-  [ "contrario", "AQ0MS0" ],
-  [ "contrarios", "AQ0MP0" ],
-  [ "convencional", "AQ0CS0" ],
-  [ "convencionales", "AQ0CP0" ],
-  [ "conveniente", "AQ0CS0" ],
-  [ "convenientes", "AQ0CP0" ],
-  [ "convincente", "AQ0CS0" ],
-  [ "convincentes", "AQ0CP0" ],
-  [ "cordial", "AQ0CS0" ],
-  [ "cordiales", "AQ0CP0" ],
-  [ "corporal", "AQ0CS0" ],
-  [ "corporales", "AQ0CP0" ],
-  [ "correcta", "AQ0FS0" ],
-  [ "correctas", "AQ0FP0" ],
-  [ "correcto", "AQ0MS0" ],
-  [ "correctos", "AQ0MP0" ],
-  [ "correspondiente", "AQ0CS0" ],
-  [ "correspondientes", "AQ0CP0" ],
-  [ "corriente", "AQ0CS0" ],
-  [ "corrientes", "AQ0CP0" ],
-  [ "corta", "AQ0FS0" ],
-  [ "cortas", "AQ0FP0" ],
-  [ "cortesana", "AQ0FS0" ],
-  [ "cortesanas", "AQ0FP0" ],
-  [ "cortesano", "AQ0MS0" ],
-  [ "cortesanos", "AQ0MP0" ],
-  [ "corto", "AQ0MS0" ],
-  [ "cortos", "AQ0MP0" ],
-  [ "cÛsmica", "AQ0FS0" ],
-  [ "cÛsmicas", "AQ0FP0" ],
-  [ "cÛsmico", "AQ0MS0" ],
-  [ "cÛsmicos", "AQ0MP0" ],
-  [ "costera", "AQ0FS0" ],
-  [ "costeras", "AQ0FP0" ],
-  [ "costero", "AQ0MS0" ],
-  [ "costeros", "AQ0MP0" ],
-  [ "costosa", "AQ0FS0" ],
-  [ "costosas", "AQ0FP0" ],
-  [ "costoso", "AQ0MS0" ],
-  [ "costosos", "AQ0MP0" ],
-  [ "cotidiana", "AQ0FS0" ],
-  [ "cotidianas", "AQ0FP0" ],
-  [ "cotidiano", "AQ0MS0" ],
-  [ "cotidianos", "AQ0MP0" ],
-  [ "creativa", "AQ0FS0" ],
-  [ "creativas", "AQ0FP0" ],
-  [ "creativo", "AQ0MS0" ],
-  [ "creativos", "AQ0MP0" ],
-  [ "creciente", "AQ0CS0" ],
-  [ "crecientes", "AQ0CP0" ],
-  [ "crediticia", "AQ0FS0" ],
-  [ "crediticias", "AQ0FP0" ],
-  [ "crediticio", "AQ0MS0" ],
-  [ "crediticios", "AQ0MP0" ],
-  [ "criminal", "AQ0CS0" ],
-  [ "criminales", "AQ0CP0" ],
-  [ "cristiana", "AQ0FS0" ],
-  [ "cristianas", "AQ0FP0" ],
-  [ "cristiano", "AQ0MS0" ],
-  [ "cristianos", "AQ0MP0" ],
-  [ "crÌtica", "AQ0FS0" ],
-  [ "crÌticas", "AQ0FP0" ],
-  [ "crÌtico", "AQ0MS0" ],
-  [ "crÌticos", "AQ0MP0" ],
-  [ "crÛnica", "AQ0FS0" ],
-  [ "crÛnicas", "AQ0FP0" ],
-  [ "crÛnico", "AQ0MS0" ],
-  [ "crÛnicos", "AQ0MP0" ],
-  [ "cronolÛgica", "AQ0FS0" ],
-  [ "cronolÛgicas", "AQ0FP0" ],
-  [ "cronolÛgico", "AQ0MS0" ],
-  [ "cronolÛgicos", "AQ0MP0" ],
-  [ "crucial", "AQ0CS0" ],
-  [ "cruciales", "AQ0CP0" ],
-  [ "cruda", "AQ0FS0" ],
-  [ "crudas", "AQ0FP0" ],
-  [ "crudo", "AQ0MS0" ],
-  [ "crudos", "AQ0MP0" ],
-  [ "cruel", "AQ0CS0" ],
-  [ "crueles", "AQ0CP0" ],
-  [ "cuadrada", "AQ0FS0" ],
-  [ "cuadradas", "AQ0FP0" ],
-  [ "cuadrado", "AQ0MS0" ],
-  [ "cuadrados", "AQ0MP0" ],
-  [ "cuadragÈsima", "AO0FS0" ],
-  [ "cuadragÈsimas", "AO0FP0" ],
-  [ "cuadragÈsimo", "AO0MS0" ],
-  [ "cuadragesimoctava", "AO0FS0" ],
-  [ "cuadragesimoctavas", "AO0FP0" ],
-  [ "cuadragesimoctavo", "AO0MS0" ],
-  [ "cuadragesimoctavos", "AO0MP0" ],
-  [ "cuadragesimonona", "AO0FS0" ],
-  [ "cuadragesimononas", "AO0FP0" ],
-  [ "cuadragesimonono", "AO0MS0" ],
-  [ "cuadragesimononos", "AO0MP0" ],
-  [ "cuadragesimonovena", "AO0FS0" ],
-  [ "cuadragesimonovenas", "AO0FP0" ],
-  [ "cuadragesimonoveno", "AO0MS0" ],
-  [ "cuadragesimonovenos", "AO0MP0" ],
-  [ "cuadragesimoprimera", "AO0FS0" ],
-  [ "cuadragesimoprimeras", "AO0FP0" ],
-  [ "cuadragesimoprimero", "AO0MS0" ],
-  [ "cuadragesimoprimeros", "AO0MP0" ],
-  [ "cuadragesimoquinta", "AO0FS0" ],
-  [ "cuadragesimoquintas", "AO0FP0" ],
-  [ "cuadragesimoquinto", "AO0MS0" ],
-  [ "cuadragesimoquintos", "AO0MP0" ],
-  [ "cuadragÈsimos", "AO0MP0" ],
-  [ "cuadragesimosegunda", "AO0FS0" ],
-  [ "cuadragesimosegundas", "AO0FP0" ],
-  [ "cuadragesimosegundo", "AO0MS0" ],
-  [ "cuadragesimosegundos", "AO0MP0" ],
-  [ "cuadragesimosÈptima", "AO0FS0" ],
-  [ "cuadragesimosÈptimas", "AO0FP0" ],
-  [ "cuadragesimosÈptimo", "AO0MS0" ],
-  [ "cuadragesimosÈptimos", "AO0MP0" ],
-  [ "cuadragesimosexta", "AO0FS0" ],
-  [ "cuadragesimosextas", "AO0FP0" ],
-  [ "cuadragesimosexto", "AO0MS0" ],
-  [ "cuadragesimosextos", "AO0MP0" ],
-  [ "cuadragesimotercera", "AO0FS0" ],
-  [ "cuadragesimoterceras", "AO0FP0" ],
-  [ "cuadragesimotercero", "AO0MS0" ],
-  [ "cuadragesimoterceros", "AO0MP0" ],
-  [ "cuadringentÈsima", "AO0FS0" ],
-  [ "cuadringentÈsimas", "AO0FP0" ],
-  [ "cuadringentÈsimo", "AO0MS0" ],
-  [ "cuadringentÈsimos", "AO0MP0" ],
-  [ "cu·drupla", "AQ0FS0" ],
-  [ "cu·druplas", "AQ0FP0" ],
-  [ "cu·druple", "AQ0CS0" ],
-  [ "cu·druples", "AQ0CP0" ],
-  [ "cu·druplo", "AQ0MS0" ],
-  [ "cu·druplos", "AQ0MP0" ],
-  [ "cualitativa", "AQ0FS0" ],
-  [ "cualitativas", "AQ0FP0" ],
-  [ "cualitativo", "AQ0MS0" ],
-  [ "cualitativos", "AQ0MP0" ],
-  [ "cu·ntica", "AQ0FS0" ],
-  [ "cu·nticas", "AQ0FP0" ],
-  [ "cu·ntico", "AQ0MS0" ],
-  [ "cu·nticos", "AQ0MP0" ],
-  [ "cuantitativa", "AQ0FS0" ],
-  [ "cuantitativas", "AQ0FP0" ],
-  [ "cuantitativo", "AQ0MS0" ],
-  [ "cuantitativos", "AQ0MP0" ],
-  [ "cuarentaicincoava", "AO0FS0" ],
-  [ "cuarentaicincoavas", "AO0FP0" ],
-  [ "cuarentaicincoavo", "AO0MS0" ],
-  [ "cuarentaicincoavos", "AO0MP0" ],
-  [ "cuarentaicuatroava", "AO0FS0" ],
-  [ "cuarentaicuatroavas", "AO0FP0" ],
-  [ "cuarentaicuatroavo", "AO0MS0" ],
-  [ "cuarentaicuatroavos", "AO0MP0" ],
-  [ "cuarentaidosava", "AO0FS0" ],
-  [ "cuarentaidosavas", "AO0FP0" ],
-  [ "cuarentaidosavo", "AO0MS0" ],
-  [ "cuarentaidosavos", "AO0MP0" ],
-  [ "cuarentainueveava", "AO0FS0" ],
-  [ "cuarentainueveavas", "AO0FP0" ],
-  [ "cuarentainueveavo", "AO0MS0" ],
-  [ "cuarentainueveavos", "AO0MP0" ],
-  [ "cuarentaiochava", "AO0FS0" ],
-  [ "cuarentaiochavas", "AO0FP0" ],
-  [ "cuarentaiochavo", "AO0MS0" ],
-  [ "cuarentaiochavos", "AO0MP0" ],
-  [ "cuarentaiseisava", "AO0FS0" ],
-  [ "cuarentaiseisavas", "AO0FP0" ],
-  [ "cuarentaiseisavo", "AO0MS0" ],
-  [ "cuarentaiseisavos", "AO0MP0" ],
-  [ "cuarentaisieteava", "AO0FS0" ],
-  [ "cuarentaisieteavas", "AO0FP0" ],
-  [ "cuarentaisieteavo", "AO0MS0" ],
-  [ "cuarentaisieteavos", "AO0MP0" ],
-  [ "cuarentaitresava", "AO0FS0" ],
-  [ "cuarentaitresavas", "AO0FP0" ],
-  [ "cuarentaitresavo", "AO0MS0" ],
-  [ "cuarentaitresavos", "AO0MP0" ],
-  [ "cuarentaiunava", "AO0FS0" ],
-  [ "cuarentaiunavas", "AO0FP0" ],
-  [ "cuarentaiunavo", "AO0MS0" ],
-  [ "cuarentaiunavos", "AO0MP0" ],
-  [ "cuarentava", "AO0FS0" ],
-  [ "cuarentavas", "AO0FP0" ],
-  [ "cuarentavo", "AO0MS0" ],
-  [ "cuarentavos", "AO0MP0" ],
-  [ "cuarta", "AO0FS0" ],
-  [ "cuartas", "AO0FP0" ],
-  [ "cuarto", "AO0MS0" ],
-  [ "cuartos", "AO0MP0" ],
-  [ "cuaternaria", "AQ0FS0" ],
-  [ "cuaternarias", "AQ0FP0" ],
-  [ "cuaternario", "AQ0MS0" ],
-  [ "cuaternarios", "AQ0MP0" ],
-  [ "cuatrocientosava", "AO0FS0" ],
-  [ "cuatrocientosavas", "AO0FP0" ],
-  [ "cuatrocientosavo", "AO0MS0" ],
-  [ "cuatrocientosavos", "AO0MP0" ],
-  [ "cubana", "AQ0FS0" ],
-  [ "cubanas", "AQ0FP0" ],
-  [ "cubano", "AQ0MS0" ],
-  [ "cubanos", "AQ0MP0" ],
-  [ "cubierta", "AQ0FSP" ],
-  [ "cubiertas", "AQ0FPP" ],
-  [ "cubierto", "AQ0MSP" ],
-  [ "cubiertos", "AQ0MPP" ],
-  [ "culpable", "AQ0CS0" ],
-  [ "culpables", "AQ0CP0" ],
-  [ "culta", "AQ0FS0" ],
-  [ "cultas", "AQ0FP0" ],
-  [ "culto", "AQ0MS0" ],
-  [ "cultos", "AQ0MP0" ],
-  [ "cultural", "AQ0CS0" ],
-  [ "culturales", "AQ0CP0" ],
-  [ "cum_laude", "AQ0CN0" ],
-  [ "curiosa", "AQ0FS0" ],
-  [ "curiosas", "AQ0FP0" ],
-  [ "curioso", "AQ0MS0" ],
-  [ "curiosos", "AQ0MP0" ]
+  [
+    "calc√°rea",
+    "AQ0FS0"
+  ],
+  [
+    "calc√°reas",
+    "AQ0FP0"
+  ],
+  [
+    "calc√°reo",
+    "AQ0MS0"
+  ],
+  [
+    "calc√°reos",
+    "AQ0MP0"
+  ],
+  [
+    "c√°lida",
+    "AQ0FS0"
+  ],
+  [
+    "c√°lidas",
+    "AQ0FP0"
+  ],
+  [
+    "c√°lido",
+    "AQ0MS0"
+  ],
+  [
+    "c√°lidos",
+    "AQ0MP0"
+  ],
+  [
+    "caliente",
+    "AQ0CS0"
+  ],
+  [
+    "calientes",
+    "AQ0CP0"
+  ],
+  [
+    "callejera",
+    "AQ0FS0"
+  ],
+  [
+    "callejeras",
+    "AQ0FP0"
+  ],
+  [
+    "callejero",
+    "AQ0MS0"
+  ],
+  [
+    "callejeros",
+    "AQ0MP0"
+  ],
+  [
+    "calva",
+    "AQ0FS0"
+  ],
+  [
+    "calvas",
+    "AQ0FP0"
+  ],
+  [
+    "calvo",
+    "AQ0MS0"
+  ],
+  [
+    "calvos",
+    "AQ0MP0"
+  ],
+  [
+    "campesina",
+    "AQ0FS0"
+  ],
+  [
+    "campesinas",
+    "AQ0FP0"
+  ],
+  [
+    "campesino",
+    "AQ0MS0"
+  ],
+  [
+    "campesinos",
+    "AQ0MP0"
+  ],
+  [
+    "cantante",
+    "AQ0CS0"
+  ],
+  [
+    "cantantes",
+    "AQ0CP0"
+  ],
+  [
+    "capaces",
+    "AQ0CP0"
+  ],
+  [
+    "capaz",
+    "AQ0CS0"
+  ],
+  [
+    "capital",
+    "AQ0CS0"
+  ],
+  [
+    "capitales",
+    "AQ0CP0"
+  ],
+  [
+    "caprichosa",
+    "AQ0FS0"
+  ],
+  [
+    "caprichosas",
+    "AQ0FP0"
+  ],
+  [
+    "caprichoso",
+    "AQ0MS0"
+  ],
+  [
+    "caprichosos",
+    "AQ0MP0"
+  ],
+  [
+    "cara",
+    "AQ0FS0"
+  ],
+  [
+    "caracter√≠stica",
+    "AQ0FS0"
+  ],
+  [
+    "caracter√≠sticas",
+    "AQ0FP0"
+  ],
+  [
+    "caracter√≠stico",
+    "AQ0MS0"
+  ],
+  [
+    "caracter√≠sticos",
+    "AQ0MP0"
+  ],
+  [
+    "caras",
+    "AQ0FP0"
+  ],
+  [
+    "card√≠aca",
+    "AQ0FS0"
+  ],
+  [
+    "card√≠acas",
+    "AQ0FP0"
+  ],
+  [
+    "card√≠aco",
+    "AQ0MS0"
+  ],
+  [
+    "card√≠acos",
+    "AQ0MP0"
+  ],
+  [
+    "cari√±osa",
+    "AQ0FS0"
+  ],
+  [
+    "cari√±osas",
+    "AQ0FP0"
+  ],
+  [
+    "cari√±oso",
+    "AQ0MS0"
+  ],
+  [
+    "cari√±osos",
+    "AQ0MP0"
+  ],
+  [
+    "caro",
+    "AQ0MS0"
+  ],
+  [
+    "caros",
+    "AQ0MP0"
+  ],
+  [
+    "castellana",
+    "AQ0FS0"
+  ],
+  [
+    "castellanas",
+    "AQ0FP0"
+  ],
+  [
+    "castellano",
+    "AQ0MS0"
+  ],
+  [
+    "castellanos",
+    "AQ0MP0"
+  ],
+  [
+    "casual",
+    "AQ0CS0"
+  ],
+  [
+    "casuales",
+    "AQ0CP0"
+  ],
+  [
+    "catal√°n",
+    "AQ0MS0"
+  ],
+  [
+    "catalana",
+    "AQ0FS0"
+  ],
+  [
+    "catalanas",
+    "AQ0FP0"
+  ],
+  [
+    "catalanes",
+    "AQ0MP0"
+  ],
+  [
+    "catalanista",
+    "AQ0CS0"
+  ],
+  [
+    "catalanistas",
+    "AQ0CP0"
+  ],
+  [
+    "catalanohablante",
+    "AQ0CS0"
+  ],
+  [
+    "catalanohablantes",
+    "AQ0CP0"
+  ],
+  [
+    "cat√≥lica",
+    "AQ0FS0"
+  ],
+  [
+    "cat√≥licas",
+    "AQ0FP0"
+  ],
+  [
+    "cat√≥lico",
+    "AQ0MS0"
+  ],
+  [
+    "cat√≥licos",
+    "AQ0MP0"
+  ],
+  [
+    "catorceava",
+    "AO0FS0"
+  ],
+  [
+    "catorceavas",
+    "AO0FP0"
+  ],
+  [
+    "catorceavo",
+    "AO0MS0"
+  ],
+  [
+    "catorceavos",
+    "AO0MP0"
+  ],
+  [
+    "causal",
+    "AQ0CS0"
+  ],
+  [
+    "causales",
+    "AQ0CP0"
+  ],
+  [
+    "c√©lebre",
+    "AQ0CS0"
+  ],
+  [
+    "c√©lebres",
+    "AQ0CP0"
+  ],
+  [
+    "celeste",
+    "AQ0CS0"
+  ],
+  [
+    "celestes",
+    "AQ0CP0"
+  ],
+  [
+    "celosa",
+    "AQ0FS0"
+  ],
+  [
+    "celosas",
+    "AQ0FP0"
+  ],
+  [
+    "celoso",
+    "AQ0MS0"
+  ],
+  [
+    "celosos",
+    "AQ0MP0"
+  ],
+  [
+    "celular",
+    "AQ0CS0"
+  ],
+  [
+    "celulares",
+    "AQ0CP0"
+  ],
+  [
+    "cent√©sima",
+    "AO0FS0"
+  ],
+  [
+    "cent√©simas",
+    "AO0FP0"
+  ],
+  [
+    "cent√©simo",
+    "AO0MS0"
+  ],
+  [
+    "cent√©simos",
+    "AO0MP0"
+  ],
+  [
+    "central",
+    "AQ0CS0"
+  ],
+  [
+    "centrales",
+    "AQ0CP0"
+  ],
+  [
+    "c?ntupla",
+    "AQ0FS0"
+  ],
+  [
+    "c?ntuplas",
+    "AQ0FP0"
+  ],
+  [
+    "c?ntuple",
+    "AQ0CS0"
+  ],
+  [
+    "c?ntuples",
+    "AQ0CP0"
+  ],
+  [
+    "c?ntuplo",
+    "AQ0MS0"
+  ],
+  [
+    "c?ntuplos",
+    "AQ0MP0"
+  ],
+  [
+    "cercana",
+    "AQ0FS0"
+  ],
+  [
+    "cercanas",
+    "AQ0FP0"
+  ],
+  [
+    "cercano",
+    "AQ0MS0"
+  ],
+  [
+    "cercanos",
+    "AQ0MP0"
+  ],
+  [
+    "cerebral",
+    "AQ0CS0"
+  ],
+  [
+    "cerebrales",
+    "AQ0CP0"
+  ],
+  [
+    "cerrada",
+    "AQ0FSP"
+  ],
+  [
+    "cerradas",
+    "AQ0FPP"
+  ],
+  [
+    "cerrado",
+    "AQ0MSP"
+  ],
+  [
+    "cerrados",
+    "AQ0MPP"
+  ],
+  [
+    "certera",
+    "AQ0FS0"
+  ],
+  [
+    "certeras",
+    "AQ0FP0"
+  ],
+  [
+    "certero",
+    "AQ0MS0"
+  ],
+  [
+    "certeros",
+    "AQ0MP0"
+  ],
+  [
+    "china",
+    "AQ0FS0"
+  ],
+  [
+    "chinas",
+    "AQ0FP0"
+  ],
+  [
+    "chino",
+    "AQ0MS0"
+  ],
+  [
+    "chinos",
+    "AQ0MP0"
+  ],
+  [
+    "ciega",
+    "AQ0FS0"
+  ],
+  [
+    "ciegas",
+    "AQ0FP0"
+  ],
+  [
+    "ciego",
+    "AQ0MS0"
+  ],
+  [
+    "ciegos",
+    "AQ0MP0"
+  ],
+  [
+    "cienmil√©sima",
+    "AO0FS0"
+  ],
+  [
+    "cienmil√©simas",
+    "AO0FP0"
+  ],
+  [
+    "cienmil√©simo",
+    "AO0MS0"
+  ],
+  [
+    "cienmil√©simos",
+    "AO0MP0"
+  ],
+  [
+    "cienmillon√©sima",
+    "AO0FS0"
+  ],
+  [
+    "cienmillon√©simas",
+    "AO0FP0"
+  ],
+  [
+    "cienmillon√©simo",
+    "AO0MS0"
+  ],
+  [
+    "cienmillon√©simos",
+    "AO0MP0"
+  ],
+  [
+    "cienmilmillon√©sima",
+    "AO0FS0"
+  ],
+  [
+    "cienmilmillon√©simas",
+    "AO0FP0"
+  ],
+  [
+    "cienmilmillon√©simo",
+    "AO0MS0"
+  ],
+  [
+    "cienmilmillon√©simos",
+    "AO0MP0"
+  ],
+  [
+    "cient√≠fica",
+    "AQ0FS0"
+  ],
+  [
+    "cient√≠ficas",
+    "AQ0FP0"
+  ],
+  [
+    "cient√≠fico",
+    "AQ0MS0"
+  ],
+  [
+    "cient√≠ficos",
+    "AQ0MP0"
+  ],
+  [
+    "cierta",
+    "AQ0FS0"
+  ],
+  [
+    "ciertas",
+    "AQ0FP0"
+  ],
+  [
+    "cierto",
+    "AQ0MS0"
+  ],
+  [
+    "ciertos",
+    "AQ0MP0"
+  ],
+  [
+    "cincuentaicincoava",
+    "AO0FS0"
+  ],
+  [
+    "cincuentaicincoavas",
+    "AO0FP0"
+  ],
+  [
+    "cincuentaicincoavo",
+    "AO0MS0"
+  ],
+  [
+    "cincuentaicincoavos",
+    "AO0MP0"
+  ],
+  [
+    "cincuentaicuatroava",
+    "AO0FS0"
+  ],
+  [
+    "cincuentaicuatroavas",
+    "AO0FP0"
+  ],
+  [
+    "cincuentaicuatroavo",
+    "AO0MS0"
+  ],
+  [
+    "cincuentaicuatroavos",
+    "AO0MP0"
+  ],
+  [
+    "cincuentaidosava",
+    "AO0FS0"
+  ],
+  [
+    "cincuentaidosavas",
+    "AO0FP0"
+  ],
+  [
+    "cincuentaidosavo",
+    "AO0MS0"
+  ],
+  [
+    "cincuentaidosavos",
+    "AO0MP0"
+  ],
+  [
+    "cincuentainueveava",
+    "AO0FS0"
+  ],
+  [
+    "cincuentainueveavas",
+    "AO0FP0"
+  ],
+  [
+    "cincuentainueveavo",
+    "AO0MS0"
+  ],
+  [
+    "cincuentainueveavos",
+    "AO0MP0"
+  ],
+  [
+    "cincuentaiochava",
+    "AO0FS0"
+  ],
+  [
+    "cincuentaiochavas",
+    "AO0FP0"
+  ],
+  [
+    "cincuentaiochavo",
+    "AO0MS0"
+  ],
+  [
+    "cincuentaiochavos",
+    "AO0MP0"
+  ],
+  [
+    "cincuentaiseisava",
+    "AO0FS0"
+  ],
+  [
+    "cincuentaiseisavas",
+    "AO0FP0"
+  ],
+  [
+    "cincuentaiseisavo",
+    "AO0MS0"
+  ],
+  [
+    "cincuentaiseisavos",
+    "AO0MP0"
+  ],
+  [
+    "cincuentaisieteava",
+    "AO0FS0"
+  ],
+  [
+    "cincuentaisieteavas",
+    "AO0FP0"
+  ],
+  [
+    "cincuentaisieteavo",
+    "AO0MS0"
+  ],
+  [
+    "cincuentaisieteavos",
+    "AO0MP0"
+  ],
+  [
+    "cincuentaitresava",
+    "AO0FS0"
+  ],
+  [
+    "cincuentaitresavas",
+    "AO0FP0"
+  ],
+  [
+    "cincuentaitresavo",
+    "AO0MS0"
+  ],
+  [
+    "cincuentaitresavos",
+    "AO0MP0"
+  ],
+  [
+    "cincuentaiunava",
+    "AO0FS0"
+  ],
+  [
+    "cincuentaiunavas",
+    "AO0FP0"
+  ],
+  [
+    "cincuentaiunavo",
+    "AO0MS0"
+  ],
+  [
+    "cincuentaiunavos",
+    "AO0MP0"
+  ],
+  [
+    "cincuentava",
+    "AO0FS0"
+  ],
+  [
+    "cincuentavas",
+    "AO0FP0"
+  ],
+  [
+    "cincuentavo",
+    "AO0MS0"
+  ],
+  [
+    "cincuentavos",
+    "AO0MP0"
+  ],
+  [
+    "cincuent√©sima",
+    "AO0FS0"
+  ],
+  [
+    "cincuent√©simas",
+    "AO0FP0"
+  ],
+  [
+    "cincuent√©simo",
+    "AO0MS0"
+  ],
+  [
+    "cincuent√©simos",
+    "AO0MP0"
+  ],
+  [
+    "cinematogr√°fica",
+    "AQ0FS0"
+  ],
+  [
+    "cinematogr√°ficas",
+    "AQ0FP0"
+  ],
+  [
+    "cinematogr√°fico",
+    "AQ0MS0"
+  ],
+  [
+    "cinematogr√°ficos",
+    "AQ0MP0"
+  ],
+  [
+    "civil",
+    "AQ0CS0"
+  ],
+  [
+    "civiles",
+    "AQ0CP0"
+  ],
+  [
+    "clara",
+    "AQ0FS0"
+  ],
+  [
+    "claras",
+    "AQ0FP0"
+  ],
+  [
+    "claro",
+    "AQ0MS0"
+  ],
+  [
+    "claros",
+    "AQ0MP0"
+  ],
+  [
+    "cl√°sica",
+    "AQ0FS0"
+  ],
+  [
+    "cl√°sicas",
+    "AQ0FP0"
+  ],
+  [
+    "cl√°sico",
+    "AQ0MS0"
+  ],
+  [
+    "cl√°sicos",
+    "AQ0MP0"
+  ],
+  [
+    "clasista",
+    "AQ0CS0"
+  ],
+  [
+    "clasistas",
+    "AQ0CP0"
+  ],
+  [
+    "clim√°tica",
+    "AQ0FS0"
+  ],
+  [
+    "clim√°ticas",
+    "AQ0FP0"
+  ],
+  [
+    "clim√°tico",
+    "AQ0MS0"
+  ],
+  [
+    "clim√°ticos",
+    "AQ0MP0"
+  ],
+  [
+    "cl√≠nica",
+    "AQ0FS0"
+  ],
+  [
+    "cl√≠nicas",
+    "AQ0FP0"
+  ],
+  [
+    "cl√≥nico",
+    "AQ0MS0"
+  ],
+  [
+    "cl√≥nicos",
+    "AQ0MP0"
+  ],
+  [
+    "cognitiva",
+    "AQ0FS0"
+  ],
+  [
+    "cognitivas",
+    "AQ0FP0"
+  ],
+  [
+    "cognitivo",
+    "AQ0MS0"
+  ],
+  [
+    "cognitivos",
+    "AQ0MP0"
+  ],
+  [
+    "coherente",
+    "AQ0CS0"
+  ],
+  [
+    "coherentes",
+    "AQ0CP0"
+  ],
+  [
+    "colectiva",
+    "AQ0FS0"
+  ],
+  [
+    "colectivas",
+    "AQ0FP0"
+  ],
+  [
+    "colectivo",
+    "AQ0MS0"
+  ],
+  [
+    "colectivos",
+    "AQ0MP0"
+  ],
+  [
+    "colega",
+    "AQ0CS0"
+  ],
+  [
+    "colegas",
+    "AQ0CP0"
+  ],
+  [
+    "coloquial",
+    "AQ0CS0"
+  ],
+  [
+    "coloquiales",
+    "AQ0CP0"
+  ],
+  [
+    "colosal",
+    "AQ0CS0"
+  ],
+  [
+    "colosales",
+    "AQ0CP0"
+  ],
+  [
+    "comarcal",
+    "AQ0CS0"
+  ],
+  [
+    "comarcales",
+    "AQ0CP0"
+  ],
+  [
+    "comercial",
+    "AQ0CS0"
+  ],
+  [
+    "comerciales",
+    "AQ0CP0"
+  ],
+  [
+    "c√≥moda",
+    "AQ0FS0"
+  ],
+  [
+    "c√≥modas",
+    "AQ0FP0"
+  ],
+  [
+    "c√≥modo",
+    "AQ0MS0"
+  ],
+  [
+    "c√≥modos",
+    "AQ0MP0"
+  ],
+  [
+    "compacta",
+    "AQ0FS0"
+  ],
+  [
+    "compactas",
+    "AQ0FP0"
+  ],
+  [
+    "compacto",
+    "AQ0MS0"
+  ],
+  [
+    "compactos",
+    "AQ0MP0"
+  ],
+  [
+    "comparable",
+    "AQ0CS0"
+  ],
+  [
+    "comparables",
+    "AQ0CP0"
+  ],
+  [
+    "compatible",
+    "AQ0CS0"
+  ],
+  [
+    "compatibles",
+    "AQ0CP0"
+  ],
+  [
+    "compleja",
+    "AQ0FS0"
+  ],
+  [
+    "complejas",
+    "AQ0FP0"
+  ],
+  [
+    "complejo",
+    "AQ0MS0"
+  ],
+  [
+    "complejos",
+    "AQ0MP0"
+  ],
+  [
+    "complementaria",
+    "AQ0FS0"
+  ],
+  [
+    "complementarias",
+    "AQ0FP0"
+  ],
+  [
+    "complementario",
+    "AQ0MS0"
+  ],
+  [
+    "complementarios",
+    "AQ0MP0"
+  ],
+  [
+    "completa",
+    "AQ0FS0"
+  ],
+  [
+    "completas",
+    "AQ0FP0"
+  ],
+  [
+    "completo",
+    "AQ0MS0"
+  ],
+  [
+    "completos",
+    "AQ0MP0"
+  ],
+  [
+    "complicada",
+    "AQ0FSP"
+  ],
+  [
+    "complicadas",
+    "AQ0FPP"
+  ],
+  [
+    "complicado",
+    "AQ0MSP"
+  ],
+  [
+    "complicados",
+    "AQ0MPP"
+  ],
+  [
+    "comprensible",
+    "AQ0CS0"
+  ],
+  [
+    "comprensibles",
+    "AQ0CP0"
+  ],
+  [
+    "comprensiva",
+    "AQ0FS0"
+  ],
+  [
+    "comprensivas",
+    "AQ0FP0"
+  ],
+  [
+    "comprensivo",
+    "AQ0MS0"
+  ],
+  [
+    "comprensivos",
+    "AQ0MP0"
+  ],
+  [
+    "com√∫n",
+    "AQ0CS0"
+  ],
+  [
+    "comunes",
+    "AQ0CP0"
+  ],
+  [
+    "comunista",
+    "AQ0CS0"
+  ],
+  [
+    "comunistas",
+    "AQ0CP0"
+  ],
+  [
+    "comunitaria",
+    "AQ0FS0"
+  ],
+  [
+    "comunitarias",
+    "AQ0FP0"
+  ],
+  [
+    "comunitario",
+    "AQ0MS0"
+  ],
+  [
+    "comunitarios",
+    "AQ0MP0"
+  ],
+  [
+    "conceptual",
+    "AQ0CS0"
+  ],
+  [
+    "conceptuales",
+    "AQ0CP0"
+  ],
+  [
+    "concreta",
+    "AQ0FS0"
+  ],
+  [
+    "concretas",
+    "AQ0FP0"
+  ],
+  [
+    "concreto",
+    "AQ0MS0"
+  ],
+  [
+    "concretos",
+    "AQ0MP0"
+  ],
+  [
+    "confusa",
+    "AQ0FS0"
+  ],
+  [
+    "confusas",
+    "AQ0FP0"
+  ],
+  [
+    "confuso",
+    "AQ0MS0"
+  ],
+  [
+    "confusos",
+    "AQ0MP0"
+  ],
+  [
+    "conjunta",
+    "AQ0FS0"
+  ],
+  [
+    "conjuntas",
+    "AQ0FP0"
+  ],
+  [
+    "conjunto",
+    "AQ0MS0"
+  ],
+  [
+    "conjuntos",
+    "AQ0MP0"
+  ],
+  [
+    "consciente",
+    "AQ0CS0"
+  ],
+  [
+    "conscientes",
+    "AQ0CP0"
+  ],
+  [
+    "consecuente",
+    "AQ0CS0"
+  ],
+  [
+    "consecuentes",
+    "AQ0CP0"
+  ],
+  [
+    "consecutiva",
+    "AQ0FS0"
+  ],
+  [
+    "consecutivas",
+    "AQ0FP0"
+  ],
+  [
+    "consecutivo",
+    "AQ0MS0"
+  ],
+  [
+    "consecutivos",
+    "AQ0MP0"
+  ],
+  [
+    "conservador",
+    "AQ0MS0"
+  ],
+  [
+    "conservadora",
+    "AQ0FS0"
+  ],
+  [
+    "conservadoras",
+    "AQ0FP0"
+  ],
+  [
+    "conservadores",
+    "AQ0MP0"
+  ],
+  [
+    "considerable",
+    "AQ0CS0"
+  ],
+  [
+    "considerables",
+    "AQ0CP0"
+  ],
+  [
+    "consiguiente",
+    "AQ0CS0"
+  ],
+  [
+    "consiguientes",
+    "AQ0CP0"
+  ],
+  [
+    "consistente",
+    "AQ0CS0"
+  ],
+  [
+    "consistentes",
+    "AQ0CP0"
+  ],
+  [
+    "constante",
+    "AQ0CS0"
+  ],
+  [
+    "constantes",
+    "AQ0CP0"
+  ],
+  [
+    "constitucional",
+    "AQ0CS0"
+  ],
+  [
+    "constitucionales",
+    "AQ0CP0"
+  ],
+  [
+    "contempor√°nea",
+    "AQ0FS0"
+  ],
+  [
+    "contempor√°neas",
+    "AQ0FP0"
+  ],
+  [
+    "contempor√°neo",
+    "AQ0MS0"
+  ],
+  [
+    "contempor√°neos",
+    "AQ0MP0"
+  ],
+  [
+    "contenta",
+    "AQ0FS0"
+  ],
+  [
+    "contentas",
+    "AQ0FP0"
+  ],
+  [
+    "contento",
+    "AQ0MS0"
+  ],
+  [
+    "contentos",
+    "AQ0MP0"
+  ],
+  [
+    "continental",
+    "AQ0CS0"
+  ],
+  [
+    "continentales",
+    "AQ0CP0"
+  ],
+  [
+    "continua",
+    "AQ0FS0"
+  ],
+  [
+    "continuas",
+    "AQ0FP0"
+  ],
+  [
+    "continuo",
+    "AQ0MS0"
+  ],
+  [
+    "continuos",
+    "AQ0MP0"
+  ],
+  [
+    "contractual",
+    "AQ0CS0"
+  ],
+  [
+    "contractuales",
+    "AQ0CP0"
+  ],
+  [
+    "contradictoria",
+    "AQ0FS0"
+  ],
+  [
+    "contradictorias",
+    "AQ0FP0"
+  ],
+  [
+    "contradictorio",
+    "AQ0MS0"
+  ],
+  [
+    "contradictorios",
+    "AQ0MP0"
+  ],
+  [
+    "contraria",
+    "AQ0FS0"
+  ],
+  [
+    "contrarias",
+    "AQ0FP0"
+  ],
+  [
+    "contrario",
+    "AQ0MS0"
+  ],
+  [
+    "contrarios",
+    "AQ0MP0"
+  ],
+  [
+    "convencional",
+    "AQ0CS0"
+  ],
+  [
+    "convencionales",
+    "AQ0CP0"
+  ],
+  [
+    "conveniente",
+    "AQ0CS0"
+  ],
+  [
+    "convenientes",
+    "AQ0CP0"
+  ],
+  [
+    "convincente",
+    "AQ0CS0"
+  ],
+  [
+    "convincentes",
+    "AQ0CP0"
+  ],
+  [
+    "cordial",
+    "AQ0CS0"
+  ],
+  [
+    "cordiales",
+    "AQ0CP0"
+  ],
+  [
+    "corporal",
+    "AQ0CS0"
+  ],
+  [
+    "corporales",
+    "AQ0CP0"
+  ],
+  [
+    "correcta",
+    "AQ0FS0"
+  ],
+  [
+    "correctas",
+    "AQ0FP0"
+  ],
+  [
+    "correcto",
+    "AQ0MS0"
+  ],
+  [
+    "correctos",
+    "AQ0MP0"
+  ],
+  [
+    "correspondiente",
+    "AQ0CS0"
+  ],
+  [
+    "correspondientes",
+    "AQ0CP0"
+  ],
+  [
+    "corriente",
+    "AQ0CS0"
+  ],
+  [
+    "corrientes",
+    "AQ0CP0"
+  ],
+  [
+    "corta",
+    "AQ0FS0"
+  ],
+  [
+    "cortas",
+    "AQ0FP0"
+  ],
+  [
+    "cortesana",
+    "AQ0FS0"
+  ],
+  [
+    "cortesanas",
+    "AQ0FP0"
+  ],
+  [
+    "cortesano",
+    "AQ0MS0"
+  ],
+  [
+    "cortesanos",
+    "AQ0MP0"
+  ],
+  [
+    "corto",
+    "AQ0MS0"
+  ],
+  [
+    "cortos",
+    "AQ0MP0"
+  ],
+  [
+    "c√≥smica",
+    "AQ0FS0"
+  ],
+  [
+    "c√≥smicas",
+    "AQ0FP0"
+  ],
+  [
+    "c√≥smico",
+    "AQ0MS0"
+  ],
+  [
+    "c√≥smicos",
+    "AQ0MP0"
+  ],
+  [
+    "costera",
+    "AQ0FS0"
+  ],
+  [
+    "costeras",
+    "AQ0FP0"
+  ],
+  [
+    "costero",
+    "AQ0MS0"
+  ],
+  [
+    "costeros",
+    "AQ0MP0"
+  ],
+  [
+    "costosa",
+    "AQ0FS0"
+  ],
+  [
+    "costosas",
+    "AQ0FP0"
+  ],
+  [
+    "costoso",
+    "AQ0MS0"
+  ],
+  [
+    "costosos",
+    "AQ0MP0"
+  ],
+  [
+    "cotidiana",
+    "AQ0FS0"
+  ],
+  [
+    "cotidianas",
+    "AQ0FP0"
+  ],
+  [
+    "cotidiano",
+    "AQ0MS0"
+  ],
+  [
+    "cotidianos",
+    "AQ0MP0"
+  ],
+  [
+    "creativa",
+    "AQ0FS0"
+  ],
+  [
+    "creativas",
+    "AQ0FP0"
+  ],
+  [
+    "creativo",
+    "AQ0MS0"
+  ],
+  [
+    "creativos",
+    "AQ0MP0"
+  ],
+  [
+    "creciente",
+    "AQ0CS0"
+  ],
+  [
+    "crecientes",
+    "AQ0CP0"
+  ],
+  [
+    "crediticia",
+    "AQ0FS0"
+  ],
+  [
+    "crediticias",
+    "AQ0FP0"
+  ],
+  [
+    "crediticio",
+    "AQ0MS0"
+  ],
+  [
+    "crediticios",
+    "AQ0MP0"
+  ],
+  [
+    "criminal",
+    "AQ0CS0"
+  ],
+  [
+    "criminales",
+    "AQ0CP0"
+  ],
+  [
+    "cristiana",
+    "AQ0FS0"
+  ],
+  [
+    "cristianas",
+    "AQ0FP0"
+  ],
+  [
+    "cristiano",
+    "AQ0MS0"
+  ],
+  [
+    "cristianos",
+    "AQ0MP0"
+  ],
+  [
+    "cr√≠tica",
+    "AQ0FS0"
+  ],
+  [
+    "cr√≠ticas",
+    "AQ0FP0"
+  ],
+  [
+    "cr√≠tico",
+    "AQ0MS0"
+  ],
+  [
+    "cr√≠ticos",
+    "AQ0MP0"
+  ],
+  [
+    "cr√≥nica",
+    "AQ0FS0"
+  ],
+  [
+    "cr√≥nicas",
+    "AQ0FP0"
+  ],
+  [
+    "cr√≥nico",
+    "AQ0MS0"
+  ],
+  [
+    "cr√≥nicos",
+    "AQ0MP0"
+  ],
+  [
+    "cronol√≥gica",
+    "AQ0FS0"
+  ],
+  [
+    "cronol√≥gicas",
+    "AQ0FP0"
+  ],
+  [
+    "cronol√≥gico",
+    "AQ0MS0"
+  ],
+  [
+    "cronol√≥gicos",
+    "AQ0MP0"
+  ],
+  [
+    "crucial",
+    "AQ0CS0"
+  ],
+  [
+    "cruciales",
+    "AQ0CP0"
+  ],
+  [
+    "cruda",
+    "AQ0FS0"
+  ],
+  [
+    "crudas",
+    "AQ0FP0"
+  ],
+  [
+    "crudo",
+    "AQ0MS0"
+  ],
+  [
+    "crudos",
+    "AQ0MP0"
+  ],
+  [
+    "cruel",
+    "AQ0CS0"
+  ],
+  [
+    "crueles",
+    "AQ0CP0"
+  ],
+  [
+    "cuadrada",
+    "AQ0FS0"
+  ],
+  [
+    "cuadradas",
+    "AQ0FP0"
+  ],
+  [
+    "cuadrado",
+    "AQ0MS0"
+  ],
+  [
+    "cuadrados",
+    "AQ0MP0"
+  ],
+  [
+    "cuadrag√©sima",
+    "AO0FS0"
+  ],
+  [
+    "cuadrag√©simas",
+    "AO0FP0"
+  ],
+  [
+    "cuadrag√©simo",
+    "AO0MS0"
+  ],
+  [
+    "cuadragesimoctava",
+    "AO0FS0"
+  ],
+  [
+    "cuadragesimoctavas",
+    "AO0FP0"
+  ],
+  [
+    "cuadragesimoctavo",
+    "AO0MS0"
+  ],
+  [
+    "cuadragesimoctavos",
+    "AO0MP0"
+  ],
+  [
+    "cuadragesimonona",
+    "AO0FS0"
+  ],
+  [
+    "cuadragesimononas",
+    "AO0FP0"
+  ],
+  [
+    "cuadragesimonono",
+    "AO0MS0"
+  ],
+  [
+    "cuadragesimononos",
+    "AO0MP0"
+  ],
+  [
+    "cuadragesimonovena",
+    "AO0FS0"
+  ],
+  [
+    "cuadragesimonovenas",
+    "AO0FP0"
+  ],
+  [
+    "cuadragesimonoveno",
+    "AO0MS0"
+  ],
+  [
+    "cuadragesimonovenos",
+    "AO0MP0"
+  ],
+  [
+    "cuadragesimoprimera",
+    "AO0FS0"
+  ],
+  [
+    "cuadragesimoprimeras",
+    "AO0FP0"
+  ],
+  [
+    "cuadragesimoprimero",
+    "AO0MS0"
+  ],
+  [
+    "cuadragesimoprimeros",
+    "AO0MP0"
+  ],
+  [
+    "cuadragesimoquinta",
+    "AO0FS0"
+  ],
+  [
+    "cuadragesimoquintas",
+    "AO0FP0"
+  ],
+  [
+    "cuadragesimoquinto",
+    "AO0MS0"
+  ],
+  [
+    "cuadragesimoquintos",
+    "AO0MP0"
+  ],
+  [
+    "cuadrag√©simos",
+    "AO0MP0"
+  ],
+  [
+    "cuadragesimosegunda",
+    "AO0FS0"
+  ],
+  [
+    "cuadragesimosegundas",
+    "AO0FP0"
+  ],
+  [
+    "cuadragesimosegundo",
+    "AO0MS0"
+  ],
+  [
+    "cuadragesimosegundos",
+    "AO0MP0"
+  ],
+  [
+    "cuadragesimos√©ptima",
+    "AO0FS0"
+  ],
+  [
+    "cuadragesimos√©ptimas",
+    "AO0FP0"
+  ],
+  [
+    "cuadragesimos√©ptimo",
+    "AO0MS0"
+  ],
+  [
+    "cuadragesimos√©ptimos",
+    "AO0MP0"
+  ],
+  [
+    "cuadragesimosexta",
+    "AO0FS0"
+  ],
+  [
+    "cuadragesimosextas",
+    "AO0FP0"
+  ],
+  [
+    "cuadragesimosexto",
+    "AO0MS0"
+  ],
+  [
+    "cuadragesimosextos",
+    "AO0MP0"
+  ],
+  [
+    "cuadragesimotercera",
+    "AO0FS0"
+  ],
+  [
+    "cuadragesimoterceras",
+    "AO0FP0"
+  ],
+  [
+    "cuadragesimotercero",
+    "AO0MS0"
+  ],
+  [
+    "cuadragesimoterceros",
+    "AO0MP0"
+  ],
+  [
+    "cuadringent√©sima",
+    "AO0FS0"
+  ],
+  [
+    "cuadringent√©simas",
+    "AO0FP0"
+  ],
+  [
+    "cuadringent√©simo",
+    "AO0MS0"
+  ],
+  [
+    "cuadringent√©simos",
+    "AO0MP0"
+  ],
+  [
+    "cu√°drupla",
+    "AQ0FS0"
+  ],
+  [
+    "cu√°druplas",
+    "AQ0FP0"
+  ],
+  [
+    "cu√°druple",
+    "AQ0CS0"
+  ],
+  [
+    "cu√°druples",
+    "AQ0CP0"
+  ],
+  [
+    "cu√°druplo",
+    "AQ0MS0"
+  ],
+  [
+    "cu√°druplos",
+    "AQ0MP0"
+  ],
+  [
+    "cualitativa",
+    "AQ0FS0"
+  ],
+  [
+    "cualitativas",
+    "AQ0FP0"
+  ],
+  [
+    "cualitativo",
+    "AQ0MS0"
+  ],
+  [
+    "cualitativos",
+    "AQ0MP0"
+  ],
+  [
+    "cu√°ntica",
+    "AQ0FS0"
+  ],
+  [
+    "cu√°nticas",
+    "AQ0FP0"
+  ],
+  [
+    "cu√°ntico",
+    "AQ0MS0"
+  ],
+  [
+    "cu√°nticos",
+    "AQ0MP0"
+  ],
+  [
+    "cuantitativa",
+    "AQ0FS0"
+  ],
+  [
+    "cuantitativas",
+    "AQ0FP0"
+  ],
+  [
+    "cuantitativo",
+    "AQ0MS0"
+  ],
+  [
+    "cuantitativos",
+    "AQ0MP0"
+  ],
+  [
+    "cuarentaicincoava",
+    "AO0FS0"
+  ],
+  [
+    "cuarentaicincoavas",
+    "AO0FP0"
+  ],
+  [
+    "cuarentaicincoavo",
+    "AO0MS0"
+  ],
+  [
+    "cuarentaicincoavos",
+    "AO0MP0"
+  ],
+  [
+    "cuarentaicuatroava",
+    "AO0FS0"
+  ],
+  [
+    "cuarentaicuatroavas",
+    "AO0FP0"
+  ],
+  [
+    "cuarentaicuatroavo",
+    "AO0MS0"
+  ],
+  [
+    "cuarentaicuatroavos",
+    "AO0MP0"
+  ],
+  [
+    "cuarentaidosava",
+    "AO0FS0"
+  ],
+  [
+    "cuarentaidosavas",
+    "AO0FP0"
+  ],
+  [
+    "cuarentaidosavo",
+    "AO0MS0"
+  ],
+  [
+    "cuarentaidosavos",
+    "AO0MP0"
+  ],
+  [
+    "cuarentainueveava",
+    "AO0FS0"
+  ],
+  [
+    "cuarentainueveavas",
+    "AO0FP0"
+  ],
+  [
+    "cuarentainueveavo",
+    "AO0MS0"
+  ],
+  [
+    "cuarentainueveavos",
+    "AO0MP0"
+  ],
+  [
+    "cuarentaiochava",
+    "AO0FS0"
+  ],
+  [
+    "cuarentaiochavas",
+    "AO0FP0"
+  ],
+  [
+    "cuarentaiochavo",
+    "AO0MS0"
+  ],
+  [
+    "cuarentaiochavos",
+    "AO0MP0"
+  ],
+  [
+    "cuarentaiseisava",
+    "AO0FS0"
+  ],
+  [
+    "cuarentaiseisavas",
+    "AO0FP0"
+  ],
+  [
+    "cuarentaiseisavo",
+    "AO0MS0"
+  ],
+  [
+    "cuarentaiseisavos",
+    "AO0MP0"
+  ],
+  [
+    "cuarentaisieteava",
+    "AO0FS0"
+  ],
+  [
+    "cuarentaisieteavas",
+    "AO0FP0"
+  ],
+  [
+    "cuarentaisieteavo",
+    "AO0MS0"
+  ],
+  [
+    "cuarentaisieteavos",
+    "AO0MP0"
+  ],
+  [
+    "cuarentaitresava",
+    "AO0FS0"
+  ],
+  [
+    "cuarentaitresavas",
+    "AO0FP0"
+  ],
+  [
+    "cuarentaitresavo",
+    "AO0MS0"
+  ],
+  [
+    "cuarentaitresavos",
+    "AO0MP0"
+  ],
+  [
+    "cuarentaiunava",
+    "AO0FS0"
+  ],
+  [
+    "cuarentaiunavas",
+    "AO0FP0"
+  ],
+  [
+    "cuarentaiunavo",
+    "AO0MS0"
+  ],
+  [
+    "cuarentaiunavos",
+    "AO0MP0"
+  ],
+  [
+    "cuarentava",
+    "AO0FS0"
+  ],
+  [
+    "cuarentavas",
+    "AO0FP0"
+  ],
+  [
+    "cuarentavo",
+    "AO0MS0"
+  ],
+  [
+    "cuarentavos",
+    "AO0MP0"
+  ],
+  [
+    "cuarta",
+    "AO0FS0"
+  ],
+  [
+    "cuartas",
+    "AO0FP0"
+  ],
+  [
+    "cuarto",
+    "AO0MS0"
+  ],
+  [
+    "cuartos",
+    "AO0MP0"
+  ],
+  [
+    "cuaternaria",
+    "AQ0FS0"
+  ],
+  [
+    "cuaternarias",
+    "AQ0FP0"
+  ],
+  [
+    "cuaternario",
+    "AQ0MS0"
+  ],
+  [
+    "cuaternarios",
+    "AQ0MP0"
+  ],
+  [
+    "cuatrocientosava",
+    "AO0FS0"
+  ],
+  [
+    "cuatrocientosavas",
+    "AO0FP0"
+  ],
+  [
+    "cuatrocientosavo",
+    "AO0MS0"
+  ],
+  [
+    "cuatrocientosavos",
+    "AO0MP0"
+  ],
+  [
+    "cubana",
+    "AQ0FS0"
+  ],
+  [
+    "cubanas",
+    "AQ0FP0"
+  ],
+  [
+    "cubano",
+    "AQ0MS0"
+  ],
+  [
+    "cubanos",
+    "AQ0MP0"
+  ],
+  [
+    "cubierta",
+    "AQ0FSP"
+  ],
+  [
+    "cubiertas",
+    "AQ0FPP"
+  ],
+  [
+    "cubierto",
+    "AQ0MSP"
+  ],
+  [
+    "cubiertos",
+    "AQ0MPP"
+  ],
+  [
+    "culpable",
+    "AQ0CS0"
+  ],
+  [
+    "culpables",
+    "AQ0CP0"
+  ],
+  [
+    "culta",
+    "AQ0FS0"
+  ],
+  [
+    "cultas",
+    "AQ0FP0"
+  ],
+  [
+    "culto",
+    "AQ0MS0"
+  ],
+  [
+    "cultos",
+    "AQ0MP0"
+  ],
+  [
+    "cultural",
+    "AQ0CS0"
+  ],
+  [
+    "culturales",
+    "AQ0CP0"
+  ],
+  [
+    "cum_laude",
+    "AQ0CN0"
+  ],
+  [
+    "curiosa",
+    "AQ0FS0"
+  ],
+  [
+    "curiosas",
+    "AQ0FP0"
+  ],
+  [
+    "curioso",
+    "AQ0MS0"
+  ],
+  [
+    "curiosos",
+    "AQ0MP0"
+  ]
 ]

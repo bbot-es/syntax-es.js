@@ -1,0 +1,799 @@
+{
+  "version": 4,
+  "flexionParticipios": [
+    {
+      "sufijo": "o",
+      "base": "o",
+      "genero": "masculino",
+      "numero": "singular"
+    },
+    {
+      "sufijo": "a",
+      "base": "o",
+      "genero": "femenino",
+      "numero": "singular"
+    },
+    {
+      "sufijo": "os",
+      "base": "o",
+      "genero": "masculino",
+      "numero": "plural"
+    },
+    {
+      "sufijo": "as",
+      "base": "o",
+      "genero": "femenino",
+      "numero": "plural"
+    }
+  ],
+  "alcance": "Análisis parcial de grupos, funciones y subordinadas. Conserva hipótesis y dependencias; no es una gramática completa del español.",
+  "separadores": [
+    ".",
+    ";",
+    "!",
+    "?",
+    "pero"
+  ],
+  "coordinantes": [
+    "y",
+    "o"
+  ],
+  "negaciones": [
+    "no",
+    "nunca",
+    "jamás",
+    "tampoco",
+    "ni"
+  ],
+  "subordinantes": [
+    "si",
+    "aunque",
+    "porque",
+    "que"
+  ],
+  "discursoReferido": [
+    "decir",
+    "contar",
+    "preguntar",
+    "escribir"
+  ],
+  "copulas": [
+    "ser",
+    "estar",
+    "parecer"
+  ],
+  "impersonales": [
+    "llover",
+    "nevar",
+    "amanecer",
+    "anochecer"
+  ],
+  "sujetosTonicos": [
+    "yo",
+    "tú",
+    "él",
+    "ella",
+    "usted",
+    "nosotros",
+    "nosotras",
+    "vosotros",
+    "vosotras",
+    "ellos",
+    "ellas",
+    "ustedes"
+  ],
+  "cliticos": [
+    "me",
+    "te",
+    "se",
+    "nos",
+    "os",
+    "lo",
+    "la",
+    "los",
+    "las",
+    "le",
+    "les"
+  ],
+  "introducenNominal": [
+    "articulo",
+    "determinante",
+    "numero",
+    "preposicion"
+  ],
+  "peticion": [
+    "querer",
+    "desear",
+    "necesitar"
+  ],
+  "modales": [
+    "poder",
+    "deber"
+  ],
+  "gruposVerbales": [
+    {
+      "lemas": [
+        "querer",
+        "desear",
+        "necesitar",
+        "preferir"
+      ],
+      "enlace": [],
+      "forma": "infinitivo",
+      "tipo": "complemento_infinitivo"
+    },
+    {
+      "lemas": [
+        "poder",
+        "deber",
+        "soler"
+      ],
+      "enlace": [],
+      "forma": "infinitivo",
+      "tipo": "perifrasis_modal"
+    },
+    {
+      "lemas": [
+        "ir"
+      ],
+      "enlace": [
+        "a"
+      ],
+      "forma": "infinitivo",
+      "tipo": "perifrasis_temporal"
+    },
+    {
+      "lemas": [
+        "tener",
+        "haber"
+      ],
+      "enlace": [
+        "que"
+      ],
+      "forma": "infinitivo",
+      "tipo": "perifrasis_obligacion"
+    },
+    {
+      "lemas": [
+        "haber"
+      ],
+      "enlace": [],
+      "forma": "participio",
+      "tipo": "tiempo_compuesto"
+    },
+    {
+      "lemas": [
+        "estar",
+        "seguir"
+      ],
+      "enlace": [],
+      "forma": "gerundio",
+      "tipo": "perifrasis_aspectual"
+    },
+    {
+      "lemas": [
+        "ser"
+      ],
+      "enlace": [],
+      "forma": "participio",
+      "tipo": "pasiva_perifrastica"
+    }
+  ],
+  "temporales": [
+    "hoy",
+    "mañana",
+    "ayer",
+    "pasado mañana",
+    "anteayer",
+    "lunes",
+    "martes",
+    "miércoles",
+    "jueves",
+    "viernes",
+    "sábado",
+    "domingo"
+  ],
+  "numerales": {
+    "cero": 0,
+    "un": 1,
+    "una": 1,
+    "uno": 1,
+    "dos": 2,
+    "tres": 3,
+    "cuatro": 4,
+    "cinco": 5,
+    "seis": 6,
+    "siete": 7,
+    "ocho": 8,
+    "nueve": 9,
+    "diez": 10,
+    "once": 11,
+    "doce": 12,
+    "trece": 13,
+    "catorce": 14,
+    "quince": 15,
+    "dieciséis": 16,
+    "diecisiete": 17,
+    "dieciocho": 18,
+    "diecinueve": 19,
+    "veinte": 20,
+    "veintiuno": 21,
+    "veintiún": 21,
+    "veintiuna": 21,
+    "veintidós": 22,
+    "veintitrés": 23,
+    "veinticuatro": 24,
+    "veinticinco": 25,
+    "veintiséis": 26,
+    "veintisiete": 27,
+    "veintiocho": 28,
+    "veintinueve": 29,
+    "treinta": 30,
+    "cuarenta": 40,
+    "cincuenta": 50,
+    "sesenta": 60,
+    "setenta": 70,
+    "ochenta": 80,
+    "noventa": 90,
+    "cien": 100,
+    "ciento": 100
+  },
+  "tiempo": {
+    "diasRelativos": {
+      "hoy": 0,
+      "mañana": 1,
+      "pasado mañana": 2,
+      "ayer": -1,
+      "anteayer": -2
+    },
+    "diasSemana": {
+      "lunes": 1,
+      "martes": 2,
+      "miércoles": 3,
+      "jueves": 4,
+      "viernes": 5,
+      "sábado": 6,
+      "domingo": 0
+    },
+    "semanaSiguiente": [
+      "próxima semana",
+      "semana próxima",
+      "semana que viene"
+    ],
+    "franjas": [
+      {
+        "id": "manana",
+        "expresiones": [
+          "por la mañana",
+          "de la mañana"
+        ],
+        "desde": 0,
+        "hasta": 12
+      },
+      {
+        "id": "tarde",
+        "expresiones": [
+          "por la tarde",
+          "de la tarde"
+        ],
+        "desde": 12,
+        "hasta": 21
+      },
+      {
+        "id": "noche",
+        "expresiones": [
+          "por la noche",
+          "de la noche"
+        ],
+        "desde": 21,
+        "hasta": 24
+      }
+    ],
+    "introHora": [
+      "a las",
+      "a la"
+    ],
+    "fraccionesHora": {
+      "y media": 30,
+      "y cuarto": 15,
+      "menos cuarto": -15
+    }
+  },
+  "afirmaciones": [
+    "sí",
+    "si",
+    "sí por favor",
+    "si por favor",
+    "confirmo",
+    "de acuerdo",
+    "vale"
+  ],
+  "rechazos": [
+    "no",
+    "no gracias"
+  ],
+  "ordinales": {
+    "primera": 1,
+    "primero": 1,
+    "segunda": 2,
+    "segundo": 2,
+    "tercera": 3,
+    "tercero": 3,
+    "cuarta": 4,
+    "cuarto": 4,
+    "quinta": 5,
+    "quinto": 5
+  },
+  "cambio": [
+    "mejor",
+    "en vez de"
+  ],
+  "referencias": [
+    "esa",
+    "ese",
+    "la misma",
+    "el mismo",
+    "aquella",
+    "aquel",
+    "la segunda",
+    "la primera"
+  ],
+  "destinoCambio": [
+    "por"
+  ],
+  "cortesia": [
+    "por favor",
+    "gracias"
+  ],
+  "fuentes": [
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_glosario.htm",
+    "https://www.ucm.es/plataformaele/sujeto",
+    "https://www.ucm.es/plataformaele/complemento-directo",
+    "https://www.ucm.es/plataformaele/complemento-indirecto",
+    "https://www.ucm.es/plataformaele/complemento-de-regimen",
+    "https://descargas.intef.es/recursos_educativos/It_didac/Leng_ESO/3/10/02_atributo_cd_regimen/el_atributo.html",
+    "https://www.rae.es/dpd/que",
+    "https://www.rae.es/dpd/como",
+    "https://www.rae.es/dpd/si",
+    "https://www.rae.es/dpd/se",
+    "https://www.ucm.es/plataformaele/perifrasis-verbales"
+  ],
+  "contracciones": {
+    "al": "a",
+    "del": "de"
+  },
+  "funciones": {
+    "transitivos": [
+      "dar",
+      "enviar",
+      "entregar",
+      "mostrar",
+      "ofrecer",
+      "comprar",
+      "vender",
+      "leer",
+      "escribir",
+      "ver",
+      "conocer",
+      "buscar",
+      "querer",
+      "necesitar",
+      "desear",
+      "preferir",
+      "reservar",
+      "cambiar",
+      "cancelar",
+      "anular",
+      "adelantar",
+      "retrasar",
+      "poner",
+      "traer",
+      "dejar",
+      "encontrar",
+      "listar",
+      "consultar",
+      "soportar",
+      "observar",
+      "garantizar",
+      "abrir",
+      "advertir",
+      "hacer",
+      "firmar",
+      "comprobar",
+      "decir",
+      "oír"
+    ],
+    "dativos": [
+      "dar",
+      "enviar",
+      "entregar",
+      "mostrar",
+      "ofrecer",
+      "comprar",
+      "vender",
+      "escribir",
+      "decir",
+      "traer",
+      "advertir",
+      "garantizar"
+    ],
+    "directoPersonal": [
+      "ver",
+      "conocer",
+      "buscar",
+      "observar"
+    ],
+    "sujetoPospuesto": [
+      "llegar",
+      "venir",
+      "salir",
+      "nacer",
+      "morir",
+      "gustar",
+      "encantar",
+      "faltar",
+      "sobrar",
+      "aparecer"
+    ],
+    "experimentante": [
+      "gustar",
+      "encantar",
+      "interesar",
+      "importar",
+      "doler"
+    ],
+    "regimen": {
+      "depender": [
+        "de"
+      ],
+      "confiar": [
+        "en"
+      ],
+      "carecer": [
+        "de"
+      ],
+      "consistir": [
+        "en"
+      ],
+      "insistir": [
+        "en"
+      ],
+      "pensar": [
+        "en"
+      ],
+      "aspirar": [
+        "a"
+      ],
+      "soñar": [
+        "con"
+      ],
+      "hablar": [
+        "de",
+        "sobre"
+      ],
+      "luchar": [
+        "por"
+      ],
+      "advertir": [
+        "de"
+      ]
+    },
+    "predicativos": [
+      "llegar",
+      "salir",
+      "volver"
+    ],
+    "cliticosDirectos": [
+      "lo",
+      "la",
+      "los",
+      "las"
+    ],
+    "cliticosIndirectos": [
+      "le",
+      "les"
+    ],
+    "cliticosAmbiguos": [
+      "me",
+      "te",
+      "nos",
+      "os"
+    ],
+    "modificadoresNombre": [
+      "de"
+    ],
+    "circunstanciales": [
+      {
+        "funcion": "circunstancial_tiempo",
+        "preposiciones": [
+          "",
+          "a",
+          "en",
+          "por",
+          "para",
+          "desde",
+          "hasta",
+          "durante"
+        ],
+        "lemas": [
+          "hoy",
+          "mañana",
+          "ayer",
+          "lunes",
+          "martes",
+          "miércoles",
+          "jueves",
+          "viernes",
+          "sábado",
+          "domingo",
+          "tarde",
+          "noche",
+          "hora",
+          "año",
+          "mes",
+          "día",
+          "semana",
+          "antelación"
+        ],
+        "adverbios": [
+          "tarde",
+          "pronto",
+          "antes",
+          "después"
+        ]
+      },
+      {
+        "funcion": "circunstancial_lugar",
+        "preposiciones": [
+          "en",
+          "desde",
+          "hasta",
+          "a",
+          "sobre"
+        ],
+        "lemas": [
+          "gimnasio",
+          "casa",
+          "oficina",
+          "tienda",
+          "parque",
+          "ventana",
+          "mesa"
+        ],
+        "adverbios": [
+          "aquí",
+          "allí",
+          "ahí",
+          "cerca",
+          "lejos"
+        ]
+      },
+      {
+        "funcion": "circunstancial_modo",
+        "preposiciones": [],
+        "lemas": [],
+        "adverbios": [
+          "bien",
+          "mal",
+          "despacio",
+          "rápidamente",
+          "lentamente"
+        ]
+      },
+      {
+        "funcion": "circunstancial_tiempo",
+        "preposiciones": [
+          "con"
+        ],
+        "lemas": [
+          "antelación",
+          "anticipación"
+        ]
+      }
+    ],
+    "nota": "Inventario inicial de construcciones, no valencias completas. Las asignaciones son hipótesis con regla y evidencias; a/para no determinan por sí solas un CI.",
+    "transitivosClitico": [
+      "querer",
+      "amar",
+      "odiar"
+    ],
+    "semicopulas": [
+      "quedar",
+      "resultar",
+      "permanecer"
+    ],
+    "pronominales": [
+      "desvanecer",
+      "arrepentir",
+      "quejar"
+    ],
+    "movimientoPronominal": [
+      "ir"
+    ],
+    "adjuncionAmbigua": [
+      "con",
+      "sin",
+      "en"
+    ],
+    "seImpersonalIntransitivos": [
+      "trabajar",
+      "vivir",
+      "comer"
+    ],
+    "sujetoPospuestoTemporal": {
+      "cerrar": [
+        "plazo",
+        "periodo",
+        "período"
+      ]
+    }
+  },
+  "introducenOrdinal": [
+    "el",
+    "la"
+  ],
+  "estructura": {
+    "palabrasFuncionales": [
+      "que",
+      "si",
+      "pues",
+      "cuando",
+      "aunque",
+      "porque",
+      "donde",
+      "mientras"
+    ],
+    "nexosComo": [
+      "como",
+      "cómo"
+    ],
+    "relativos": [
+      "que",
+      "quien",
+      "quienes",
+      "cuyo",
+      "cuya",
+      "cuyos",
+      "cuyas"
+    ],
+    "articulosRelativo": [
+      "el",
+      "la",
+      "lo",
+      "los",
+      "las"
+    ],
+    "adjuntos": {
+      "si": "condicional",
+      "aunque": "concesiva",
+      "porque": "causal",
+      "cuando": "temporal",
+      "mientras": "temporal",
+      "donde": "locativa"
+    },
+    "completivos": [
+      "querer",
+      "desear",
+      "necesitar",
+      "preferir",
+      "esperar",
+      "pedir",
+      "creer",
+      "pensar",
+      "saber",
+      "decir",
+      "afirmar",
+      "imaginar",
+      "considerar",
+      "recordar",
+      "comprender",
+      "ver",
+      "oír",
+      "temer",
+      "permitir",
+      "conseguir",
+      "intentar",
+      "exigir",
+      "preguntar",
+      "soportar",
+      "comprobar",
+      "decidir"
+    ],
+    "interrogativosSi": [
+      "saber",
+      "preguntar",
+      "ignorar",
+      "averiguar",
+      "dudar",
+      "desconocer"
+    ],
+    "inductoresSubjuntivo": [
+      "querer",
+      "desear",
+      "preferir",
+      "esperar",
+      "pedir",
+      "temer",
+      "permitir",
+      "exigir"
+    ],
+    "puentesRelativos": [
+      "querer",
+      "desear",
+      "esperar",
+      "creer",
+      "pensar",
+      "decir",
+      "considerar",
+      "imaginar"
+    ],
+    "maxProfundidad": 32,
+    "nota": "Reglas parciales de dependencia. Si causal/condicional y como modal/comparativo conservan alternativas. La subordinación no habilita acciones de negocio.",
+    "locuciones": [
+      {
+        "palabras": [
+          "antes",
+          "de",
+          "que"
+        ],
+        "tipo": "temporal"
+      },
+      {
+        "palabras": [
+          "después",
+          "de",
+          "que"
+        ],
+        "tipo": "temporal"
+      }
+    ],
+    "infinitivas": [
+      {
+        "palabras": [
+          "sin"
+        ],
+        "tipo": "infinitiva_modal"
+      },
+      {
+        "palabras": [
+          "tras"
+        ],
+        "tipo": "infinitiva_temporal"
+      },
+      {
+        "palabras": [
+          "para"
+        ],
+        "tipo": "infinitiva_final"
+      },
+      {
+        "palabras": [
+          "antes",
+          "de"
+        ],
+        "tipo": "infinitiva_temporal"
+      },
+      {
+        "palabras": [
+          "después",
+          "de"
+        ],
+        "tipo": "infinitiva_temporal"
+      }
+    ],
+    "controlSujeto": [
+      "decidir",
+      "intentar",
+      "prometer",
+      "preferir"
+    ],
+    "absolutas": [
+      "participio",
+      "gerundio"
+    ],
+    "pronombresNominales": [
+      "demostrativo",
+      "indefinido"
+    ]
+  }
+}

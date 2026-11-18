@@ -1,93 +1,366 @@
 [
-  [ "gubernamentales", "AQ0CP0" ],
-  [ "h·bil", "AQ0CS0" ],
-  [ "h·biles", "AQ0CP0" ],
-  [ "habitual", "AQ0CS0" ],
-  [ "habituales", "AQ0CP0" ],
-  [ "hambrienta", "AQ0FS0" ],
-  [ "hambrientas", "AQ0FP0" ],
-  [ "hambriento", "AQ0MS0" ],
-  [ "hambrientos", "AQ0MP0" ],
-  [ "harta", "AQ0FS0" ],
-  [ "hartas", "AQ0FP0" ],
-  [ "harto", "AQ0MS0" ],
-  [ "hartos", "AQ0MP0" ],
-  [ "henchida", "AQ0FSP" ],
-  [ "henchidas", "AQ0FPP" ],
-  [ "henchido", "AQ0MSP" ],
-  [ "henchidos", "AQ0MPP" ],
-  [ "herb·cea", "AQ0FS0" ],
-  [ "herb·ceas", "AQ0FP0" ],
-  [ "herb·ceo", "AQ0MS0" ],
-  [ "herb·ceos", "AQ0MP0" ],
-  [ "hereditaria", "AQ0FS0" ],
-  [ "hereditarias", "AQ0FP0" ],
-  [ "hereditario", "AQ0MS0" ],
-  [ "hereditarios", "AQ0MP0" ],
-  [ "herida", "AQ0FSP" ],
-  [ "heridas", "AQ0FPP" ],
-  [ "herido", "AQ0MSP" ],
-  [ "heridos", "AQ0MPP" ],
-  [ "hermosa", "AQ0FS0" ],
-  [ "hermosas", "AQ0FP0" ],
-  [ "hermoso", "AQ0MS0" ],
-  [ "hermosos", "AQ0MP0" ],
-  [ "heroica", "AQ0FS0" ],
-  [ "heroicas", "AQ0FP0" ],
-  [ "heroico", "AQ0MS0" ],
-  [ "heroicos", "AQ0MP0" ],
-  [ "heterogÈnea", "AQ0FS0" ],
-  [ "heterogÈneas", "AQ0FP0" ],
-  [ "heterogÈneo", "AQ0MS0" ],
-  [ "heterogÈneos", "AQ0MP0" ],
-  [ "hidr·ulica", "AQ0FS0" ],
-  [ "hidr·ulicas", "AQ0FP0" ],
-  [ "hidr·ulico", "AQ0MS0" ],
-  [ "hidr·ulicos", "AQ0MP0" ],
-  [ "high_tech", "AQ0CN0" ],
-  [ "hipÛcrita", "AQ0CS0" ],
-  [ "hipÛcritas", "AQ0CP0" ],
-  [ "hipotÈtica", "AQ0FS0" ],
-  [ "hipotÈticas", "AQ0FP0" ],
-  [ "hipotÈtico", "AQ0MS0" ],
-  [ "hipotÈticos", "AQ0MP0" ],
-  [ "hisp·nica", "AQ0FS0" ],
-  [ "hisp·nicas", "AQ0FP0" ],
-  [ "hisp·nico", "AQ0MS0" ],
-  [ "hisp·nicos", "AQ0MP0" ],
-  [ "histÛrica", "AQ0FS0" ],
-  [ "histÛricas", "AQ0FP0" ],
-  [ "histÛrico", "AQ0MS0" ],
-  [ "histÛricos", "AQ0MP0" ],
-  [ "homogÈnea", "AQ0FS0" ],
-  [ "homogÈneas", "AQ0FP0" ],
-  [ "homogÈneo", "AQ0MS0" ],
-  [ "homogÈneos", "AQ0MP0" ],
-  [ "homosexual", "AQ0CS0" ],
-  [ "homosexuales", "AQ0CP0" ],
-  [ "honda", "AQ0FS0" ],
-  [ "hondas", "AQ0FP0" ],
-  [ "hondo", "AQ0MS0" ],
-  [ "hondos", "AQ0MP0" ],
-  [ "honoris_causa", "AQ0CN0" ],
-  [ "horizontal", "AQ0CS0" ],
-  [ "horizontales", "AQ0CP0" ],
-  [ "horrible", "AQ0CS0" ],
-  [ "horribles", "AQ0CP0" ],
-  [ "hostil", "AQ0CS0" ],
-  [ "hostiles", "AQ0CP0" ],
-  [ "humana", "AQ0FS0" ],
-  [ "humanas", "AQ0FP0" ],
-  [ "humanitaria", "AQ0FS0" ],
-  [ "humanitarias", "AQ0FP0" ],
-  [ "humanitario", "AQ0MS0" ],
-  [ "humanitarios", "AQ0MP0" ],
-  [ "humano", "AQ0MS0" ],
-  [ "humanos", "AQ0MP0" ],
-  [ "h˙meda", "AQ0FS0" ],
-  [ "h˙medas", "AQ0FP0" ],
-  [ "h˙medo", "AQ0MS0" ],
-  [ "h˙medos", "AQ0MP0" ],
-  [ "humilde", "AQ0CS0" ],
-  [ "humildes", "AQ0CP0" ]
+  [
+    "gubernamentales",
+    "AQ0CP0"
+  ],
+  [
+    "h√°bil",
+    "AQ0CS0"
+  ],
+  [
+    "h√°biles",
+    "AQ0CP0"
+  ],
+  [
+    "habitual",
+    "AQ0CS0"
+  ],
+  [
+    "habituales",
+    "AQ0CP0"
+  ],
+  [
+    "hambrienta",
+    "AQ0FS0"
+  ],
+  [
+    "hambrientas",
+    "AQ0FP0"
+  ],
+  [
+    "hambriento",
+    "AQ0MS0"
+  ],
+  [
+    "hambrientos",
+    "AQ0MP0"
+  ],
+  [
+    "harta",
+    "AQ0FS0"
+  ],
+  [
+    "hartas",
+    "AQ0FP0"
+  ],
+  [
+    "harto",
+    "AQ0MS0"
+  ],
+  [
+    "hartos",
+    "AQ0MP0"
+  ],
+  [
+    "henchida",
+    "AQ0FSP"
+  ],
+  [
+    "henchidas",
+    "AQ0FPP"
+  ],
+  [
+    "henchido",
+    "AQ0MSP"
+  ],
+  [
+    "henchidos",
+    "AQ0MPP"
+  ],
+  [
+    "herb√°cea",
+    "AQ0FS0"
+  ],
+  [
+    "herb√°ceas",
+    "AQ0FP0"
+  ],
+  [
+    "herb√°ceo",
+    "AQ0MS0"
+  ],
+  [
+    "herb√°ceos",
+    "AQ0MP0"
+  ],
+  [
+    "hereditaria",
+    "AQ0FS0"
+  ],
+  [
+    "hereditarias",
+    "AQ0FP0"
+  ],
+  [
+    "hereditario",
+    "AQ0MS0"
+  ],
+  [
+    "hereditarios",
+    "AQ0MP0"
+  ],
+  [
+    "herida",
+    "AQ0FSP"
+  ],
+  [
+    "heridas",
+    "AQ0FPP"
+  ],
+  [
+    "herido",
+    "AQ0MSP"
+  ],
+  [
+    "heridos",
+    "AQ0MPP"
+  ],
+  [
+    "hermosa",
+    "AQ0FS0"
+  ],
+  [
+    "hermosas",
+    "AQ0FP0"
+  ],
+  [
+    "hermoso",
+    "AQ0MS0"
+  ],
+  [
+    "hermosos",
+    "AQ0MP0"
+  ],
+  [
+    "heroica",
+    "AQ0FS0"
+  ],
+  [
+    "heroicas",
+    "AQ0FP0"
+  ],
+  [
+    "heroico",
+    "AQ0MS0"
+  ],
+  [
+    "heroicos",
+    "AQ0MP0"
+  ],
+  [
+    "heterog√©nea",
+    "AQ0FS0"
+  ],
+  [
+    "heterog√©neas",
+    "AQ0FP0"
+  ],
+  [
+    "heterog√©neo",
+    "AQ0MS0"
+  ],
+  [
+    "heterog√©neos",
+    "AQ0MP0"
+  ],
+  [
+    "hidr√°ulica",
+    "AQ0FS0"
+  ],
+  [
+    "hidr√°ulicas",
+    "AQ0FP0"
+  ],
+  [
+    "hidr√°ulico",
+    "AQ0MS0"
+  ],
+  [
+    "hidr√°ulicos",
+    "AQ0MP0"
+  ],
+  [
+    "high_tech",
+    "AQ0CN0"
+  ],
+  [
+    "hip√≥crita",
+    "AQ0CS0"
+  ],
+  [
+    "hip√≥critas",
+    "AQ0CP0"
+  ],
+  [
+    "hipot√©tica",
+    "AQ0FS0"
+  ],
+  [
+    "hipot√©ticas",
+    "AQ0FP0"
+  ],
+  [
+    "hipot√©tico",
+    "AQ0MS0"
+  ],
+  [
+    "hipot√©ticos",
+    "AQ0MP0"
+  ],
+  [
+    "hisp√°nica",
+    "AQ0FS0"
+  ],
+  [
+    "hisp√°nicas",
+    "AQ0FP0"
+  ],
+  [
+    "hisp√°nico",
+    "AQ0MS0"
+  ],
+  [
+    "hisp√°nicos",
+    "AQ0MP0"
+  ],
+  [
+    "hist√≥rica",
+    "AQ0FS0"
+  ],
+  [
+    "hist√≥ricas",
+    "AQ0FP0"
+  ],
+  [
+    "hist√≥rico",
+    "AQ0MS0"
+  ],
+  [
+    "hist√≥ricos",
+    "AQ0MP0"
+  ],
+  [
+    "homog√©nea",
+    "AQ0FS0"
+  ],
+  [
+    "homog√©neas",
+    "AQ0FP0"
+  ],
+  [
+    "homog√©neo",
+    "AQ0MS0"
+  ],
+  [
+    "homog√©neos",
+    "AQ0MP0"
+  ],
+  [
+    "homosexual",
+    "AQ0CS0"
+  ],
+  [
+    "homosexuales",
+    "AQ0CP0"
+  ],
+  [
+    "honda",
+    "AQ0FS0"
+  ],
+  [
+    "hondas",
+    "AQ0FP0"
+  ],
+  [
+    "hondo",
+    "AQ0MS0"
+  ],
+  [
+    "hondos",
+    "AQ0MP0"
+  ],
+  [
+    "honoris_causa",
+    "AQ0CN0"
+  ],
+  [
+    "horizontal",
+    "AQ0CS0"
+  ],
+  [
+    "horizontales",
+    "AQ0CP0"
+  ],
+  [
+    "horrible",
+    "AQ0CS0"
+  ],
+  [
+    "horribles",
+    "AQ0CP0"
+  ],
+  [
+    "hostil",
+    "AQ0CS0"
+  ],
+  [
+    "hostiles",
+    "AQ0CP0"
+  ],
+  [
+    "humana",
+    "AQ0FS0"
+  ],
+  [
+    "humanas",
+    "AQ0FP0"
+  ],
+  [
+    "humanitaria",
+    "AQ0FS0"
+  ],
+  [
+    "humanitarias",
+    "AQ0FP0"
+  ],
+  [
+    "humanitario",
+    "AQ0MS0"
+  ],
+  [
+    "humanitarios",
+    "AQ0MP0"
+  ],
+  [
+    "humano",
+    "AQ0MS0"
+  ],
+  [
+    "humanos",
+    "AQ0MP0"
+  ],
+  [
+    "h√∫meda",
+    "AQ0FS0"
+  ],
+  [
+    "h√∫medas",
+    "AQ0FP0"
+  ],
+  [
+    "h√∫medo",
+    "AQ0MS0"
+  ],
+  [
+    "h√∫medos",
+    "AQ0MP0"
+  ],
+  [
+    "humilde",
+    "AQ0CS0"
+  ],
+  [
+    "humildes",
+    "AQ0CP0"
+  ]
 ]

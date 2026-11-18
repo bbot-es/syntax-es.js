@@ -1,117 +1,462 @@
 [
-  [ "futuros", "AQ0MP0" ],
-  [ "gallega", "AQ0FS0" ],
-  [ "gallegas", "AQ0FP0" ],
-  [ "gallego", "AQ0MS0" ],
-  [ "gallegos", "AQ0MP0" ],
-  [ "ganadera", "AQ0FS0" ],
-  [ "ganaderas", "AQ0FP0" ],
-  [ "ganadero", "AQ0MS0" ],
-  [ "ganaderos", "AQ0MP0" ],
-  [ "general", "AQ0CS0" ],
-  [ "generales", "AQ0CP0" ],
-  [ "genÈrica", "AQ0FS0" ],
-  [ "genÈricas", "AQ0FP0" ],
-  [ "genÈrico", "AQ0MS0" ],
-  [ "genÈricos", "AQ0MP0" ],
-  [ "generosa", "AQ0FS0" ],
-  [ "generosas", "AQ0FP0" ],
-  [ "generoso", "AQ0MS0" ],
-  [ "generosos", "AQ0MP0" ],
-  [ "genÈtica", "AQ0FS0" ],
-  [ "genÈticas", "AQ0FP0" ],
-  [ "genÈtico", "AQ0MS0" ],
-  [ "genÈticos", "AQ0MP0" ],
-  [ "genial", "AQ0CS0" ],
-  [ "geniales", "AQ0CP0" ],
-  [ "geogr·fica", "AQ0FS0" ],
-  [ "geogr·ficas", "AQ0FP0" ],
-  [ "geogr·fico", "AQ0MS0" ],
-  [ "geogr·ficos", "AQ0MP0" ],
-  [ "geolÛgica", "AQ0FS0" ],
-  [ "geolÛgicas", "AQ0FP0" ],
-  [ "geolÛgico", "AQ0MS0" ],
-  [ "geolÛgicos", "AQ0MP0" ],
-  [ "geomÈtrica", "AQ0FS0" ],
-  [ "geomÈtricas", "AQ0FP0" ],
-  [ "geomÈtrico", "AQ0MS0" ],
-  [ "geomÈtricos", "AQ0MP0" ],
-  [ "germ·nica", "AQ0FS0" ],
-  [ "germ·nicas", "AQ0FP0" ],
-  [ "germ·nico", "AQ0MS0" ],
-  [ "germ·nicos", "AQ0MP0" ],
-  [ "gigante", "AQ0CS0" ],
-  [ "gigantes", "AQ0CP0" ],
-  [ "gigantesca", "AQ0FS0" ],
-  [ "gigantescas", "AQ0FP0" ],
-  [ "gigantesco", "AQ0MS0" ],
-  [ "gigantescos", "AQ0MP0" ],
-  [ "gitana", "AQ0FS0" ],
-  [ "gitanas", "AQ0FP0" ],
-  [ "gitano", "AQ0MS0" ],
-  [ "gitanos", "AQ0MP0" ],
-  [ "glacial", "AQ0CS0" ],
-  [ "glaciales", "AQ0CP0" ],
-  [ "global", "AQ0CS0" ],
-  [ "globales", "AQ0CP0" ],
-  [ "gloriosa", "AQ0FS0" ],
-  [ "gloriosas", "AQ0FP0" ],
-  [ "glorioso", "AQ0MS0" ],
-  [ "gloriosos", "AQ0MP0" ],
-  [ "gorda", "AQ0FS0" ],
-  [ "gordas", "AQ0FP0" ],
-  [ "gordo", "AQ0MS0" ],
-  [ "gordos", "AQ0MP0" ],
-  [ "gÛtica", "AQ0FS0" ],
-  [ "gÛticas", "AQ0FP0" ],
-  [ "gÛtico", "AQ0MS0" ],
-  [ "gÛticos", "AQ0MP0" ],
-  [ "graciosa", "AQ0FS0" ],
-  [ "graciosas", "AQ0FP0" ],
-  [ "gracioso", "AQ0MS0" ],
-  [ "graciosos", "AQ0MP0" ],
-  [ "gr·fica", "AQ0FS0" ],
-  [ "gr·ficas", "AQ0FP0" ],
-  [ "gr·fico", "AQ0MS0" ],
-  [ "gr·ficos", "AQ0MP0" ],
-  [ "gramatical", "AQ0CS0" ],
-  [ "gramaticales", "AQ0CP0" ],
-  [ "gran", "AQ0CS0" ],
-  [ "grande", "AQ0CS0" ],
-  [ "grandes", "AQ0CP0" ],
-  [ "grata", "AQ0FS0" ],
-  [ "gratas", "AQ0FP0" ],
-  [ "gratis", "AQ0CN0" ],
-  [ "grato", "AQ0MS0" ],
-  [ "gratos", "AQ0MP0" ],
-  [ "gratuita", "AQ0FS0" ],
-  [ "gratuitas", "AQ0FP0" ],
-  [ "gratuito", "AQ0MS0" ],
-  [ "gratuitos", "AQ0MP0" ],
-  [ "grave", "AQ0CS0" ],
-  [ "graves", "AQ0CP0" ],
-  [ "griega", "AQ0FS0" ],
-  [ "griegas", "AQ0FP0" ],
-  [ "griego", "AQ0MS0" ],
-  [ "griegos", "AQ0MP0" ],
-  [ "gris", "AQ0CS0" ],
-  [ "grises", "AQ0CP0" ],
-  [ "grosera", "AQ0FS0" ],
-  [ "groseras", "AQ0FP0" ],
-  [ "grosero", "AQ0MS0" ],
-  [ "groseros", "AQ0MP0" ],
-  [ "grotesca", "AQ0FS0" ],
-  [ "grotescas", "AQ0FP0" ],
-  [ "grotesco", "AQ0MS0" ],
-  [ "grotescos", "AQ0MP0" ],
-  [ "gruesa", "AQ0FS0" ],
-  [ "gruesas", "AQ0FP0" ],
-  [ "grueso", "AQ0MS0" ],
-  [ "gruesos", "AQ0MP0" ],
-  [ "guapa", "AQ0FS0" ],
-  [ "guapas", "AQ0FP0" ],
-  [ "guapo", "AQ0MS0" ],
-  [ "guapos", "AQ0MP0" ],
-  [ "gubernamental", "AQ0CS0" ],
-  [ "gubernamentales", "AQ0CP0" ]
+  [
+    "futuros",
+    "AQ0MP0"
+  ],
+  [
+    "gallega",
+    "AQ0FS0"
+  ],
+  [
+    "gallegas",
+    "AQ0FP0"
+  ],
+  [
+    "gallego",
+    "AQ0MS0"
+  ],
+  [
+    "gallegos",
+    "AQ0MP0"
+  ],
+  [
+    "ganadera",
+    "AQ0FS0"
+  ],
+  [
+    "ganaderas",
+    "AQ0FP0"
+  ],
+  [
+    "ganadero",
+    "AQ0MS0"
+  ],
+  [
+    "ganaderos",
+    "AQ0MP0"
+  ],
+  [
+    "general",
+    "AQ0CS0"
+  ],
+  [
+    "generales",
+    "AQ0CP0"
+  ],
+  [
+    "gen√©rica",
+    "AQ0FS0"
+  ],
+  [
+    "gen√©ricas",
+    "AQ0FP0"
+  ],
+  [
+    "gen√©rico",
+    "AQ0MS0"
+  ],
+  [
+    "gen√©ricos",
+    "AQ0MP0"
+  ],
+  [
+    "generosa",
+    "AQ0FS0"
+  ],
+  [
+    "generosas",
+    "AQ0FP0"
+  ],
+  [
+    "generoso",
+    "AQ0MS0"
+  ],
+  [
+    "generosos",
+    "AQ0MP0"
+  ],
+  [
+    "gen√©tica",
+    "AQ0FS0"
+  ],
+  [
+    "gen√©ticas",
+    "AQ0FP0"
+  ],
+  [
+    "gen√©tico",
+    "AQ0MS0"
+  ],
+  [
+    "gen√©ticos",
+    "AQ0MP0"
+  ],
+  [
+    "genial",
+    "AQ0CS0"
+  ],
+  [
+    "geniales",
+    "AQ0CP0"
+  ],
+  [
+    "geogr√°fica",
+    "AQ0FS0"
+  ],
+  [
+    "geogr√°ficas",
+    "AQ0FP0"
+  ],
+  [
+    "geogr√°fico",
+    "AQ0MS0"
+  ],
+  [
+    "geogr√°ficos",
+    "AQ0MP0"
+  ],
+  [
+    "geol√≥gica",
+    "AQ0FS0"
+  ],
+  [
+    "geol√≥gicas",
+    "AQ0FP0"
+  ],
+  [
+    "geol√≥gico",
+    "AQ0MS0"
+  ],
+  [
+    "geol√≥gicos",
+    "AQ0MP0"
+  ],
+  [
+    "geom√©trica",
+    "AQ0FS0"
+  ],
+  [
+    "geom√©tricas",
+    "AQ0FP0"
+  ],
+  [
+    "geom√©trico",
+    "AQ0MS0"
+  ],
+  [
+    "geom√©tricos",
+    "AQ0MP0"
+  ],
+  [
+    "germ√°nica",
+    "AQ0FS0"
+  ],
+  [
+    "germ√°nicas",
+    "AQ0FP0"
+  ],
+  [
+    "germ√°nico",
+    "AQ0MS0"
+  ],
+  [
+    "germ√°nicos",
+    "AQ0MP0"
+  ],
+  [
+    "gigante",
+    "AQ0CS0"
+  ],
+  [
+    "gigantes",
+    "AQ0CP0"
+  ],
+  [
+    "gigantesca",
+    "AQ0FS0"
+  ],
+  [
+    "gigantescas",
+    "AQ0FP0"
+  ],
+  [
+    "gigantesco",
+    "AQ0MS0"
+  ],
+  [
+    "gigantescos",
+    "AQ0MP0"
+  ],
+  [
+    "gitana",
+    "AQ0FS0"
+  ],
+  [
+    "gitanas",
+    "AQ0FP0"
+  ],
+  [
+    "gitano",
+    "AQ0MS0"
+  ],
+  [
+    "gitanos",
+    "AQ0MP0"
+  ],
+  [
+    "glacial",
+    "AQ0CS0"
+  ],
+  [
+    "glaciales",
+    "AQ0CP0"
+  ],
+  [
+    "global",
+    "AQ0CS0"
+  ],
+  [
+    "globales",
+    "AQ0CP0"
+  ],
+  [
+    "gloriosa",
+    "AQ0FS0"
+  ],
+  [
+    "gloriosas",
+    "AQ0FP0"
+  ],
+  [
+    "glorioso",
+    "AQ0MS0"
+  ],
+  [
+    "gloriosos",
+    "AQ0MP0"
+  ],
+  [
+    "gorda",
+    "AQ0FS0"
+  ],
+  [
+    "gordas",
+    "AQ0FP0"
+  ],
+  [
+    "gordo",
+    "AQ0MS0"
+  ],
+  [
+    "gordos",
+    "AQ0MP0"
+  ],
+  [
+    "g√≥tica",
+    "AQ0FS0"
+  ],
+  [
+    "g√≥ticas",
+    "AQ0FP0"
+  ],
+  [
+    "g√≥tico",
+    "AQ0MS0"
+  ],
+  [
+    "g√≥ticos",
+    "AQ0MP0"
+  ],
+  [
+    "graciosa",
+    "AQ0FS0"
+  ],
+  [
+    "graciosas",
+    "AQ0FP0"
+  ],
+  [
+    "gracioso",
+    "AQ0MS0"
+  ],
+  [
+    "graciosos",
+    "AQ0MP0"
+  ],
+  [
+    "gr√°fica",
+    "AQ0FS0"
+  ],
+  [
+    "gr√°ficas",
+    "AQ0FP0"
+  ],
+  [
+    "gr√°fico",
+    "AQ0MS0"
+  ],
+  [
+    "gr√°ficos",
+    "AQ0MP0"
+  ],
+  [
+    "gramatical",
+    "AQ0CS0"
+  ],
+  [
+    "gramaticales",
+    "AQ0CP0"
+  ],
+  [
+    "gran",
+    "AQ0CS0"
+  ],
+  [
+    "grande",
+    "AQ0CS0"
+  ],
+  [
+    "grandes",
+    "AQ0CP0"
+  ],
+  [
+    "grata",
+    "AQ0FS0"
+  ],
+  [
+    "gratas",
+    "AQ0FP0"
+  ],
+  [
+    "gratis",
+    "AQ0CN0"
+  ],
+  [
+    "grato",
+    "AQ0MS0"
+  ],
+  [
+    "gratos",
+    "AQ0MP0"
+  ],
+  [
+    "gratuita",
+    "AQ0FS0"
+  ],
+  [
+    "gratuitas",
+    "AQ0FP0"
+  ],
+  [
+    "gratuito",
+    "AQ0MS0"
+  ],
+  [
+    "gratuitos",
+    "AQ0MP0"
+  ],
+  [
+    "grave",
+    "AQ0CS0"
+  ],
+  [
+    "graves",
+    "AQ0CP0"
+  ],
+  [
+    "griega",
+    "AQ0FS0"
+  ],
+  [
+    "griegas",
+    "AQ0FP0"
+  ],
+  [
+    "griego",
+    "AQ0MS0"
+  ],
+  [
+    "griegos",
+    "AQ0MP0"
+  ],
+  [
+    "gris",
+    "AQ0CS0"
+  ],
+  [
+    "grises",
+    "AQ0CP0"
+  ],
+  [
+    "grosera",
+    "AQ0FS0"
+  ],
+  [
+    "groseras",
+    "AQ0FP0"
+  ],
+  [
+    "grosero",
+    "AQ0MS0"
+  ],
+  [
+    "groseros",
+    "AQ0MP0"
+  ],
+  [
+    "grotesca",
+    "AQ0FS0"
+  ],
+  [
+    "grotescas",
+    "AQ0FP0"
+  ],
+  [
+    "grotesco",
+    "AQ0MS0"
+  ],
+  [
+    "grotescos",
+    "AQ0MP0"
+  ],
+  [
+    "gruesa",
+    "AQ0FS0"
+  ],
+  [
+    "gruesas",
+    "AQ0FP0"
+  ],
+  [
+    "grueso",
+    "AQ0MS0"
+  ],
+  [
+    "gruesos",
+    "AQ0MP0"
+  ],
+  [
+    "guapa",
+    "AQ0FS0"
+  ],
+  [
+    "guapas",
+    "AQ0FP0"
+  ],
+  [
+    "guapo",
+    "AQ0MS0"
+  ],
+  [
+    "guapos",
+    "AQ0MP0"
+  ],
+  [
+    "gubernamental",
+    "AQ0CS0"
+  ],
+  [
+    "gubernamentales",
+    "AQ0CP0"
+  ]
 ]

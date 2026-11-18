@@ -1,315 +1,1254 @@
 [
-  [ "humildes", "AQ0CP0" ],
-  [ "ibÈrica", "AQ0FS0" ],
-  [ "ibÈricas", "AQ0FP0" ],
-  [ "ibÈrico", "AQ0MS0" ],
-  [ "ibÈricos", "AQ0MP0" ],
-  [ "ideal", "AQ0CS0" ],
-  [ "ideales", "AQ0CP0" ],
-  [ "idÈntica", "AQ0FS0" ],
-  [ "idÈnticas", "AQ0FP0" ],
-  [ "idÈntico", "AQ0MS0" ],
-  [ "idÈnticos", "AQ0MP0" ],
-  [ "ideolÛgica", "AQ0FS0" ],
-  [ "ideolÛgicas", "AQ0FP0" ],
-  [ "ideolÛgico", "AQ0MS0" ],
-  [ "ideolÛgicos", "AQ0MP0" ],
-  [ "idiom·tica", "AQ0FS0" ],
-  [ "idiom·ticas", "AQ0FP0" ],
-  [ "idiom·tico", "AQ0MS0" ],
-  [ "idiom·ticos", "AQ0MP0" ],
-  [ "idÛnea", "AQ0FS0" ],
-  [ "idÛneas", "AQ0FP0" ],
-  [ "idÛneo", "AQ0MS0" ],
-  [ "idÛneos", "AQ0MP0" ],
-  [ "igual", "AQ0CS0" ],
-  [ "iguales", "AQ0CP0" ],
-  [ "ilegal", "AQ0CS0" ],
-  [ "ilegales", "AQ0CP0" ],
-  [ "ilustre", "AQ0CS0" ],
-  [ "ilustres", "AQ0CP0" ],
-  [ "imaginaria", "AQ0FS0" ],
-  [ "imaginarias", "AQ0FP0" ],
-  [ "imaginario", "AQ0MS0" ],
-  [ "imaginarios", "AQ0MP0" ],
-  [ "imbÈcil", "AQ0CS0" ],
-  [ "imbÈciles", "AQ0CP0" ],
-  [ "implacable", "AQ0CS0" ],
-  [ "implacables", "AQ0CP0" ],
-  [ "importante", "AQ0CS0" ],
-  [ "importantes", "AQ0CP0" ],
-  [ "imposible", "AQ0CS0" ],
-  [ "imposibles", "AQ0CP0" ],
-  [ "imprecisa", "AQ0FS0" ],
-  [ "imprecisas", "AQ0FP0" ],
-  [ "impreciso", "AQ0MS0" ],
-  [ "imprecisos", "AQ0MP0" ],
-  [ "imprescindible", "AQ0CS0" ],
-  [ "imprescindibles", "AQ0CP0" ],
-  [ "impresionante", "AQ0CS0" ],
-  [ "impresionantes", "AQ0CP0" ],
-  [ "imprevisible", "AQ0CS0" ],
-  [ "imprevisibles", "AQ0CP0" ],
-  [ "impune", "AQ0CS0" ],
-  [ "impunes", "AQ0CP0" ],
-  [ "in_partibus", "AQ0CN0" ],
-  [ "in_vitro", "AQ0CN0" ],
-  [ "in_vivo", "AQ0CN0" ],
-  [ "inadvertida", "AQ0FSP" ],
-  [ "inadvertidas", "AQ0FPP" ],
-  [ "inadvertido", "AQ0MSP" ],
-  [ "inadvertidos", "AQ0MPP" ],
-  [ "incapaces", "AQ0CP0" ],
-  [ "incapaz", "AQ0CS0" ],
-  [ "incierta", "AQ0FS0" ],
-  [ "inciertas", "AQ0FP0" ],
-  [ "incierto", "AQ0MS0" ],
-  [ "inciertos", "AQ0MP0" ],
-  [ "incipiente", "AQ0CS0" ],
-  [ "incipientes", "AQ0CP0" ],
-  [ "inclinada", "AQ0FSP" ],
-  [ "inclinadas", "AQ0FPP" ],
-  [ "inclinado", "AQ0MSP" ],
-  [ "inclinados", "AQ0MPP" ],
-  [ "incÛmoda", "AQ0FS0" ],
-  [ "incÛmodas", "AQ0FP0" ],
-  [ "incÛmodo", "AQ0MS0" ],
-  [ "incÛmodos", "AQ0MP0" ],
-  [ "incompatible", "AQ0CS0" ],
-  [ "incompatibles", "AQ0CP0" ],
-  [ "inconsciente", "AQ0CS0" ],
-  [ "inconscientes", "AQ0CP0" ],
-  [ "incorrecta", "AQ0FS0" ],
-  [ "incorrectas", "AQ0FP0" ],
-  [ "incorrecto", "AQ0MS0" ],
-  [ "incorrectos", "AQ0MP0" ],
-  [ "increÌble", "AQ0CS0" ],
-  [ "increÌbles", "AQ0CP0" ],
-  [ "incursa", "AQ0FS0" ],
-  [ "incursas", "AQ0FP0" ],
-  [ "incurso", "AQ0MS0" ],
-  [ "incursos", "AQ0MP0" ],
-  [ "independiente", "AQ0CS0" ],
-  [ "independientes", "AQ0CP0" ],
-  [ "india", "AQ0FS0" ],
-  [ "indias", "AQ0FP0" ],
-  [ "indiferente", "AQ0CS0" ],
-  [ "indiferentes", "AQ0CP0" ],
-  [ "indÌgena", "AQ0CS0" ],
-  [ "indÌgenas", "AQ0CP0" ],
-  [ "indio", "AQ0MS0" ],
-  [ "indios", "AQ0MP0" ],
-  [ "indirecta", "AQ0FS0" ],
-  [ "indirectas", "AQ0FP0" ],
-  [ "indirecto", "AQ0MS0" ],
-  [ "indirectos", "AQ0MP0" ],
-  [ "indiscutible", "AQ0CS0" ],
-  [ "indiscutibles", "AQ0CP0" ],
-  [ "indispensable", "AQ0CS0" ],
-  [ "indispensables", "AQ0CP0" ],
-  [ "individual", "AQ0CS0" ],
-  [ "individuales", "AQ0CP0" ],
-  [ "indudable", "AQ0CS0" ],
-  [ "indudables", "AQ0CP0" ],
-  [ "industrial", "AQ0CS0" ],
-  [ "industriales", "AQ0CP0" ],
-  [ "industrializada", "AQ0FSP" ],
-  [ "industrializadas", "AQ0FPP" ],
-  [ "industrializado", "AQ0MSP" ],
-  [ "industrializados", "AQ0MPP" ],
-  [ "inÈdita", "AQ0FS0" ],
-  [ "inÈditas", "AQ0FP0" ],
-  [ "inÈdito", "AQ0MS0" ],
-  [ "inÈditos", "AQ0MP0" ],
-  [ "inefable", "AQ0CS0" ],
-  [ "inefables", "AQ0CP0" ],
-  [ "inesperada", "AQ0FS0" ],
-  [ "inesperadas", "AQ0FP0" ],
-  [ "inesperado", "AQ0MS0" ],
-  [ "inesperados", "AQ0MP0" ],
-  [ "inestable", "AQ0CS0" ],
-  [ "inestables", "AQ0CP0" ],
-  [ "inevitable", "AQ0CS0" ],
-  [ "inevitables", "AQ0CP0" ],
-  [ "inexistente", "AQ0CS0" ],
-  [ "inexistentes", "AQ0CP0" ],
-  [ "infantil", "AQ0CS0" ],
-  [ "infantiles", "AQ0CP0" ],
-  [ "inferior", "AQ0CS0" ],
-  [ "inferiores", "AQ0CP0" ],
-  [ "Ìnfima", "AQ0FS0" ],
-  [ "Ìnfimas", "AQ0FP0" ],
-  [ "Ìnfimo", "AQ0MS0" ],
-  [ "Ìnfimos", "AQ0MP0" ],
-  [ "infinita", "AQ0FS0" ],
-  [ "infinitas", "AQ0FP0" ],
-  [ "infinitÈsima", "AO0FS0" ],
-  [ "infinitÈsimas", "AO0FP0" ],
-  [ "infinitÈsimo", "AO0MS0" ],
-  [ "infinitÈsimos", "AO0MP0" ],
-  [ "infinito", "AQ0MS0" ],
-  [ "infinitos", "AQ0MP0" ],
-  [ "inform·tica", "AQ0FS0" ],
-  [ "inform·ticas", "AQ0FP0" ],
-  [ "inform·tico", "AQ0MS0" ],
-  [ "inform·ticos", "AQ0MP0" ],
-  [ "informativa", "AQ0FS0" ],
-  [ "informativas", "AQ0FP0" ],
-  [ "informativo", "AQ0MS0" ],
-  [ "informativos", "AQ0MP0" ],
-  [ "ingeniosa", "AQ0FS0" ],
-  [ "ingeniosas", "AQ0FP0" ],
-  [ "ingenioso", "AQ0MS0" ],
-  [ "ingeniosos", "AQ0MP0" ],
-  [ "ingente", "AQ0CS0" ],
-  [ "ingentes", "AQ0CP0" ],
-  [ "ingenua", "AQ0FS0" ],
-  [ "ingenuas", "AQ0FP0" ],
-  [ "ingenuo", "AQ0MS0" ],
-  [ "ingenuos", "AQ0MP0" ],
-  [ "inglÈs", "AQ0MS0" ],
-  [ "inglesa", "AQ0FS0" ],
-  [ "inglesas", "AQ0FP0" ],
-  [ "ingleses", "AQ0MP0" ],
-  [ "inherente", "AQ0CS0" ],
-  [ "inherentes", "AQ0CP0" ],
-  [ "inicial", "AQ0CS0" ],
-  [ "iniciales", "AQ0CP0" ],
-  [ "injusta", "AQ0FS0" ],
-  [ "injustas", "AQ0FP0" ],
-  [ "injusto", "AQ0MS0" ],
-  [ "injustos", "AQ0MP0" ],
-  [ "inmaculada", "AQ0FS0" ],
-  [ "inmaculadas", "AQ0FP0" ],
-  [ "inmaculado", "AQ0MS0" ],
-  [ "inmaculados", "AQ0MP0" ],
-  [ "inmediata", "AQ0FS0" ],
-  [ "inmediatas", "AQ0FP0" ],
-  [ "inmediato", "AQ0MS0" ],
-  [ "inmediatos", "AQ0MP0" ],
-  [ "inmensa", "AQ0FS0" ],
-  [ "inmensas", "AQ0FP0" ],
-  [ "inmenso", "AQ0MS0" ],
-  [ "inmensos", "AQ0MP0" ],
-  [ "inmÛvil", "AQ0CS0" ],
-  [ "inmÛviles", "AQ0CP0" ],
-  [ "innata", "AQ0FS0" ],
-  [ "innatas", "AQ0FP0" ],
-  [ "innato", "AQ0MS0" ],
-  [ "innatos", "AQ0MP0" ],
-  [ "innecesaria", "AQ0FS0" ],
-  [ "innecesarias", "AQ0FP0" ],
-  [ "innecesario", "AQ0MS0" ],
-  [ "innecesarios", "AQ0MP0" ],
-  [ "innegable", "AQ0CS0" ],
-  [ "innegables", "AQ0CP0" ],
-  [ "innumerable", "AQ0CS0" ],
-  [ "innumerables", "AQ0CP0" ],
-  [ "inocente", "AQ0CS0" ],
-  [ "inocentes", "AQ0CP0" ],
-  [ "inolvidable", "AQ0CS0" ],
-  [ "inolvidables", "AQ0CP0" ],
-  [ "inquieta", "AQ0FS0" ],
-  [ "inquietante", "AQ0CS0" ],
-  [ "inquietantes", "AQ0CP0" ],
-  [ "inquietas", "AQ0FP0" ],
-  [ "inquieto", "AQ0MS0" ],
-  [ "inquietos", "AQ0MP0" ],
-  [ "insegura", "AQ0FS0" ],
-  [ "inseguras", "AQ0FP0" ],
-  [ "inseguro", "AQ0MS0" ],
-  [ "inseguros", "AQ0MP0" ],
-  [ "insensata", "AQ0FS0" ],
-  [ "insensatas", "AQ0FP0" ],
-  [ "insensato", "AQ0MS0" ],
-  [ "insensatos", "AQ0MP0" ],
-  [ "inseparable", "AQ0CS0" ],
-  [ "inseparables", "AQ0CP0" ],
-  [ "insignificante", "AQ0CS0" ],
-  [ "insignificantes", "AQ0CP0" ],
-  [ "insÛlita", "AQ0FS0" ],
-  [ "insÛlitas", "AQ0FP0" ],
-  [ "insÛlito", "AQ0MS0" ],
-  [ "insÛlitos", "AQ0MP0" ],
-  [ "insoportable", "AQ0CS0" ],
-  [ "insoportables", "AQ0CP0" ],
-  [ "instintiva", "AQ0FS0" ],
-  [ "instintivas", "AQ0FP0" ],
-  [ "instintivo", "AQ0MS0" ],
-  [ "instintivos", "AQ0MP0" ],
-  [ "institucional", "AQ0CS0" ],
-  [ "institucionales", "AQ0CP0" ],
-  [ "insuficiente", "AQ0CS0" ],
-  [ "insuficientes", "AQ0CP0" ],
-  [ "intelectual", "AQ0CS0" ],
-  [ "intelectuales", "AQ0CP0" ],
-  [ "inteligente", "AQ0CS0" ],
-  [ "inteligentes", "AQ0CP0" ],
-  [ "intensa", "AQ0FS0" ],
-  [ "intensas", "AQ0FP0" ],
-  [ "intensiva", "AQ0FS0" ],
-  [ "intensivas", "AQ0FP0" ],
-  [ "intensivo", "AQ0MS0" ],
-  [ "intensivos", "AQ0MP0" ],
-  [ "intenso", "AQ0MS0" ],
-  [ "intensos", "AQ0MP0" ],
-  [ "interesada", "AQ0FSP" ],
-  [ "interesadas", "AQ0FPP" ],
-  [ "interesado", "AQ0MSP" ],
-  [ "interesados", "AQ0MPP" ],
-  [ "interesante", "AQ0CS0" ],
-  [ "interesantes", "AQ0CP0" ],
-  [ "interior", "AQ0CS0" ],
-  [ "interiores", "AQ0CP0" ],
-  [ "intermedia", "AQ0FS0" ],
-  [ "intermedias", "AQ0FP0" ],
-  [ "intermedio", "AQ0MS0" ],
-  [ "intermedios", "AQ0MP0" ],
-  [ "interminable", "AQ0CS0" ],
-  [ "interminables", "AQ0CP0" ],
-  [ "interna", "AQ0FS0" ],
-  [ "internacional", "AQ0CS0" ],
-  [ "internacionales", "AQ0CP0" ],
-  [ "internas", "AQ0FP0" ],
-  [ "interno", "AQ0MS0" ],
-  [ "internos", "AQ0MP0" ],
-  [ "Ìntima", "AQ0FS0" ],
-  [ "Ìntimas", "AQ0FP0" ],
-  [ "Ìntimo", "AQ0MS0" ],
-  [ "Ìntimos", "AQ0MP0" ],
-  [ "intolerable", "AQ0CS0" ],
-  [ "intolerables", "AQ0CP0" ],
-  [ "intravenosa", "AQ0FS0" ],
-  [ "intravenosas", "AQ0FP0" ],
-  [ "intravenoso", "AQ0MS0" ],
-  [ "intravenosos", "AQ0MP0" ],
-  [ "in˙til", "AQ0CS0" ],
-  [ "in˙tiles", "AQ0CP0" ],
-  [ "inversa", "AQ0FS0" ],
-  [ "inversas", "AQ0FP0" ],
-  [ "inverso", "AQ0MS0" ],
-  [ "inversos", "AQ0MP0" ],
-  [ "invisible", "AQ0CS0" ],
-  [ "invisibles", "AQ0CP0" ],
-  [ "irregular", "AQ0CS0" ],
-  [ "irregulares", "AQ0CP0" ],
-  [ "irresistible", "AQ0CS0" ],
-  [ "irresistibles", "AQ0CP0" ],
-  [ "irreversible", "AQ0CS0" ],
-  [ "irreversibles", "AQ0CP0" ],
-  [ "isl·mica", "AQ0FS0" ],
-  [ "isl·micas", "AQ0FP0" ],
-  [ "isl·mico", "AQ0MS0" ],
-  [ "isl·micos", "AQ0MP0" ],
-  [ "israelÌ", "AQ0CS0" ],
-  [ "israelÌes", "AQ0CP0" ],
-  [ "israelÌs", "AQ0CP0" ],
-  [ "italiana", "AQ0FS0" ],
-  [ "italianas", "AQ0FP0" ],
-  [ "italiano", "AQ0MS0" ],
-  [ "italianos", "AQ0MP0" ],
-  [ "izquierda", "AQ0FS0" ],
-  [ "izquierdas", "AQ0FP0" ],
-  [ "izquierdo", "AQ0MS0" ],
-  [ "izquierdos", "AQ0MP0" ]
+  [
+    "humildes",
+    "AQ0CP0"
+  ],
+  [
+    "ib√©rica",
+    "AQ0FS0"
+  ],
+  [
+    "ib√©ricas",
+    "AQ0FP0"
+  ],
+  [
+    "ib√©rico",
+    "AQ0MS0"
+  ],
+  [
+    "ib√©ricos",
+    "AQ0MP0"
+  ],
+  [
+    "ideal",
+    "AQ0CS0"
+  ],
+  [
+    "ideales",
+    "AQ0CP0"
+  ],
+  [
+    "id√©ntica",
+    "AQ0FS0"
+  ],
+  [
+    "id√©nticas",
+    "AQ0FP0"
+  ],
+  [
+    "id√©ntico",
+    "AQ0MS0"
+  ],
+  [
+    "id√©nticos",
+    "AQ0MP0"
+  ],
+  [
+    "ideol√≥gica",
+    "AQ0FS0"
+  ],
+  [
+    "ideol√≥gicas",
+    "AQ0FP0"
+  ],
+  [
+    "ideol√≥gico",
+    "AQ0MS0"
+  ],
+  [
+    "ideol√≥gicos",
+    "AQ0MP0"
+  ],
+  [
+    "idiom√°tica",
+    "AQ0FS0"
+  ],
+  [
+    "idiom√°ticas",
+    "AQ0FP0"
+  ],
+  [
+    "idiom√°tico",
+    "AQ0MS0"
+  ],
+  [
+    "idiom√°ticos",
+    "AQ0MP0"
+  ],
+  [
+    "id√≥nea",
+    "AQ0FS0"
+  ],
+  [
+    "id√≥neas",
+    "AQ0FP0"
+  ],
+  [
+    "id√≥neo",
+    "AQ0MS0"
+  ],
+  [
+    "id√≥neos",
+    "AQ0MP0"
+  ],
+  [
+    "igual",
+    "AQ0CS0"
+  ],
+  [
+    "iguales",
+    "AQ0CP0"
+  ],
+  [
+    "ilegal",
+    "AQ0CS0"
+  ],
+  [
+    "ilegales",
+    "AQ0CP0"
+  ],
+  [
+    "ilustre",
+    "AQ0CS0"
+  ],
+  [
+    "ilustres",
+    "AQ0CP0"
+  ],
+  [
+    "imaginaria",
+    "AQ0FS0"
+  ],
+  [
+    "imaginarias",
+    "AQ0FP0"
+  ],
+  [
+    "imaginario",
+    "AQ0MS0"
+  ],
+  [
+    "imaginarios",
+    "AQ0MP0"
+  ],
+  [
+    "imb√©cil",
+    "AQ0CS0"
+  ],
+  [
+    "imb√©ciles",
+    "AQ0CP0"
+  ],
+  [
+    "implacable",
+    "AQ0CS0"
+  ],
+  [
+    "implacables",
+    "AQ0CP0"
+  ],
+  [
+    "importante",
+    "AQ0CS0"
+  ],
+  [
+    "importantes",
+    "AQ0CP0"
+  ],
+  [
+    "imposible",
+    "AQ0CS0"
+  ],
+  [
+    "imposibles",
+    "AQ0CP0"
+  ],
+  [
+    "imprecisa",
+    "AQ0FS0"
+  ],
+  [
+    "imprecisas",
+    "AQ0FP0"
+  ],
+  [
+    "impreciso",
+    "AQ0MS0"
+  ],
+  [
+    "imprecisos",
+    "AQ0MP0"
+  ],
+  [
+    "imprescindible",
+    "AQ0CS0"
+  ],
+  [
+    "imprescindibles",
+    "AQ0CP0"
+  ],
+  [
+    "impresionante",
+    "AQ0CS0"
+  ],
+  [
+    "impresionantes",
+    "AQ0CP0"
+  ],
+  [
+    "imprevisible",
+    "AQ0CS0"
+  ],
+  [
+    "imprevisibles",
+    "AQ0CP0"
+  ],
+  [
+    "impune",
+    "AQ0CS0"
+  ],
+  [
+    "impunes",
+    "AQ0CP0"
+  ],
+  [
+    "in_partibus",
+    "AQ0CN0"
+  ],
+  [
+    "in_vitro",
+    "AQ0CN0"
+  ],
+  [
+    "in_vivo",
+    "AQ0CN0"
+  ],
+  [
+    "inadvertida",
+    "AQ0FSP"
+  ],
+  [
+    "inadvertidas",
+    "AQ0FPP"
+  ],
+  [
+    "inadvertido",
+    "AQ0MSP"
+  ],
+  [
+    "inadvertidos",
+    "AQ0MPP"
+  ],
+  [
+    "incapaces",
+    "AQ0CP0"
+  ],
+  [
+    "incapaz",
+    "AQ0CS0"
+  ],
+  [
+    "incierta",
+    "AQ0FS0"
+  ],
+  [
+    "inciertas",
+    "AQ0FP0"
+  ],
+  [
+    "incierto",
+    "AQ0MS0"
+  ],
+  [
+    "inciertos",
+    "AQ0MP0"
+  ],
+  [
+    "incipiente",
+    "AQ0CS0"
+  ],
+  [
+    "incipientes",
+    "AQ0CP0"
+  ],
+  [
+    "inclinada",
+    "AQ0FSP"
+  ],
+  [
+    "inclinadas",
+    "AQ0FPP"
+  ],
+  [
+    "inclinado",
+    "AQ0MSP"
+  ],
+  [
+    "inclinados",
+    "AQ0MPP"
+  ],
+  [
+    "inc√≥moda",
+    "AQ0FS0"
+  ],
+  [
+    "inc√≥modas",
+    "AQ0FP0"
+  ],
+  [
+    "inc√≥modo",
+    "AQ0MS0"
+  ],
+  [
+    "inc√≥modos",
+    "AQ0MP0"
+  ],
+  [
+    "incompatible",
+    "AQ0CS0"
+  ],
+  [
+    "incompatibles",
+    "AQ0CP0"
+  ],
+  [
+    "inconsciente",
+    "AQ0CS0"
+  ],
+  [
+    "inconscientes",
+    "AQ0CP0"
+  ],
+  [
+    "incorrecta",
+    "AQ0FS0"
+  ],
+  [
+    "incorrectas",
+    "AQ0FP0"
+  ],
+  [
+    "incorrecto",
+    "AQ0MS0"
+  ],
+  [
+    "incorrectos",
+    "AQ0MP0"
+  ],
+  [
+    "incre√≠ble",
+    "AQ0CS0"
+  ],
+  [
+    "incre√≠bles",
+    "AQ0CP0"
+  ],
+  [
+    "incursa",
+    "AQ0FS0"
+  ],
+  [
+    "incursas",
+    "AQ0FP0"
+  ],
+  [
+    "incurso",
+    "AQ0MS0"
+  ],
+  [
+    "incursos",
+    "AQ0MP0"
+  ],
+  [
+    "independiente",
+    "AQ0CS0"
+  ],
+  [
+    "independientes",
+    "AQ0CP0"
+  ],
+  [
+    "india",
+    "AQ0FS0"
+  ],
+  [
+    "indias",
+    "AQ0FP0"
+  ],
+  [
+    "indiferente",
+    "AQ0CS0"
+  ],
+  [
+    "indiferentes",
+    "AQ0CP0"
+  ],
+  [
+    "ind√≠gena",
+    "AQ0CS0"
+  ],
+  [
+    "ind√≠genas",
+    "AQ0CP0"
+  ],
+  [
+    "indio",
+    "AQ0MS0"
+  ],
+  [
+    "indios",
+    "AQ0MP0"
+  ],
+  [
+    "indirecta",
+    "AQ0FS0"
+  ],
+  [
+    "indirectas",
+    "AQ0FP0"
+  ],
+  [
+    "indirecto",
+    "AQ0MS0"
+  ],
+  [
+    "indirectos",
+    "AQ0MP0"
+  ],
+  [
+    "indiscutible",
+    "AQ0CS0"
+  ],
+  [
+    "indiscutibles",
+    "AQ0CP0"
+  ],
+  [
+    "indispensable",
+    "AQ0CS0"
+  ],
+  [
+    "indispensables",
+    "AQ0CP0"
+  ],
+  [
+    "individual",
+    "AQ0CS0"
+  ],
+  [
+    "individuales",
+    "AQ0CP0"
+  ],
+  [
+    "indudable",
+    "AQ0CS0"
+  ],
+  [
+    "indudables",
+    "AQ0CP0"
+  ],
+  [
+    "industrial",
+    "AQ0CS0"
+  ],
+  [
+    "industriales",
+    "AQ0CP0"
+  ],
+  [
+    "industrializada",
+    "AQ0FSP"
+  ],
+  [
+    "industrializadas",
+    "AQ0FPP"
+  ],
+  [
+    "industrializado",
+    "AQ0MSP"
+  ],
+  [
+    "industrializados",
+    "AQ0MPP"
+  ],
+  [
+    "in√©dita",
+    "AQ0FS0"
+  ],
+  [
+    "in√©ditas",
+    "AQ0FP0"
+  ],
+  [
+    "in√©dito",
+    "AQ0MS0"
+  ],
+  [
+    "in√©ditos",
+    "AQ0MP0"
+  ],
+  [
+    "inefable",
+    "AQ0CS0"
+  ],
+  [
+    "inefables",
+    "AQ0CP0"
+  ],
+  [
+    "inesperada",
+    "AQ0FS0"
+  ],
+  [
+    "inesperadas",
+    "AQ0FP0"
+  ],
+  [
+    "inesperado",
+    "AQ0MS0"
+  ],
+  [
+    "inesperados",
+    "AQ0MP0"
+  ],
+  [
+    "inestable",
+    "AQ0CS0"
+  ],
+  [
+    "inestables",
+    "AQ0CP0"
+  ],
+  [
+    "inevitable",
+    "AQ0CS0"
+  ],
+  [
+    "inevitables",
+    "AQ0CP0"
+  ],
+  [
+    "inexistente",
+    "AQ0CS0"
+  ],
+  [
+    "inexistentes",
+    "AQ0CP0"
+  ],
+  [
+    "infantil",
+    "AQ0CS0"
+  ],
+  [
+    "infantiles",
+    "AQ0CP0"
+  ],
+  [
+    "inferior",
+    "AQ0CS0"
+  ],
+  [
+    "inferiores",
+    "AQ0CP0"
+  ],
+  [
+    "√≠nfima",
+    "AQ0FS0"
+  ],
+  [
+    "√≠nfimas",
+    "AQ0FP0"
+  ],
+  [
+    "√≠nfimo",
+    "AQ0MS0"
+  ],
+  [
+    "√≠nfimos",
+    "AQ0MP0"
+  ],
+  [
+    "infinita",
+    "AQ0FS0"
+  ],
+  [
+    "infinitas",
+    "AQ0FP0"
+  ],
+  [
+    "infinit√©sima",
+    "AO0FS0"
+  ],
+  [
+    "infinit√©simas",
+    "AO0FP0"
+  ],
+  [
+    "infinit√©simo",
+    "AO0MS0"
+  ],
+  [
+    "infinit√©simos",
+    "AO0MP0"
+  ],
+  [
+    "infinito",
+    "AQ0MS0"
+  ],
+  [
+    "infinitos",
+    "AQ0MP0"
+  ],
+  [
+    "inform√°tica",
+    "AQ0FS0"
+  ],
+  [
+    "inform√°ticas",
+    "AQ0FP0"
+  ],
+  [
+    "inform√°tico",
+    "AQ0MS0"
+  ],
+  [
+    "inform√°ticos",
+    "AQ0MP0"
+  ],
+  [
+    "informativa",
+    "AQ0FS0"
+  ],
+  [
+    "informativas",
+    "AQ0FP0"
+  ],
+  [
+    "informativo",
+    "AQ0MS0"
+  ],
+  [
+    "informativos",
+    "AQ0MP0"
+  ],
+  [
+    "ingeniosa",
+    "AQ0FS0"
+  ],
+  [
+    "ingeniosas",
+    "AQ0FP0"
+  ],
+  [
+    "ingenioso",
+    "AQ0MS0"
+  ],
+  [
+    "ingeniosos",
+    "AQ0MP0"
+  ],
+  [
+    "ingente",
+    "AQ0CS0"
+  ],
+  [
+    "ingentes",
+    "AQ0CP0"
+  ],
+  [
+    "ingenua",
+    "AQ0FS0"
+  ],
+  [
+    "ingenuas",
+    "AQ0FP0"
+  ],
+  [
+    "ingenuo",
+    "AQ0MS0"
+  ],
+  [
+    "ingenuos",
+    "AQ0MP0"
+  ],
+  [
+    "ingl√©s",
+    "AQ0MS0"
+  ],
+  [
+    "inglesa",
+    "AQ0FS0"
+  ],
+  [
+    "inglesas",
+    "AQ0FP0"
+  ],
+  [
+    "ingleses",
+    "AQ0MP0"
+  ],
+  [
+    "inherente",
+    "AQ0CS0"
+  ],
+  [
+    "inherentes",
+    "AQ0CP0"
+  ],
+  [
+    "inicial",
+    "AQ0CS0"
+  ],
+  [
+    "iniciales",
+    "AQ0CP0"
+  ],
+  [
+    "injusta",
+    "AQ0FS0"
+  ],
+  [
+    "injustas",
+    "AQ0FP0"
+  ],
+  [
+    "injusto",
+    "AQ0MS0"
+  ],
+  [
+    "injustos",
+    "AQ0MP0"
+  ],
+  [
+    "inmaculada",
+    "AQ0FS0"
+  ],
+  [
+    "inmaculadas",
+    "AQ0FP0"
+  ],
+  [
+    "inmaculado",
+    "AQ0MS0"
+  ],
+  [
+    "inmaculados",
+    "AQ0MP0"
+  ],
+  [
+    "inmediata",
+    "AQ0FS0"
+  ],
+  [
+    "inmediatas",
+    "AQ0FP0"
+  ],
+  [
+    "inmediato",
+    "AQ0MS0"
+  ],
+  [
+    "inmediatos",
+    "AQ0MP0"
+  ],
+  [
+    "inmensa",
+    "AQ0FS0"
+  ],
+  [
+    "inmensas",
+    "AQ0FP0"
+  ],
+  [
+    "inmenso",
+    "AQ0MS0"
+  ],
+  [
+    "inmensos",
+    "AQ0MP0"
+  ],
+  [
+    "inm√≥vil",
+    "AQ0CS0"
+  ],
+  [
+    "inm√≥viles",
+    "AQ0CP0"
+  ],
+  [
+    "innata",
+    "AQ0FS0"
+  ],
+  [
+    "innatas",
+    "AQ0FP0"
+  ],
+  [
+    "innato",
+    "AQ0MS0"
+  ],
+  [
+    "innatos",
+    "AQ0MP0"
+  ],
+  [
+    "innecesaria",
+    "AQ0FS0"
+  ],
+  [
+    "innecesarias",
+    "AQ0FP0"
+  ],
+  [
+    "innecesario",
+    "AQ0MS0"
+  ],
+  [
+    "innecesarios",
+    "AQ0MP0"
+  ],
+  [
+    "innegable",
+    "AQ0CS0"
+  ],
+  [
+    "innegables",
+    "AQ0CP0"
+  ],
+  [
+    "innumerable",
+    "AQ0CS0"
+  ],
+  [
+    "innumerables",
+    "AQ0CP0"
+  ],
+  [
+    "inocente",
+    "AQ0CS0"
+  ],
+  [
+    "inocentes",
+    "AQ0CP0"
+  ],
+  [
+    "inolvidable",
+    "AQ0CS0"
+  ],
+  [
+    "inolvidables",
+    "AQ0CP0"
+  ],
+  [
+    "inquieta",
+    "AQ0FS0"
+  ],
+  [
+    "inquietante",
+    "AQ0CS0"
+  ],
+  [
+    "inquietantes",
+    "AQ0CP0"
+  ],
+  [
+    "inquietas",
+    "AQ0FP0"
+  ],
+  [
+    "inquieto",
+    "AQ0MS0"
+  ],
+  [
+    "inquietos",
+    "AQ0MP0"
+  ],
+  [
+    "insegura",
+    "AQ0FS0"
+  ],
+  [
+    "inseguras",
+    "AQ0FP0"
+  ],
+  [
+    "inseguro",
+    "AQ0MS0"
+  ],
+  [
+    "inseguros",
+    "AQ0MP0"
+  ],
+  [
+    "insensata",
+    "AQ0FS0"
+  ],
+  [
+    "insensatas",
+    "AQ0FP0"
+  ],
+  [
+    "insensato",
+    "AQ0MS0"
+  ],
+  [
+    "insensatos",
+    "AQ0MP0"
+  ],
+  [
+    "inseparable",
+    "AQ0CS0"
+  ],
+  [
+    "inseparables",
+    "AQ0CP0"
+  ],
+  [
+    "insignificante",
+    "AQ0CS0"
+  ],
+  [
+    "insignificantes",
+    "AQ0CP0"
+  ],
+  [
+    "ins√≥lita",
+    "AQ0FS0"
+  ],
+  [
+    "ins√≥litas",
+    "AQ0FP0"
+  ],
+  [
+    "ins√≥lito",
+    "AQ0MS0"
+  ],
+  [
+    "ins√≥litos",
+    "AQ0MP0"
+  ],
+  [
+    "insoportable",
+    "AQ0CS0"
+  ],
+  [
+    "insoportables",
+    "AQ0CP0"
+  ],
+  [
+    "instintiva",
+    "AQ0FS0"
+  ],
+  [
+    "instintivas",
+    "AQ0FP0"
+  ],
+  [
+    "instintivo",
+    "AQ0MS0"
+  ],
+  [
+    "instintivos",
+    "AQ0MP0"
+  ],
+  [
+    "institucional",
+    "AQ0CS0"
+  ],
+  [
+    "institucionales",
+    "AQ0CP0"
+  ],
+  [
+    "insuficiente",
+    "AQ0CS0"
+  ],
+  [
+    "insuficientes",
+    "AQ0CP0"
+  ],
+  [
+    "intelectual",
+    "AQ0CS0"
+  ],
+  [
+    "intelectuales",
+    "AQ0CP0"
+  ],
+  [
+    "inteligente",
+    "AQ0CS0"
+  ],
+  [
+    "inteligentes",
+    "AQ0CP0"
+  ],
+  [
+    "intensa",
+    "AQ0FS0"
+  ],
+  [
+    "intensas",
+    "AQ0FP0"
+  ],
+  [
+    "intensiva",
+    "AQ0FS0"
+  ],
+  [
+    "intensivas",
+    "AQ0FP0"
+  ],
+  [
+    "intensivo",
+    "AQ0MS0"
+  ],
+  [
+    "intensivos",
+    "AQ0MP0"
+  ],
+  [
+    "intenso",
+    "AQ0MS0"
+  ],
+  [
+    "intensos",
+    "AQ0MP0"
+  ],
+  [
+    "interesada",
+    "AQ0FSP"
+  ],
+  [
+    "interesadas",
+    "AQ0FPP"
+  ],
+  [
+    "interesado",
+    "AQ0MSP"
+  ],
+  [
+    "interesados",
+    "AQ0MPP"
+  ],
+  [
+    "interesante",
+    "AQ0CS0"
+  ],
+  [
+    "interesantes",
+    "AQ0CP0"
+  ],
+  [
+    "interior",
+    "AQ0CS0"
+  ],
+  [
+    "interiores",
+    "AQ0CP0"
+  ],
+  [
+    "intermedia",
+    "AQ0FS0"
+  ],
+  [
+    "intermedias",
+    "AQ0FP0"
+  ],
+  [
+    "intermedio",
+    "AQ0MS0"
+  ],
+  [
+    "intermedios",
+    "AQ0MP0"
+  ],
+  [
+    "interminable",
+    "AQ0CS0"
+  ],
+  [
+    "interminables",
+    "AQ0CP0"
+  ],
+  [
+    "interna",
+    "AQ0FS0"
+  ],
+  [
+    "internacional",
+    "AQ0CS0"
+  ],
+  [
+    "internacionales",
+    "AQ0CP0"
+  ],
+  [
+    "internas",
+    "AQ0FP0"
+  ],
+  [
+    "interno",
+    "AQ0MS0"
+  ],
+  [
+    "internos",
+    "AQ0MP0"
+  ],
+  [
+    "√≠ntima",
+    "AQ0FS0"
+  ],
+  [
+    "√≠ntimas",
+    "AQ0FP0"
+  ],
+  [
+    "√≠ntimo",
+    "AQ0MS0"
+  ],
+  [
+    "√≠ntimos",
+    "AQ0MP0"
+  ],
+  [
+    "intolerable",
+    "AQ0CS0"
+  ],
+  [
+    "intolerables",
+    "AQ0CP0"
+  ],
+  [
+    "intravenosa",
+    "AQ0FS0"
+  ],
+  [
+    "intravenosas",
+    "AQ0FP0"
+  ],
+  [
+    "intravenoso",
+    "AQ0MS0"
+  ],
+  [
+    "intravenosos",
+    "AQ0MP0"
+  ],
+  [
+    "in√∫til",
+    "AQ0CS0"
+  ],
+  [
+    "in√∫tiles",
+    "AQ0CP0"
+  ],
+  [
+    "inversa",
+    "AQ0FS0"
+  ],
+  [
+    "inversas",
+    "AQ0FP0"
+  ],
+  [
+    "inverso",
+    "AQ0MS0"
+  ],
+  [
+    "inversos",
+    "AQ0MP0"
+  ],
+  [
+    "invisible",
+    "AQ0CS0"
+  ],
+  [
+    "invisibles",
+    "AQ0CP0"
+  ],
+  [
+    "irregular",
+    "AQ0CS0"
+  ],
+  [
+    "irregulares",
+    "AQ0CP0"
+  ],
+  [
+    "irresistible",
+    "AQ0CS0"
+  ],
+  [
+    "irresistibles",
+    "AQ0CP0"
+  ],
+  [
+    "irreversible",
+    "AQ0CS0"
+  ],
+  [
+    "irreversibles",
+    "AQ0CP0"
+  ],
+  [
+    "isl√°mica",
+    "AQ0FS0"
+  ],
+  [
+    "isl√°micas",
+    "AQ0FP0"
+  ],
+  [
+    "isl√°mico",
+    "AQ0MS0"
+  ],
+  [
+    "isl√°micos",
+    "AQ0MP0"
+  ],
+  [
+    "israel√≠",
+    "AQ0CS0"
+  ],
+  [
+    "israel√≠es",
+    "AQ0CP0"
+  ],
+  [
+    "israel√≠s",
+    "AQ0CP0"
+  ],
+  [
+    "italiana",
+    "AQ0FS0"
+  ],
+  [
+    "italianas",
+    "AQ0FP0"
+  ],
+  [
+    "italiano",
+    "AQ0MS0"
+  ],
+  [
+    "italianos",
+    "AQ0MP0"
+  ],
+  [
+    "izquierda",
+    "AQ0FS0"
+  ],
+  [
+    "izquierdas",
+    "AQ0FP0"
+  ],
+  [
+    "izquierdo",
+    "AQ0MS0"
+  ],
+  [
+    "izquierdos",
+    "AQ0MP0"
+  ]
 ]

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "categoriasConsulta": ["sustantivo", "verbo", "adjetivo", "adverbio"],
+  "categoriasTesauro": {
+    "(f.)": "sustantivo", "(m.)": "sustantivo", "(m. fig.)": "sustantivo", "(f. fig.)": "sustantivo",
+    "(tr.)": "verbo", "(intr.)": "verbo", "(prnl.)": "verbo", "(intr.-prnl.)": "verbo",
+    "(adj.)": "adjetivo", "(adv.)": "adverbio", "(interj.)": "interjeccion"
+  },
+  "nota": "Candidatos agrupados, no desambiguación de sentidos. Las categorías ausentes no se inventan y no se expande recursivamente la sinonimia."
+}

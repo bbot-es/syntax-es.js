@@ -1,0 +1,32 @@
+{
+  "empresaId": "EMPRESA-DEMO",
+  "version": 1,
+  "activo": true,
+  "descripcion": "Ejemplo ficticio: equivalencias administradas por la empresa; no contiene acciones ejecutables.",
+  "reglas": [
+    {
+      "id": "incorporar-linea",
+      "ambito": "pedido.lineas",
+      "concepto": "incorporar_linea",
+      "terminos": ["crear", "añadir", "agregar"],
+      "categorias": ["verbo"],
+      "activo": true
+    },
+    {
+      "id": "alta-cliente",
+      "ambito": "clientes",
+      "concepto": "crear_cliente",
+      "terminos": ["crear", "dar de alta"],
+      "categorias": ["verbo"],
+      "activo": true
+    },
+    {
+      "id": "asociar-cliente-existente",
+      "ambito": "pedido.cliente",
+      "concepto": "asociar_cliente_existente",
+      "terminos": ["añadir", "seleccionar"],
+      "categorias": ["verbo"],
+      "activo": true
+    }
+  ]
+}

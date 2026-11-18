@@ -1,0 +1,30 @@
+[
+  {
+    "forma": "pesas",
+    "type": "sustantivo",
+    "lema": "pesa",
+    "genero": "femenino",
+    "numero": "plural"
+  },
+  {
+    "forma": "cardio",
+    "type": "sustantivo",
+    "lema": "cardio",
+    "genero": "masculino",
+    "numero": "singular"
+  },
+  {
+    "forma": "gimnasio",
+    "type": "sustantivo",
+    "lema": "gimnasio",
+    "genero": "masculino",
+    "numero": "singular"
+  },
+  {
+    "forma": "churritos",
+    "type": "sustantivo",
+    "lema": "churrito",
+    "genero": "masculino",
+    "numero": "plural"
+  }
+]

@@ -1,112 +1,430 @@
 [
-  [ "azules", "AQ0CP0" ],
-  [ "baja", "AQ0FS0" ],
-  [ "bajas", "AQ0FP0" ],
-  [ "bajo", "AQ0MS0" ],
-  [ "bajos", "AQ0MP0" ],
-  [ "balear", "AQ0CS0" ],
-  [ "baleares", "AQ0CP0" ],
-  [ "bancaria", "AQ0FS0" ],
-  [ "bancarias", "AQ0FP0" ],
-  [ "bancario", "AQ0MS0" ],
-  [ "bancarios", "AQ0MP0" ],
-  [ "barata", "AQ0FS0" ],
-  [ "baratas", "AQ0FP0" ],
-  [ "barato", "AQ0MS0" ],
-  [ "baratos", "AQ0MP0" ],
-  [ "b·rbara", "AQ0FS0" ],
-  [ "b·rbaras", "AQ0FP0" ],
-  [ "b·rbaro", "AQ0MS0" ],
-  [ "b·rbaros", "AQ0MP0" ],
-  [ "barcelonÈs", "AQ0MS0" ],
-  [ "barcelonesa", "AQ0FS0" ],
-  [ "barcelonesas", "AQ0FP0" ],
-  [ "barceloneses", "AQ0MP0" ],
-  [ "b·sica", "AQ0FS0" ],
-  [ "b·sicas", "AQ0FP0" ],
-  [ "b·sico", "AQ0MS0" ],
-  [ "b·sicos", "AQ0MP0" ],
-  [ "belga", "AQ0CS0" ],
-  [ "belgas", "AQ0CP0" ],
-  [ "bÈlica", "AQ0FS0" ],
-  [ "bÈlicas", "AQ0FP0" ],
-  [ "bÈlico", "AQ0MS0" ],
-  [ "bÈlicos", "AQ0MP0" ],
-  [ "bella", "AQ0FS0" ],
-  [ "bellas", "AQ0FP0" ],
-  [ "bello", "AQ0MS0" ],
-  [ "bellos", "AQ0MP0" ],
-  [ "bÌblica", "AQ0FS0" ],
-  [ "bÌblicas", "AQ0FP0" ],
-  [ "bÌblico", "AQ0MS0" ],
-  [ "bÌblicos", "AQ0MP0" ],
-  [ "biling˙e", "AQ0CS0" ],
-  [ "biling˙es", "AQ0CP0" ],
-  [ "billonÈsima", "AO0FS0" ],
-  [ "billonÈsimas", "AO0FP0" ],
-  [ "billonÈsimo", "AO0MS0" ],
-  [ "billonÈsimos", "AO0MP0" ],
-  [ "biolÛgica", "AQ0FS0" ],
-  [ "biolÛgicas", "AQ0FP0" ],
-  [ "biolÛgico", "AQ0MS0" ],
-  [ "biolÛgicos", "AQ0MP0" ],
-  [ "blanca", "AQ0FS0" ],
-  [ "blancas", "AQ0FP0" ],
-  [ "blanco", "AQ0MS0" ],
-  [ "blancos", "AQ0MP0" ],
-  [ "blanda", "AQ0FS0" ],
-  [ "blandas", "AQ0FP0" ],
-  [ "blando", "AQ0MS0" ],
-  [ "blandos", "AQ0MP0" ],
-  [ "bonita", "AQ0FS0" ],
-  [ "bonitas", "AQ0FP0" ],
-  [ "bonito", "AQ0MS0" ],
-  [ "bonitos", "AQ0MP0" ],
-  [ "boreal", "AQ0CS0" ],
-  [ "boreales", "AQ0CP0" ],
-  [ "borracha", "AQ0FS0" ],
-  [ "borrachas", "AQ0FP0" ],
-  [ "borracho", "AQ0MS0" ],
-  [ "borrachos", "AQ0MP0" ],
-  [ "boscosa", "AQ0FS0" ],
-  [ "boscosas", "AQ0FP0" ],
-  [ "boscoso", "AQ0MS0" ],
-  [ "boscosos", "AQ0MP0" ],
-  [ "brasileÒa", "AQ0FS0" ],
-  [ "brasileÒas", "AQ0FP0" ],
-  [ "brasileÒo", "AQ0MS0" ],
-  [ "brasileÒos", "AQ0MP0" ],
-  [ "breve", "AQ0CS0" ],
-  [ "breves", "AQ0CP0" ],
-  [ "brillante", "AQ0CS0" ],
-  [ "brillantes", "AQ0CP0" ],
-  [ "brit·nica", "AQ0FS0" ],
-  [ "brit·nicas", "AQ0FP0" ],
-  [ "brit·nico", "AQ0MS0" ],
-  [ "brit·nicos", "AQ0MP0" ],
-  [ "brusca", "AQ0FS0" ],
-  [ "bruscas", "AQ0FP0" ],
-  [ "brusco", "AQ0MS0" ],
-  [ "bruscos", "AQ0MP0" ],
-  [ "brutal", "AQ0CS0" ],
-  [ "brutales", "AQ0CP0" ],
-  [ "buen", "AQ0MS0" ],
-  [ "#°REF!" ],
-  [ "#°REF!" ],
-  [ "bueno", "AQ0MS0" ],
-  [ "#°REF!" ],
-  [ "burguÈs", "AQ0MS0" ],
-  [ "burguesa", "AQ0FS0" ],
-  [ "burguesas", "AQ0FP0" ],
-  [ "burgueses", "AQ0MP0" ],
-  [ "burlÛn", "AQ0MS0" ],
-  [ "burlona", "AQ0FS0" ],
-  [ "burlonas", "AQ0FP0" ],
-  [ "burlones", "AQ0MP0" ],
-  [ "burocr·tica", "AQ0FS0" ],
-  [ "burocr·ticas", "AQ0FP0" ],
-  [ "burocr·tico", "AQ0MS0" ],
-  [ "burocr·ticos", "AQ0MP0" ],
-  [ "burs·til", "AQ0CS0" ],
-  [ "burs·tiles", "AQ0CP0" ]
+  [
+    "azules",
+    "AQ0CP0"
+  ],
+  [
+    "baja",
+    "AQ0FS0"
+  ],
+  [
+    "bajas",
+    "AQ0FP0"
+  ],
+  [
+    "bajo",
+    "AQ0MS0"
+  ],
+  [
+    "bajos",
+    "AQ0MP0"
+  ],
+  [
+    "balear",
+    "AQ0CS0"
+  ],
+  [
+    "baleares",
+    "AQ0CP0"
+  ],
+  [
+    "bancaria",
+    "AQ0FS0"
+  ],
+  [
+    "bancarias",
+    "AQ0FP0"
+  ],
+  [
+    "bancario",
+    "AQ0MS0"
+  ],
+  [
+    "bancarios",
+    "AQ0MP0"
+  ],
+  [
+    "barata",
+    "AQ0FS0"
+  ],
+  [
+    "baratas",
+    "AQ0FP0"
+  ],
+  [
+    "barato",
+    "AQ0MS0"
+  ],
+  [
+    "baratos",
+    "AQ0MP0"
+  ],
+  [
+    "b√°rbara",
+    "AQ0FS0"
+  ],
+  [
+    "b√°rbaras",
+    "AQ0FP0"
+  ],
+  [
+    "b√°rbaro",
+    "AQ0MS0"
+  ],
+  [
+    "b√°rbaros",
+    "AQ0MP0"
+  ],
+  [
+    "barcelon√©s",
+    "AQ0MS0"
+  ],
+  [
+    "barcelonesa",
+    "AQ0FS0"
+  ],
+  [
+    "barcelonesas",
+    "AQ0FP0"
+  ],
+  [
+    "barceloneses",
+    "AQ0MP0"
+  ],
+  [
+    "b√°sica",
+    "AQ0FS0"
+  ],
+  [
+    "b√°sicas",
+    "AQ0FP0"
+  ],
+  [
+    "b√°sico",
+    "AQ0MS0"
+  ],
+  [
+    "b√°sicos",
+    "AQ0MP0"
+  ],
+  [
+    "belga",
+    "AQ0CS0"
+  ],
+  [
+    "belgas",
+    "AQ0CP0"
+  ],
+  [
+    "b√©lica",
+    "AQ0FS0"
+  ],
+  [
+    "b√©licas",
+    "AQ0FP0"
+  ],
+  [
+    "b√©lico",
+    "AQ0MS0"
+  ],
+  [
+    "b√©licos",
+    "AQ0MP0"
+  ],
+  [
+    "bella",
+    "AQ0FS0"
+  ],
+  [
+    "bellas",
+    "AQ0FP0"
+  ],
+  [
+    "bello",
+    "AQ0MS0"
+  ],
+  [
+    "bellos",
+    "AQ0MP0"
+  ],
+  [
+    "b√≠blica",
+    "AQ0FS0"
+  ],
+  [
+    "b√≠blicas",
+    "AQ0FP0"
+  ],
+  [
+    "b√≠blico",
+    "AQ0MS0"
+  ],
+  [
+    "b√≠blicos",
+    "AQ0MP0"
+  ],
+  [
+    "biling√∫e",
+    "AQ0CS0"
+  ],
+  [
+    "biling√∫es",
+    "AQ0CP0"
+  ],
+  [
+    "billon√©sima",
+    "AO0FS0"
+  ],
+  [
+    "billon√©simas",
+    "AO0FP0"
+  ],
+  [
+    "billon√©simo",
+    "AO0MS0"
+  ],
+  [
+    "billon√©simos",
+    "AO0MP0"
+  ],
+  [
+    "biol√≥gica",
+    "AQ0FS0"
+  ],
+  [
+    "biol√≥gicas",
+    "AQ0FP0"
+  ],
+  [
+    "biol√≥gico",
+    "AQ0MS0"
+  ],
+  [
+    "biol√≥gicos",
+    "AQ0MP0"
+  ],
+  [
+    "blanca",
+    "AQ0FS0"
+  ],
+  [
+    "blancas",
+    "AQ0FP0"
+  ],
+  [
+    "blanco",
+    "AQ0MS0"
+  ],
+  [
+    "blancos",
+    "AQ0MP0"
+  ],
+  [
+    "blanda",
+    "AQ0FS0"
+  ],
+  [
+    "blandas",
+    "AQ0FP0"
+  ],
+  [
+    "blando",
+    "AQ0MS0"
+  ],
+  [
+    "blandos",
+    "AQ0MP0"
+  ],
+  [
+    "bonita",
+    "AQ0FS0"
+  ],
+  [
+    "bonitas",
+    "AQ0FP0"
+  ],
+  [
+    "bonito",
+    "AQ0MS0"
+  ],
+  [
+    "bonitos",
+    "AQ0MP0"
+  ],
+  [
+    "boreal",
+    "AQ0CS0"
+  ],
+  [
+    "boreales",
+    "AQ0CP0"
+  ],
+  [
+    "borracha",
+    "AQ0FS0"
+  ],
+  [
+    "borrachas",
+    "AQ0FP0"
+  ],
+  [
+    "borracho",
+    "AQ0MS0"
+  ],
+  [
+    "borrachos",
+    "AQ0MP0"
+  ],
+  [
+    "boscosa",
+    "AQ0FS0"
+  ],
+  [
+    "boscosas",
+    "AQ0FP0"
+  ],
+  [
+    "boscoso",
+    "AQ0MS0"
+  ],
+  [
+    "boscosos",
+    "AQ0MP0"
+  ],
+  [
+    "brasile√±a",
+    "AQ0FS0"
+  ],
+  [
+    "brasile√±as",
+    "AQ0FP0"
+  ],
+  [
+    "brasile√±o",
+    "AQ0MS0"
+  ],
+  [
+    "brasile√±os",
+    "AQ0MP0"
+  ],
+  [
+    "breve",
+    "AQ0CS0"
+  ],
+  [
+    "breves",
+    "AQ0CP0"
+  ],
+  [
+    "brillante",
+    "AQ0CS0"
+  ],
+  [
+    "brillantes",
+    "AQ0CP0"
+  ],
+  [
+    "brit√°nica",
+    "AQ0FS0"
+  ],
+  [
+    "brit√°nicas",
+    "AQ0FP0"
+  ],
+  [
+    "brit√°nico",
+    "AQ0MS0"
+  ],
+  [
+    "brit√°nicos",
+    "AQ0MP0"
+  ],
+  [
+    "brusca",
+    "AQ0FS0"
+  ],
+  [
+    "bruscas",
+    "AQ0FP0"
+  ],
+  [
+    "brusco",
+    "AQ0MS0"
+  ],
+  [
+    "bruscos",
+    "AQ0MP0"
+  ],
+  [
+    "brutal",
+    "AQ0CS0"
+  ],
+  [
+    "brutales",
+    "AQ0CP0"
+  ],
+  [
+    "buen",
+    "AQ0MS0"
+  ],
+  [
+    "bueno",
+    "AQ0MS0"
+  ],
+  [
+    "burgu√©s",
+    "AQ0MS0"
+  ],
+  [
+    "burguesa",
+    "AQ0FS0"
+  ],
+  [
+    "burguesas",
+    "AQ0FP0"
+  ],
+  [
+    "burgueses",
+    "AQ0MP0"
+  ],
+  [
+    "burl√≥n",
+    "AQ0MS0"
+  ],
+  [
+    "burlona",
+    "AQ0FS0"
+  ],
+  [
+    "burlonas",
+    "AQ0FP0"
+  ],
+  [
+    "burlones",
+    "AQ0MP0"
+  ],
+  [
+    "burocr√°tica",
+    "AQ0FS0"
+  ],
+  [
+    "burocr√°ticas",
+    "AQ0FP0"
+  ],
+  [
+    "burocr√°tico",
+    "AQ0MS0"
+  ],
+  [
+    "burocr√°ticos",
+    "AQ0MP0"
+  ],
+  [
+    "burs√°til",
+    "AQ0CS0"
+  ],
+  [
+    "burs√°tiles",
+    "AQ0CP0"
+  ]
 ]

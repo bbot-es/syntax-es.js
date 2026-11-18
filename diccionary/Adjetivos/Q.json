@@ -1,76 +1,298 @@
 [
-  [ "quieta", "AQ0FS0" ],
-  [ "quietas", "AQ0FP0" ],
-  [ "quieto", "AQ0MS0" ],
-  [ "quietos", "AQ0MP0" ],
-  [ "química", "AQ0FS0" ],
-  [ "químicas", "AQ0FP0" ],
-  [ "químico", "AQ0MS0" ],
-  [ "químicos", "AQ0MP0" ],
-  [ "quinceava", "AO0FS0" ],
-  [ "quinceavas", "AO0FP0" ],
-  [ "quinceavo", "AO0MS0" ],
-  [ "quinceavos", "AO0MP0" ],
-  [ "quincuagésima", "AO0FS0" ],
-  [ "quincuagésimas", "AO0FP0" ],
-  [ "quincuagésimo", "AO0MS0" ],
-  [ "quincuagesimoctava", "AO0FS0" ],
-  [ "quincuagesimoctavas", "AO0FP0" ],
-  [ "quincuagesimoctavo", "AO0MS0" ],
-  [ "quincuagesimoctavos", "AO0MP0" ],
-  [ "quincuagesimocuarta", "AO0FS0" ],
-  [ "quincuagesimocuartas", "AO0FP0" ],
-  [ "quincuagesimocuarto", "AO0MS0" ],
-  [ "quincuagesimocuartos", "AO0MP0" ],
-  [ "quincuagesimonona", "AO0FS0" ],
-  [ "quincuagesimononas", "AO0FP0" ],
-  [ "quincuagesimonono", "AO0MS0" ],
-  [ "quincuagesimononos", "AO0MP0" ],
-  [ "quincuagesimonovena", "AO0FS0" ],
-  [ "quincuagesimonovenas", "AO0FP0" ],
-  [ "quincuagesimonoveno", "AO0MS0" ],
-  [ "quincuagesimonovenos", "AO0MP0" ],
-  [ "quincuagesimoprimera", "AO0FS0" ],
-  [ "quincuagesimoprimeras", "AO0FP0" ],
-  [ "quincuagesimoprimero", "AO0MS0" ],
-  [ "quincuagesimoprimeros", "AO0MP0" ],
-  [ "quincuagesimoquinta", "AO0FS0" ],
-  [ "quincuagesimoquintas", "AO0FP0" ],
-  [ "quincuagesimoquinto", "AO0MS0" ],
-  [ "quincuagesimoquintos", "AO0MP0" ],
-  [ "quincuagésimos", "AO0MP0" ],
-  [ "quincuagesimosegunda", "AO0FS0" ],
-  [ "quincuagesimosegundas", "AO0FP0" ],
-  [ "quincuagesimosegundo", "AO0MS0" ],
-  [ "quincuagesimosegundos", "AO0MP0" ],
-  [ "quincuagesimoséptima", "AO0FS0" ],
-  [ "quincuagesimoséptimas", "AO0FP0" ],
-  [ "quincuagesimoséptimo", "AO0MS0" ],
-  [ "quincuagesimoséptimos", "AO0MP0" ],
-  [ "quincuagesimosexta", "AO0FS0" ],
-  [ "quincuagesimosextas", "AO0FP0" ],
-  [ "quincuagesimosexto", "AO0MS0" ],
-  [ "quincuagesimosextos", "AO0MP0" ],
-  [ "quincuagesimotercera", "AO0FS0" ],
-  [ "quincuagesimoterceras", "AO0FP0" ],
-  [ "quincuagesimotercero", "AO0MS0" ],
-  [ "quincuagesimoterceros", "AO0MP0" ],
-  [ "quingentésima", "AO0FS0" ],
-  [ "quingentésimas", "AO0FP0" ],
-  [ "quingentésimo", "AO0MS0" ],
-  [ "quingentésimos", "AO0MP0" ],
-  [ "quinientosava", "AO0FS0" ],
-  [ "quinientosavas", "AO0FP0" ],
-  [ "quinientosavo", "AO0MS0" ],
-  [ "quinientosavos", "AO0MP0" ],
-  [ "quinta", "AO0FS0" ],
-  [ "quintas", "AO0FP0" ],
-  [ "quinto", "AO0MS0" ],
-  [ "quintos", "AO0MP0" ],
-  [ "quíntupla", "AQ0FS0" ],
-  [ "quíntuplas", "AQ0FP0" ],
-  [ "quíntuple", "AQ0CS0" ],
-  [ "quíntuples", "AQ0CP0" ],
-  [ "quíntuplo", "AQ0MS0" ],
-  [ "quíntuplos", "AQ0MP0" ]
+  [
+    "quieta",
+    "AQ0FS0"
+  ],
+  [
+    "quietas",
+    "AQ0FP0"
+  ],
+  [
+    "quieto",
+    "AQ0MS0"
+  ],
+  [
+    "quietos",
+    "AQ0MP0"
+  ],
+  [
+    "quÃ­mica",
+    "AQ0FS0"
+  ],
+  [
+    "quÃ­micas",
+    "AQ0FP0"
+  ],
+  [
+    "quÃ­mico",
+    "AQ0MS0"
+  ],
+  [
+    "quÃ­micos",
+    "AQ0MP0"
+  ],
+  [
+    "quinceava",
+    "AO0FS0"
+  ],
+  [
+    "quinceavas",
+    "AO0FP0"
+  ],
+  [
+    "quinceavo",
+    "AO0MS0"
+  ],
+  [
+    "quinceavos",
+    "AO0MP0"
+  ],
+  [
+    "quincuagÃ©sima",
+    "AO0FS0"
+  ],
+  [
+    "quincuagÃ©simas",
+    "AO0FP0"
+  ],
+  [
+    "quincuagÃ©simo",
+    "AO0MS0"
+  ],
+  [
+    "quincuagesimoctava",
+    "AO0FS0"
+  ],
+  [
+    "quincuagesimoctavas",
+    "AO0FP0"
+  ],
+  [
+    "quincuagesimoctavo",
+    "AO0MS0"
+  ],
+  [
+    "quincuagesimoctavos",
+    "AO0MP0"
+  ],
+  [
+    "quincuagesimocuarta",
+    "AO0FS0"
+  ],
+  [
+    "quincuagesimocuartas",
+    "AO0FP0"
+  ],
+  [
+    "quincuagesimocuarto",
+    "AO0MS0"
+  ],
+  [
+    "quincuagesimocuartos",
+    "AO0MP0"
+  ],
+  [
+    "quincuagesimonona",
+    "AO0FS0"
+  ],
+  [
+    "quincuagesimononas",
+    "AO0FP0"
+  ],
+  [
+    "quincuagesimonono",
+    "AO0MS0"
+  ],
+  [
+    "quincuagesimononos",
+    "AO0MP0"
+  ],
+  [
+    "quincuagesimonovena",
+    "AO0FS0"
+  ],
+  [
+    "quincuagesimonovenas",
+    "AO0FP0"
+  ],
+  [
+    "quincuagesimonoveno",
+    "AO0MS0"
+  ],
+  [
+    "quincuagesimonovenos",
+    "AO0MP0"
+  ],
+  [
+    "quincuagesimoprimera",
+    "AO0FS0"
+  ],
+  [
+    "quincuagesimoprimeras",
+    "AO0FP0"
+  ],
+  [
+    "quincuagesimoprimero",
+    "AO0MS0"
+  ],
+  [
+    "quincuagesimoprimeros",
+    "AO0MP0"
+  ],
+  [
+    "quincuagesimoquinta",
+    "AO0FS0"
+  ],
+  [
+    "quincuagesimoquintas",
+    "AO0FP0"
+  ],
+  [
+    "quincuagesimoquinto",
+    "AO0MS0"
+  ],
+  [
+    "quincuagesimoquintos",
+    "AO0MP0"
+  ],
+  [
+    "quincuagÃ©simos",
+    "AO0MP0"
+  ],
+  [
+    "quincuagesimosegunda",
+    "AO0FS0"
+  ],
+  [
+    "quincuagesimosegundas",
+    "AO0FP0"
+  ],
+  [
+    "quincuagesimosegundo",
+    "AO0MS0"
+  ],
+  [
+    "quincuagesimosegundos",
+    "AO0MP0"
+  ],
+  [
+    "quincuagesimosÃ©ptima",
+    "AO0FS0"
+  ],
+  [
+    "quincuagesimosÃ©ptimas",
+    "AO0FP0"
+  ],
+  [
+    "quincuagesimosÃ©ptimo",
+    "AO0MS0"
+  ],
+  [
+    "quincuagesimosÃ©ptimos",
+    "AO0MP0"
+  ],
+  [
+    "quincuagesimosexta",
+    "AO0FS0"
+  ],
+  [
+    "quincuagesimosextas",
+    "AO0FP0"
+  ],
+  [
+    "quincuagesimosexto",
+    "AO0MS0"
+  ],
+  [
+    "quincuagesimosextos",
+    "AO0MP0"
+  ],
+  [
+    "quincuagesimotercera",
+    "AO0FS0"
+  ],
+  [
+    "quincuagesimoterceras",
+    "AO0FP0"
+  ],
+  [
+    "quincuagesimotercero",
+    "AO0MS0"
+  ],
+  [
+    "quincuagesimoterceros",
+    "AO0MP0"
+  ],
+  [
+    "quingentÃ©sima",
+    "AO0FS0"
+  ],
+  [
+    "quingentÃ©simas",
+    "AO0FP0"
+  ],
+  [
+    "quingentÃ©simo",
+    "AO0MS0"
+  ],
+  [
+    "quingentÃ©simos",
+    "AO0MP0"
+  ],
+  [
+    "quinientosava",
+    "AO0FS0"
+  ],
+  [
+    "quinientosavas",
+    "AO0FP0"
+  ],
+  [
+    "quinientosavo",
+    "AO0MS0"
+  ],
+  [
+    "quinientosavos",
+    "AO0MP0"
+  ],
+  [
+    "quinta",
+    "AO0FS0"
+  ],
+  [
+    "quintas",
+    "AO0FP0"
+  ],
+  [
+    "quinto",
+    "AO0MS0"
+  ],
+  [
+    "quintos",
+    "AO0MP0"
+  ],
+  [
+    "quÃ­ntupla",
+    "AQ0FS0"
+  ],
+  [
+    "quÃ­ntuplas",
+    "AQ0FP0"
+  ],
+  [
+    "quÃ­ntuple",
+    "AQ0CS0"
+  ],
+  [
+    "quÃ­ntuples",
+    "AQ0CP0"
+  ],
+  [
+    "quÃ­ntuplo",
+    "AQ0MS0"
+  ],
+  [
+    "quÃ­ntuplos",
+    "AQ0MP0"
+  ]
 ]

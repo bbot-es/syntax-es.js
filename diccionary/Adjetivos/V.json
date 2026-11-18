@@ -1,197 +1,782 @@
 [
-  [ "vaciar", "AQ0FS0" ],
-  [ "vacÌas", "AQ0FP0" ],
-  [ "vacÌo", "AQ0MS0" ],
-  [ "vacÌos", "AQ0MP0" ],
-  [ "vaga", "AQ0FS0" ],
-  [ "vagas", "AQ0FP0" ],
-  [ "vago", "AQ0MS0" ],
-  [ "vagos", "AQ0MP0" ],
-  [ "valenciana", "AQ0FS0" ],
-  [ "valencianas", "AQ0FP0" ],
-  [ "valenciano", "AQ0MS0" ],
-  [ "valencianos", "AQ0MP0" ],
-  [ "v·lida", "AQ0FS0" ],
-  [ "v·lidas", "AQ0FP0" ],
-  [ "v·lido", "AQ0MS0" ],
-  [ "v·lidos", "AQ0MP0" ],
-  [ "valiente", "AQ0CS0" ],
-  [ "valientes", "AQ0CP0" ],
-  [ "valiosa", "AQ0FS0" ],
-  [ "valiosas", "AQ0FP0" ],
-  [ "valioso", "AQ0MS0" ],
-  [ "valiosos", "AQ0MP0" ],
-  [ "vana", "AQ0FS0" ],
-  [ "vanas", "AQ0FP0" ],
-  [ "vano", "AQ0MS0" ],
-  [ "vanos", "AQ0MP0" ],
-  [ "varia", "AQ0FS0" ],
-  [ "variable", "AQ0CS0" ],
-  [ "variables", "AQ0CP0" ],
-  [ "varias", "AQ0FP0" ],
-  [ "vario", "AQ0MS0" ],
-  [ "varios", "AQ0MP0" ],
-  [ "vasca", "AQ0FS0" ],
-  [ "vascas", "AQ0FP0" ],
-  [ "vasco", "AQ0MS0" ],
-  [ "vascos", "AQ0MP0" ],
-  [ "vasta", "AQ0FS0" ],
-  [ "vastas", "AQ0FP0" ],
-  [ "vasto", "AQ0MS0" ],
-  [ "vastos", "AQ0MP0" ],
-  [ "vecina", "AQ0FS0" ],
-  [ "vecinas", "AQ0FP0" ],
-  [ "vecino", "AQ0MS0" ],
-  [ "vecinos", "AQ0MP0" ],
-  [ "vegetal", "AQ0CS0" ],
-  [ "vegetales", "AQ0CP0" ],
-  [ "vegetativa", "AQ0FS0" ],
-  [ "vegetativas", "AQ0FP0" ],
-  [ "vegetativo", "AQ0MS0" ],
-  [ "vegetativos", "AQ0MP0" ],
-  [ "veintava", "AO0FS0" ],
-  [ "veintavas", "AO0FP0" ],
-  [ "veintavo", "AO0MS0" ],
-  [ "veintavos", "AO0MP0" ],
-  [ "veinteava", "AO0FS0" ],
-  [ "veinteavas", "AO0FP0" ],
-  [ "veinteavo", "AO0MS0" ],
-  [ "veinteavos", "AO0MP0" ],
-  [ "veint?sima", "AO0FS0" ],
-  [ "veint?simas", "AO0FP0" ],
-  [ "veint?simo", "AO0MS0" ],
-  [ "veint?simos", "AO0MP0" ],
-  [ "veinticincoava", "AO0FS0" ],
-  [ "veinticincoavas", "AO0FP0" ],
-  [ "veinticincoavo", "AO0MS0" ],
-  [ "veinticincoavos", "AO0MP0" ],
-  [ "veinticuatroava", "AO0FS0" ],
-  [ "veinticuatroavas", "AO0FP0" ],
-  [ "veinticuatroavo", "AO0MS0" ],
-  [ "veinticuatroavos", "AO0MP0" ],
-  [ "veintidosava", "AO0FS0" ],
-  [ "veintidosavas", "AO0FP0" ],
-  [ "veintidosavo", "AO0MS0" ],
-  [ "veintidosavos", "AO0MP0" ],
-  [ "veintinueveava", "AO0FS0" ],
-  [ "veintinueveavas", "AO0FP0" ],
-  [ "veintinueveavo", "AO0MS0" ],
-  [ "veintinueveavos", "AO0MP0" ],
-  [ "veintiochava", "AO0FS0" ],
-  [ "veintiochavas", "AO0FP0" ],
-  [ "veintiochavo", "AO0MS0" ],
-  [ "veintiochavos", "AO0MP0" ],
-  [ "veintiseisava", "AO0FS0" ],
-  [ "veintiseisavas", "AO0FP0" ],
-  [ "veintiseisavo", "AO0MS0" ],
-  [ "veintiseisavos", "AO0MP0" ],
-  [ "veintisieteava", "AO0FS0" ],
-  [ "veintisieteavas", "AO0FP0" ],
-  [ "veintisieteavo", "AO0MS0" ],
-  [ "veintisieteavos", "AO0MP0" ],
-  [ "veintitantas", "AO0FP0" ],
-  [ "veintitantos", "AO0MP0" ],
-  [ "veintitodas", "AO0FP0" ],
-  [ "veintitodos", "AO0MP0" ],
-  [ "veintitresava", "AO0FS0" ],
-  [ "veintitresavas", "AO0FP0" ],
-  [ "veintitresavo", "AO0MS0" ],
-  [ "veintitresavos", "AO0MP0" ],
-  [ "veintiunava", "AO0FS0" ],
-  [ "veintiunavas", "AO0FP0" ],
-  [ "veintiunavo", "AO0MS0" ],
-  [ "veintiunavos", "AO0MP0" ],
-  [ "veloces", "AQ0CP0" ],
-  [ "veloz", "AQ0CS0" ],
-  [ "verbal", "AQ0CS0" ],
-  [ "verbales", "AQ0CP0" ],
-  [ "verdadera", "AQ0FS0" ],
-  [ "verdaderas", "AQ0FP0" ],
-  [ "verdadero", "AQ0MS0" ],
-  [ "verdaderos", "AQ0MP0" ],
-  [ "verde", "AQ0CS0" ],
-  [ "verdes", "AQ0CP0" ],
-  [ "verosÌmil", "AQ0CS0" ],
-  [ "verosÌmiles", "AQ0CP0" ],
-  [ "vertical", "AQ0CS0" ],
-  [ "verticales", "AQ0CP0" ],
-  [ "viable", "AQ0CS0" ],
-  [ "viables", "AQ0CP0" ],
-  [ "vic?sima", "AO0FS0" ],
-  [ "vic?simas", "AO0FP0" ],
-  [ "vic?simo", "AO0MS0" ],
-  [ "vic?simos", "AO0MP0" ],
-  [ "vieja", "AQ0FS0" ],
-  [ "viejas", "AQ0FP0" ],
-  [ "viejo", "AQ0MS0" ],
-  [ "viejos", "AQ0MP0" ],
-  [ "vigente", "AQ0CS0" ],
-  [ "vigentes", "AQ0CP0" ],
-  [ "vigÈsima", "AO0FS0" ],
-  [ "vigÈsimas", "AO0FP0" ],
-  [ "vigÈsimo", "AO0MS0" ],
-  [ "vigesimoctava", "AO0FS0" ],
-  [ "vigesimoctavas", "AO0FP0" ],
-  [ "vigesimoctavo", "AO0MS0" ],
-  [ "vigesimoctavos", "AO0MP0" ],
-  [ "vigesimocuarta", "AO0FS0" ],
-  [ "vigesimocuartas", "AO0FP0" ],
-  [ "vigesimocuarto", "AO0MS0" ],
-  [ "vigesimocuartos", "AO0MP0" ],
-  [ "vigesimonona", "AO0FS0" ],
-  [ "vigesimononas", "AO0FP0" ],
-  [ "vigesimonono", "AO0MS0" ],
-  [ "vigesimononos", "AO0MP0" ],
-  [ "vigesimonovena", "AO0FS0" ],
-  [ "vigesimonovenas", "AO0FP0" ],
-  [ "vigesimonoveno", "AO0MS0" ],
-  [ "vigesimonovenos", "AO0MP0" ],
-  [ "vigesimoprimera", "AO0FS0" ],
-  [ "vigesimoprimeras", "AO0FP0" ],
-  [ "vigesimoprimero", "AO0MS0" ],
-  [ "vigesimoprimeros", "AO0MP0" ],
-  [ "vigesimoquinta", "AO0FS0" ],
-  [ "vigesimoquintas", "AO0FP0" ],
-  [ "vigesimoquinto", "AO0MS0" ],
-  [ "vigesimoquintos", "AO0MP0" ],
-  [ "vigÈsimos", "AO0MP0" ],
-  [ "vigesimosegunda", "AO0FS0" ],
-  [ "vigesimosegundas", "AO0FP0" ],
-  [ "vigesimosegundo", "AO0MS0" ],
-  [ "vigesimosegundos", "AO0MP0" ],
-  [ "vigesimosÈptima", "AO0FS0" ],
-  [ "vigesimosÈptimas", "AO0FP0" ],
-  [ "vigesimosÈptimo", "AO0MS0" ],
-  [ "vigesimosÈptimos", "AO0MP0" ],
-  [ "vigesimosexta", "AO0FS0" ],
-  [ "vigesimosextas", "AO0FP0" ],
-  [ "vigesimosexto", "AO0MS0" ],
-  [ "vigesimosextos", "AO0MP0" ],
-  [ "vigesimotercera", "AO0FS0" ],
-  [ "vigesimoterceras", "AO0FP0" ],
-  [ "vigesimotercero", "AO0MS0" ],
-  [ "vigesimoterceros", "AO0MP0" ],
-  [ "violenta", "AQ0FS0" ],
-  [ "violentas", "AQ0FP0" ],
-  [ "violento", "AQ0MS0" ],
-  [ "violentos", "AQ0MP0" ],
-  [ "virgen", "AQ0CS0" ],
-  [ "vÌrgenes", "AQ0CP0" ],
-  [ "virgo", "AQ0CN0" ],
-  [ "visible", "AQ0CS0" ],
-  [ "visibles", "AQ0CP0" ],
-  [ "vital", "AQ0CS0" ],
-  [ "vitales", "AQ0CP0" ],
-  [ "viva", "AQ0FS0" ],
-  [ "vivas", "AQ0FP0" ],
-  [ "viviente", "AQ0CS0" ],
-  [ "vivientes", "AQ0CP0" ],
-  [ "vivo", "AQ0MS0" ],
-  [ "vivos", "AQ0MP0" ],
-  [ "voluntaria", "AQ0FS0" ],
-  [ "voluntarias", "AQ0FP0" ],
-  [ "voluntario", "AQ0MS0" ],
-  [ "voluntarios", "AQ0MP0" ],
-  [ "vulgar", "AQ0CS0" ],
-  [ "vulgares", "AQ0CP0" ]
+  [
+    "vaciar",
+    "AQ0FS0"
+  ],
+  [
+    "vac√≠as",
+    "AQ0FP0"
+  ],
+  [
+    "vac√≠o",
+    "AQ0MS0"
+  ],
+  [
+    "vac√≠os",
+    "AQ0MP0"
+  ],
+  [
+    "vaga",
+    "AQ0FS0"
+  ],
+  [
+    "vagas",
+    "AQ0FP0"
+  ],
+  [
+    "vago",
+    "AQ0MS0"
+  ],
+  [
+    "vagos",
+    "AQ0MP0"
+  ],
+  [
+    "valenciana",
+    "AQ0FS0"
+  ],
+  [
+    "valencianas",
+    "AQ0FP0"
+  ],
+  [
+    "valenciano",
+    "AQ0MS0"
+  ],
+  [
+    "valencianos",
+    "AQ0MP0"
+  ],
+  [
+    "v√°lida",
+    "AQ0FS0"
+  ],
+  [
+    "v√°lidas",
+    "AQ0FP0"
+  ],
+  [
+    "v√°lido",
+    "AQ0MS0"
+  ],
+  [
+    "v√°lidos",
+    "AQ0MP0"
+  ],
+  [
+    "valiente",
+    "AQ0CS0"
+  ],
+  [
+    "valientes",
+    "AQ0CP0"
+  ],
+  [
+    "valiosa",
+    "AQ0FS0"
+  ],
+  [
+    "valiosas",
+    "AQ0FP0"
+  ],
+  [
+    "valioso",
+    "AQ0MS0"
+  ],
+  [
+    "valiosos",
+    "AQ0MP0"
+  ],
+  [
+    "vana",
+    "AQ0FS0"
+  ],
+  [
+    "vanas",
+    "AQ0FP0"
+  ],
+  [
+    "vano",
+    "AQ0MS0"
+  ],
+  [
+    "vanos",
+    "AQ0MP0"
+  ],
+  [
+    "varia",
+    "AQ0FS0"
+  ],
+  [
+    "variable",
+    "AQ0CS0"
+  ],
+  [
+    "variables",
+    "AQ0CP0"
+  ],
+  [
+    "varias",
+    "AQ0FP0"
+  ],
+  [
+    "vario",
+    "AQ0MS0"
+  ],
+  [
+    "varios",
+    "AQ0MP0"
+  ],
+  [
+    "vasca",
+    "AQ0FS0"
+  ],
+  [
+    "vascas",
+    "AQ0FP0"
+  ],
+  [
+    "vasco",
+    "AQ0MS0"
+  ],
+  [
+    "vascos",
+    "AQ0MP0"
+  ],
+  [
+    "vasta",
+    "AQ0FS0"
+  ],
+  [
+    "vastas",
+    "AQ0FP0"
+  ],
+  [
+    "vasto",
+    "AQ0MS0"
+  ],
+  [
+    "vastos",
+    "AQ0MP0"
+  ],
+  [
+    "vecina",
+    "AQ0FS0"
+  ],
+  [
+    "vecinas",
+    "AQ0FP0"
+  ],
+  [
+    "vecino",
+    "AQ0MS0"
+  ],
+  [
+    "vecinos",
+    "AQ0MP0"
+  ],
+  [
+    "vegetal",
+    "AQ0CS0"
+  ],
+  [
+    "vegetales",
+    "AQ0CP0"
+  ],
+  [
+    "vegetativa",
+    "AQ0FS0"
+  ],
+  [
+    "vegetativas",
+    "AQ0FP0"
+  ],
+  [
+    "vegetativo",
+    "AQ0MS0"
+  ],
+  [
+    "vegetativos",
+    "AQ0MP0"
+  ],
+  [
+    "veintava",
+    "AO0FS0"
+  ],
+  [
+    "veintavas",
+    "AO0FP0"
+  ],
+  [
+    "veintavo",
+    "AO0MS0"
+  ],
+  [
+    "veintavos",
+    "AO0MP0"
+  ],
+  [
+    "veinteava",
+    "AO0FS0"
+  ],
+  [
+    "veinteavas",
+    "AO0FP0"
+  ],
+  [
+    "veinteavo",
+    "AO0MS0"
+  ],
+  [
+    "veinteavos",
+    "AO0MP0"
+  ],
+  [
+    "veint?sima",
+    "AO0FS0"
+  ],
+  [
+    "veint?simas",
+    "AO0FP0"
+  ],
+  [
+    "veint?simo",
+    "AO0MS0"
+  ],
+  [
+    "veint?simos",
+    "AO0MP0"
+  ],
+  [
+    "veinticincoava",
+    "AO0FS0"
+  ],
+  [
+    "veinticincoavas",
+    "AO0FP0"
+  ],
+  [
+    "veinticincoavo",
+    "AO0MS0"
+  ],
+  [
+    "veinticincoavos",
+    "AO0MP0"
+  ],
+  [
+    "veinticuatroava",
+    "AO0FS0"
+  ],
+  [
+    "veinticuatroavas",
+    "AO0FP0"
+  ],
+  [
+    "veinticuatroavo",
+    "AO0MS0"
+  ],
+  [
+    "veinticuatroavos",
+    "AO0MP0"
+  ],
+  [
+    "veintidosava",
+    "AO0FS0"
+  ],
+  [
+    "veintidosavas",
+    "AO0FP0"
+  ],
+  [
+    "veintidosavo",
+    "AO0MS0"
+  ],
+  [
+    "veintidosavos",
+    "AO0MP0"
+  ],
+  [
+    "veintinueveava",
+    "AO0FS0"
+  ],
+  [
+    "veintinueveavas",
+    "AO0FP0"
+  ],
+  [
+    "veintinueveavo",
+    "AO0MS0"
+  ],
+  [
+    "veintinueveavos",
+    "AO0MP0"
+  ],
+  [
+    "veintiochava",
+    "AO0FS0"
+  ],
+  [
+    "veintiochavas",
+    "AO0FP0"
+  ],
+  [
+    "veintiochavo",
+    "AO0MS0"
+  ],
+  [
+    "veintiochavos",
+    "AO0MP0"
+  ],
+  [
+    "veintiseisava",
+    "AO0FS0"
+  ],
+  [
+    "veintiseisavas",
+    "AO0FP0"
+  ],
+  [
+    "veintiseisavo",
+    "AO0MS0"
+  ],
+  [
+    "veintiseisavos",
+    "AO0MP0"
+  ],
+  [
+    "veintisieteava",
+    "AO0FS0"
+  ],
+  [
+    "veintisieteavas",
+    "AO0FP0"
+  ],
+  [
+    "veintisieteavo",
+    "AO0MS0"
+  ],
+  [
+    "veintisieteavos",
+    "AO0MP0"
+  ],
+  [
+    "veintitantas",
+    "AO0FP0"
+  ],
+  [
+    "veintitantos",
+    "AO0MP0"
+  ],
+  [
+    "veintitodas",
+    "AO0FP0"
+  ],
+  [
+    "veintitodos",
+    "AO0MP0"
+  ],
+  [
+    "veintitresava",
+    "AO0FS0"
+  ],
+  [
+    "veintitresavas",
+    "AO0FP0"
+  ],
+  [
+    "veintitresavo",
+    "AO0MS0"
+  ],
+  [
+    "veintitresavos",
+    "AO0MP0"
+  ],
+  [
+    "veintiunava",
+    "AO0FS0"
+  ],
+  [
+    "veintiunavas",
+    "AO0FP0"
+  ],
+  [
+    "veintiunavo",
+    "AO0MS0"
+  ],
+  [
+    "veintiunavos",
+    "AO0MP0"
+  ],
+  [
+    "veloces",
+    "AQ0CP0"
+  ],
+  [
+    "veloz",
+    "AQ0CS0"
+  ],
+  [
+    "verbal",
+    "AQ0CS0"
+  ],
+  [
+    "verbales",
+    "AQ0CP0"
+  ],
+  [
+    "verdadera",
+    "AQ0FS0"
+  ],
+  [
+    "verdaderas",
+    "AQ0FP0"
+  ],
+  [
+    "verdadero",
+    "AQ0MS0"
+  ],
+  [
+    "verdaderos",
+    "AQ0MP0"
+  ],
+  [
+    "verde",
+    "AQ0CS0"
+  ],
+  [
+    "verdes",
+    "AQ0CP0"
+  ],
+  [
+    "veros√≠mil",
+    "AQ0CS0"
+  ],
+  [
+    "veros√≠miles",
+    "AQ0CP0"
+  ],
+  [
+    "vertical",
+    "AQ0CS0"
+  ],
+  [
+    "verticales",
+    "AQ0CP0"
+  ],
+  [
+    "viable",
+    "AQ0CS0"
+  ],
+  [
+    "viables",
+    "AQ0CP0"
+  ],
+  [
+    "vic?sima",
+    "AO0FS0"
+  ],
+  [
+    "vic?simas",
+    "AO0FP0"
+  ],
+  [
+    "vic?simo",
+    "AO0MS0"
+  ],
+  [
+    "vic?simos",
+    "AO0MP0"
+  ],
+  [
+    "vieja",
+    "AQ0FS0"
+  ],
+  [
+    "viejas",
+    "AQ0FP0"
+  ],
+  [
+    "viejo",
+    "AQ0MS0"
+  ],
+  [
+    "viejos",
+    "AQ0MP0"
+  ],
+  [
+    "vigente",
+    "AQ0CS0"
+  ],
+  [
+    "vigentes",
+    "AQ0CP0"
+  ],
+  [
+    "vig√©sima",
+    "AO0FS0"
+  ],
+  [
+    "vig√©simas",
+    "AO0FP0"
+  ],
+  [
+    "vig√©simo",
+    "AO0MS0"
+  ],
+  [
+    "vigesimoctava",
+    "AO0FS0"
+  ],
+  [
+    "vigesimoctavas",
+    "AO0FP0"
+  ],
+  [
+    "vigesimoctavo",
+    "AO0MS0"
+  ],
+  [
+    "vigesimoctavos",
+    "AO0MP0"
+  ],
+  [
+    "vigesimocuarta",
+    "AO0FS0"
+  ],
+  [
+    "vigesimocuartas",
+    "AO0FP0"
+  ],
+  [
+    "vigesimocuarto",
+    "AO0MS0"
+  ],
+  [
+    "vigesimocuartos",
+    "AO0MP0"
+  ],
+  [
+    "vigesimonona",
+    "AO0FS0"
+  ],
+  [
+    "vigesimononas",
+    "AO0FP0"
+  ],
+  [
+    "vigesimonono",
+    "AO0MS0"
+  ],
+  [
+    "vigesimononos",
+    "AO0MP0"
+  ],
+  [
+    "vigesimonovena",
+    "AO0FS0"
+  ],
+  [
+    "vigesimonovenas",
+    "AO0FP0"
+  ],
+  [
+    "vigesimonoveno",
+    "AO0MS0"
+  ],
+  [
+    "vigesimonovenos",
+    "AO0MP0"
+  ],
+  [
+    "vigesimoprimera",
+    "AO0FS0"
+  ],
+  [
+    "vigesimoprimeras",
+    "AO0FP0"
+  ],
+  [
+    "vigesimoprimero",
+    "AO0MS0"
+  ],
+  [
+    "vigesimoprimeros",
+    "AO0MP0"
+  ],
+  [
+    "vigesimoquinta",
+    "AO0FS0"
+  ],
+  [
+    "vigesimoquintas",
+    "AO0FP0"
+  ],
+  [
+    "vigesimoquinto",
+    "AO0MS0"
+  ],
+  [
+    "vigesimoquintos",
+    "AO0MP0"
+  ],
+  [
+    "vig√©simos",
+    "AO0MP0"
+  ],
+  [
+    "vigesimosegunda",
+    "AO0FS0"
+  ],
+  [
+    "vigesimosegundas",
+    "AO0FP0"
+  ],
+  [
+    "vigesimosegundo",
+    "AO0MS0"
+  ],
+  [
+    "vigesimosegundos",
+    "AO0MP0"
+  ],
+  [
+    "vigesimos√©ptima",
+    "AO0FS0"
+  ],
+  [
+    "vigesimos√©ptimas",
+    "AO0FP0"
+  ],
+  [
+    "vigesimos√©ptimo",
+    "AO0MS0"
+  ],
+  [
+    "vigesimos√©ptimos",
+    "AO0MP0"
+  ],
+  [
+    "vigesimosexta",
+    "AO0FS0"
+  ],
+  [
+    "vigesimosextas",
+    "AO0FP0"
+  ],
+  [
+    "vigesimosexto",
+    "AO0MS0"
+  ],
+  [
+    "vigesimosextos",
+    "AO0MP0"
+  ],
+  [
+    "vigesimotercera",
+    "AO0FS0"
+  ],
+  [
+    "vigesimoterceras",
+    "AO0FP0"
+  ],
+  [
+    "vigesimotercero",
+    "AO0MS0"
+  ],
+  [
+    "vigesimoterceros",
+    "AO0MP0"
+  ],
+  [
+    "violenta",
+    "AQ0FS0"
+  ],
+  [
+    "violentas",
+    "AQ0FP0"
+  ],
+  [
+    "violento",
+    "AQ0MS0"
+  ],
+  [
+    "violentos",
+    "AQ0MP0"
+  ],
+  [
+    "virgen",
+    "AQ0CS0"
+  ],
+  [
+    "v√≠rgenes",
+    "AQ0CP0"
+  ],
+  [
+    "virgo",
+    "AQ0CN0"
+  ],
+  [
+    "visible",
+    "AQ0CS0"
+  ],
+  [
+    "visibles",
+    "AQ0CP0"
+  ],
+  [
+    "vital",
+    "AQ0CS0"
+  ],
+  [
+    "vitales",
+    "AQ0CP0"
+  ],
+  [
+    "viva",
+    "AQ0FS0"
+  ],
+  [
+    "vivas",
+    "AQ0FP0"
+  ],
+  [
+    "viviente",
+    "AQ0CS0"
+  ],
+  [
+    "vivientes",
+    "AQ0CP0"
+  ],
+  [
+    "vivo",
+    "AQ0MS0"
+  ],
+  [
+    "vivos",
+    "AQ0MP0"
+  ],
+  [
+    "voluntaria",
+    "AQ0FS0"
+  ],
+  [
+    "voluntarias",
+    "AQ0FP0"
+  ],
+  [
+    "voluntario",
+    "AQ0MS0"
+  ],
+  [
+    "voluntarios",
+    "AQ0MP0"
+  ],
+  [
+    "vulgar",
+    "AQ0CS0"
+  ],
+  [
+    "vulgares",
+    "AQ0CP0"
+  ]
 ]

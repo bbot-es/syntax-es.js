@@ -1,327 +1,1302 @@
 [
-  [ "duty_free", "AQ0CN0" ],
-  [ "ecolÛgica", "AQ0FS0" ],
-  [ "ecolÛgicas", "AQ0FP0" ],
-  [ "ecolÛgico", "AQ0MS0" ],
-  [ "ecolÛgicos", "AQ0MP0" ],
-  [ "econÛmica", "AQ0FS0" ],
-  [ "econÛmicas", "AQ0FP0" ],
-  [ "econÛmico", "AQ0MS0" ],
-  [ "econÛmicos", "AQ0MP0" ],
-  [ "ecuatorial", "AQ0CS0" ],
-  [ "ecuatoriales", "AQ0CP0" ],
-  [ "educativa", "AQ0FS0" ],
-  [ "educativas", "AQ0FP0" ],
-  [ "educativo", "AQ0MS0" ],
-  [ "educativos", "AQ0MP0" ],
-  [ "efectiva", "AQ0FS0" ],
-  [ "efectivas", "AQ0FP0" ],
-  [ "efectivo", "AQ0MS0" ],
-  [ "efectivos", "AQ0MP0" ],
-  [ "eficaces", "AQ0CP0" ],
-  [ "eficaz", "AQ0CS0" ],
-  [ "efÌmera", "AQ0FS0" ],
-  [ "efÌmeras", "AQ0FP0" ],
-  [ "efÌmero", "AQ0MS0" ],
-  [ "efÌmeros", "AQ0MP0" ],
-  [ "ejecutiva", "AQ0FS0" ],
-  [ "ejecutivas", "AQ0FP0" ],
-  [ "ejecutivo", "AQ0MS0" ],
-  [ "ejecutivos", "AQ0MP0" ],
-  [ "ejemplar", "AQ0CS0" ],
-  [ "ejemplares", "AQ0CP0" ],
-  [ "electoral", "AQ0CS0" ],
-  [ "electorales", "AQ0CP0" ],
-  [ "elÈctrica", "AQ0FS0" ],
-  [ "elÈctricas", "AQ0FP0" ],
-  [ "elÈctrico", "AQ0MS0" ],
-  [ "elÈctricos", "AQ0MP0" ],
-  [ "electromagnÈtica", "AQ0FS0" ],
-  [ "electromagnÈticas", "AQ0FP0" ],
-  [ "electromagnÈtico", "AQ0MS0" ],
-  [ "electromagnÈticos", "AQ0MP0" ],
-  [ "electrÛnica", "AQ0FS0" ],
-  [ "electrÛnicas", "AQ0FP0" ],
-  [ "electrÛnico", "AQ0MS0" ],
-  [ "electrÛnicos", "AQ0MP0" ],
-  [ "elegante", "AQ0CS0" ],
-  [ "elegantes", "AQ0CP0" ],
-  [ "elemental", "AQ0CS0" ],
-  [ "elementales", "AQ0CP0" ],
-  [ "elevada", "AQ0FSP" ],
-  [ "elevadas", "AQ0FPP" ],
-  [ "elevado", "AQ0MSP" ],
-  [ "elevados", "AQ0MPP" ],
-  [ "emocional", "AQ0CS0" ],
-  [ "emocionales", "AQ0CP0" ],
-  [ "emocionante", "AQ0CS0" ],
-  [ "emocionantes", "AQ0CP0" ],
-  [ "empÌrica", "AQ0FS0" ],
-  [ "empÌricas", "AQ0FP0" ],
-  [ "empÌrico", "AQ0MS0" ],
-  [ "empÌricos", "AQ0MP0" ],
-  [ "empresarial", "AQ0CS0" ],
-  [ "empresariales", "AQ0CP0" ],
-  [ "encontrada", "AQ0FSP" ],
-  [ "encontradas", "AQ0FPP" ],
-  [ "encontrado", "AQ0MSP" ],
-  [ "encontrados", "AQ0MPP" ],
-  [ "enÈrgica", "AQ0FS0" ],
-  [ "enÈrgicas", "AQ0FP0" ],
-  [ "enÈrgico", "AQ0MS0" ],
-  [ "enÈrgicos", "AQ0MP0" ],
-  [ "enÈsima", "AO0FS0" ],
-  [ "enÈsimas", "AO0FP0" ],
-  [ "enÈsimo", "AO0MS0" ],
-  [ "enÈsimos", "AO0MP0" ],
-  [ "enferma", "AQ0FS0" ],
-  [ "enfermas", "AQ0FP0" ],
-  [ "enfermo", "AQ0MS0" ],
-  [ "enfermos", "AQ0MP0" ],
-  [ "enjuta", "AQ0FS0" ],
-  [ "enjutas", "AQ0FP0" ],
-  [ "enjuto", "AQ0MS0" ],
-  [ "enjutos", "AQ0MP0" ],
-  [ "enorme", "AQ0CS0" ],
-  [ "enormes", "AQ0CP0" ],
-  [ "entera", "AQ0FS0" ],
-  [ "enteras", "AQ0FP0" ],
-  [ "entero", "AQ0MS0" ],
-  [ "enteros", "AQ0MP0" ],
-  [ "equilibrada", "AQ0FSP" ],
-  [ "equilibradas", "AQ0FPP" ],
-  [ "equilibrado", "AQ0MSP" ],
-  [ "equilibrados", "AQ0MPP" ],
-  [ "equivalente", "AQ0CS0" ],
-  [ "equivalentes", "AQ0CP0" ],
-  [ "erÛtica", "AQ0FS0" ],
-  [ "erÛticas", "AQ0FP0" ],
-  [ "erÛtico", "AQ0MS0" ],
-  [ "erÛticos", "AQ0MP0" ],
-  [ "errÛnea", "AQ0FS0" ],
-  [ "errÛneas", "AQ0FP0" ],
-  [ "errÛneo", "AQ0MS0" ],
-  [ "errÛneos", "AQ0MP0" ],
-  [ "esbelta", "AQ0FS0" ],
-  [ "esbeltas", "AQ0FP0" ],
-  [ "esbelto", "AQ0MS0" ],
-  [ "esbeltos", "AQ0MP0" ],
-  [ "escasa", "AQ0FS0" ],
-  [ "escasas", "AQ0FP0" ],
-  [ "escaso", "AQ0MS0" ],
-  [ "escasos", "AQ0MP0" ],
-  [ "escÈptica", "AQ0FS0" ],
-  [ "escÈpticas", "AQ0FP0" ],
-  [ "escÈptico", "AQ0MS0" ],
-  [ "escÈpticos", "AQ0MP0" ],
-  [ "escolar", "AQ0CS0" ],
-  [ "escolares", "AQ0CP0" ],
-  [ "escrita", "AQ0FSP" ],
-  [ "escritas", "AQ0FPP" ],
-  [ "escrito", "AQ0MSP" ],
-  [ "escritos", "AQ0MPP" ],
-  [ "esencial", "AQ0CS0" ],
-  [ "esenciales", "AQ0CP0" ],
-  [ "espacial", "AQ0CS0" ],
-  [ "espaciales", "AQ0CP0" ],
-  [ "espantosa", "AQ0FS0" ],
-  [ "espantosas", "AQ0FP0" ],
-  [ "espantoso", "AQ0MS0" ],
-  [ "espantosos", "AQ0MP0" ],
-  [ "espaÒol", "AQ0MS0" ],
-  [ "espaÒola", "AQ0FS0" ],
-  [ "espaÒolas", "AQ0FP0" ],
-  [ "espaÒoles", "AQ0MP0" ],
-  [ "especial", "AQ0CS0" ],
-  [ "especiales", "AQ0CP0" ],
-  [ "especÌfica", "AQ0FS0" ],
-  [ "especÌficas", "AQ0FP0" ],
-  [ "especÌfico", "AQ0MS0" ],
-  [ "especÌficos", "AQ0MP0" ],
-  [ "espectacular", "AQ0CS0" ],
-  [ "espectaculares", "AQ0CP0" ],
-  [ "espesa", "AQ0FS0" ],
-  [ "espesas", "AQ0FP0" ],
-  [ "espeso", "AQ0MS0" ],
-  [ "espesos", "AQ0MP0" ],
-  [ "espinosa", "AQ0FS0" ],
-  [ "espinosas", "AQ0FP0" ],
-  [ "espinoso", "AQ0MS0" ],
-  [ "espinosos", "AQ0MP0" ],
-  [ "espiritual", "AQ0CS0" ],
-  [ "espirituales", "AQ0CP0" ],
-  [ "esplendida", "AQ0FS0" ],
-  [ "esplendidas", "AQ0FP0" ],
-  [ "esplendido", "AQ0MS0" ],
-  [ "esplendidos", "AQ0MP0" ],
-  [ "espont·nea", "AQ0FS0" ],
-  [ "espont·neas", "AQ0FP0" ],
-  [ "espont·neo", "AQ0MS0" ],
-  [ "espont·neos", "AQ0MP0" ],
-  [ "esquem·tica", "AQ0FS0" ],
-  [ "esquem·ticas", "AQ0FP0" ],
-  [ "esquem·tico", "AQ0MS0" ],
-  [ "esquem·ticos", "AQ0MP0" ],
-  [ "estable", "AQ0CS0" ],
-  [ "estables", "AQ0CP0" ],
-  [ "estadÌstica", "AQ0FS0" ],
-  [ "estadÌsticas", "AQ0FP0" ],
-  [ "estadÌstico", "AQ0MS0" ],
-  [ "estadÌsticos", "AQ0MP0" ],
-  [ "estadounidense", "AQ0CS0" ],
-  [ "estadounidenses", "AQ0CP0" ],
-  [ "est·ndar", "AQ0CS0" ],
-  [ "est·ndares", "AQ0CP0" ],
-  [ "estatal", "AQ0CS0" ],
-  [ "estatales", "AQ0CP0" ],
-  [ "estÈril", "AQ0CS0" ],
-  [ "estÈriles", "AQ0CP0" ],
-  [ "estÈtica", "AQ0FS0" ],
-  [ "estÈticas", "AQ0FP0" ],
-  [ "estÈtico", "AQ0MS0" ],
-  [ "estÈticos", "AQ0MP0" ],
-  [ "estilÌstica", "AQ0FS0" ],
-  [ "estilÌsticas", "AQ0FP0" ],
-  [ "estilÌstico", "AQ0MS0" ],
-  [ "estilÌsticos", "AQ0MP0" ],
-  [ "estimulante", "AQ0CS0" ],
-  [ "estimulantes", "AQ0CP0" ],
-  [ "estival", "AQ0CS0" ],
-  [ "estivales", "AQ0CP0" ],
-  [ "estratÛgica", "AQ0FS0" ],
-  [ "estratÛgicas", "AQ0FP0" ],
-  [ "estratÛgico", "AQ0MS0" ],
-  [ "estratÛgicos", "AQ0MP0" ],
-  [ "estrecha", "AQ0FS0" ],
-  [ "estrechas", "AQ0FP0" ],
-  [ "estrecho", "AQ0MS0" ],
-  [ "estrechos", "AQ0MP0" ],
-  [ "estricta", "AQ0FS0" ],
-  [ "estrictas", "AQ0FP0" ],
-  [ "estricto", "AQ0MS0" ],
-  [ "estrictos", "AQ0MP0" ],
-  [ "estructural", "AQ0CS0" ],
-  [ "estructurales", "AQ0CP0" ],
-  [ "estupenda", "AQ0FS0" ],
-  [ "estupendas", "AQ0FP0" ],
-  [ "estupendo", "AQ0MS0" ],
-  [ "estupendos", "AQ0MP0" ],
-  [ "est˙pida", "AQ0FS0" ],
-  [ "est˙pidas", "AQ0FP0" ],
-  [ "est˙pido", "AQ0MS0" ],
-  [ "est˙pidos", "AQ0MP0" ],
-  [ "eterna", "AQ0FS0" ],
-  [ "eternas", "AQ0FP0" ],
-  [ "eterno", "AQ0MS0" ],
-  [ "eternos", "AQ0MP0" ],
-  [ "Ètica", "AQ0FS0" ],
-  [ "Èticas", "AQ0FP0" ],
-  [ "Ètico", "AQ0MS0" ],
-  [ "Èticos", "AQ0MP0" ],
-  [ "Ètnica", "AQ0FS0" ],
-  [ "Ètnicas", "AQ0FP0" ],
-  [ "Ètnico", "AQ0MS0" ],
-  [ "Ètnicos", "AQ0MP0" ],
-  [ "europea", "AQ0FS0" ],
-  [ "europeas", "AQ0FP0" ],
-  [ "europeo", "AQ0MS0" ],
-  [ "europeos", "AQ0MP0" ],
-  [ "eventual", "AQ0CS0" ],
-  [ "eventuales", "AQ0CP0" ],
-  [ "evidente", "AQ0CS0" ],
-  [ "evidentes", "AQ0CP0" ],
-  [ "evolucionista", "AQ0CS0" ],
-  [ "evolucionistas", "AQ0CP0" ],
-  [ "evolutiva", "AQ0FS0" ],
-  [ "evolutivas", "AQ0FP0" ],
-  [ "evolutivo", "AQ0MS0" ],
-  [ "evolutivos", "AQ0MP0" ],
-  [ "ex_ante", "AQ0CN0" ],
-  [ "ex_post", "AQ0CN0" ],
-  [ "exacta", "AQ0FS0" ],
-  [ "exactas", "AQ0FP0" ],
-  [ "exacto", "AQ0MS0" ],
-  [ "exactos", "AQ0MP0" ],
-  [ "exagerada", "AQ0FSP" ],
-  [ "exageradas", "AQ0FPP" ],
-  [ "exagerado", "AQ0MSP" ],
-  [ "exagerados", "AQ0MPP" ],
-  [ "excelente", "AQ0CS0" ],
-  [ "excelentes", "AQ0CP0" ],
-  [ "excepcional", "AQ0CS0" ],
-  [ "excepcionales", "AQ0CP0" ],
-  [ "excesiva", "AQ0FS0" ],
-  [ "excesivas", "AQ0FP0" ],
-  [ "excesivo", "AQ0MS0" ],
-  [ "excesivos", "AQ0MP0" ],
-  [ "exclusiva", "AQ0FS0" ],
-  [ "exclusivas", "AQ0FP0" ],
-  [ "exclusivo", "AQ0MS0" ],
-  [ "exclusivos", "AQ0MP0" ],
-  [ "exhaustiva", "AQ0FS0" ],
-  [ "exhaustivas", "AQ0FP0" ],
-  [ "exhaustivo", "AQ0MS0" ],
-  [ "exhaustivos", "AQ0MP0" ],
-  [ "exigente", "AQ0CS0" ],
-  [ "exigentes", "AQ0CP0" ],
-  [ "existente", "AQ0CS0" ],
-  [ "existentes", "AQ0CP0" ],
-  [ "exitosa", "AQ0FS0" ],
-  [ "exitosas", "AQ0FP0" ],
-  [ "exitoso", "AQ0MS0" ],
-  [ "exitosos", "AQ0MP0" ],
-  [ "exÛtica", "AQ0FS0" ],
-  [ "exÛticas", "AQ0FP0" ],
-  [ "exÛtico", "AQ0MS0" ],
-  [ "exÛticos", "AQ0MP0" ],
-  [ "experimental", "AQ0CS0" ],
-  [ "experimentales", "AQ0CP0" ],
-  [ "explicable", "AQ0CS0" ],
-  [ "explicables", "AQ0CP0" ],
-  [ "explicativa", "AQ0FS0" ],
-  [ "explicativas", "AQ0FP0" ],
-  [ "explicativo", "AQ0MS0" ],
-  [ "explicativos", "AQ0MP0" ],
-  [ "explÌcita", "AQ0FS0" ],
-  [ "explÌcitas", "AQ0FP0" ],
-  [ "explÌcito", "AQ0MS0" ],
-  [ "explÌcitos", "AQ0MP0" ],
-  [ "explosiva", "AQ0FS0" ],
-  [ "explosivas", "AQ0FP0" ],
-  [ "explosivo", "AQ0MS0" ],
-  [ "explosivos", "AQ0MP0" ],
-  [ "expresiva", "AQ0FS0" ],
-  [ "expresivas", "AQ0FP0" ],
-  [ "expresivo", "AQ0MS0" ],
-  [ "expresivos", "AQ0MP0" ],
-  [ "exquisita", "AQ0FS0" ],
-  [ "exquisitas", "AQ0FP0" ],
-  [ "exquisito", "AQ0MS0" ],
-  [ "exquisitos", "AQ0MP0" ],
-  [ "extensa", "AQ0FS0" ],
-  [ "extensas", "AQ0FP0" ],
-  [ "extenso", "AQ0MS0" ],
-  [ "extensos", "AQ0MP0" ],
-  [ "exterior", "AQ0CS0" ],
-  [ "exteriores", "AQ0CP0" ],
-  [ "externa", "AQ0FS0" ],
-  [ "externas", "AQ0FP0" ],
-  [ "externo", "AQ0MS0" ],
-  [ "externos", "AQ0MP0" ],
-  [ "extranjera", "AQ0FS0" ],
-  [ "extranjeras", "AQ0FP0" ],
-  [ "extranjero", "AQ0MS0" ],
-  [ "extranjeros", "AQ0MP0" ],
-  [ "extraÒa", "AQ0FS0" ],
-  [ "extraÒas", "AQ0FP0" ],
-  [ "extraÒo", "AQ0MS0" ],
-  [ "extraÒos", "AQ0MP0" ],
-  [ "extraordinaria", "AQ0FS0" ],
-  [ "extraordinarias", "AQ0FP0" ],
-  [ "extraordinario", "AQ0MS0" ],
-  [ "extraordinarios", "AQ0MP0" ],
-  [ "extrema", "AQ0FS0" ],
-  [ "extremas", "AQ0FP0" ],
-  [ "extremo", "AQ0MS0" ],
-  [ "extremos", "AQ0MP0" ]
+  [
+    "duty_free",
+    "AQ0CN0"
+  ],
+  [
+    "ecol√≥gica",
+    "AQ0FS0"
+  ],
+  [
+    "ecol√≥gicas",
+    "AQ0FP0"
+  ],
+  [
+    "ecol√≥gico",
+    "AQ0MS0"
+  ],
+  [
+    "ecol√≥gicos",
+    "AQ0MP0"
+  ],
+  [
+    "econ√≥mica",
+    "AQ0FS0"
+  ],
+  [
+    "econ√≥micas",
+    "AQ0FP0"
+  ],
+  [
+    "econ√≥mico",
+    "AQ0MS0"
+  ],
+  [
+    "econ√≥micos",
+    "AQ0MP0"
+  ],
+  [
+    "ecuatorial",
+    "AQ0CS0"
+  ],
+  [
+    "ecuatoriales",
+    "AQ0CP0"
+  ],
+  [
+    "educativa",
+    "AQ0FS0"
+  ],
+  [
+    "educativas",
+    "AQ0FP0"
+  ],
+  [
+    "educativo",
+    "AQ0MS0"
+  ],
+  [
+    "educativos",
+    "AQ0MP0"
+  ],
+  [
+    "efectiva",
+    "AQ0FS0"
+  ],
+  [
+    "efectivas",
+    "AQ0FP0"
+  ],
+  [
+    "efectivo",
+    "AQ0MS0"
+  ],
+  [
+    "efectivos",
+    "AQ0MP0"
+  ],
+  [
+    "eficaces",
+    "AQ0CP0"
+  ],
+  [
+    "eficaz",
+    "AQ0CS0"
+  ],
+  [
+    "ef√≠mera",
+    "AQ0FS0"
+  ],
+  [
+    "ef√≠meras",
+    "AQ0FP0"
+  ],
+  [
+    "ef√≠mero",
+    "AQ0MS0"
+  ],
+  [
+    "ef√≠meros",
+    "AQ0MP0"
+  ],
+  [
+    "ejecutiva",
+    "AQ0FS0"
+  ],
+  [
+    "ejecutivas",
+    "AQ0FP0"
+  ],
+  [
+    "ejecutivo",
+    "AQ0MS0"
+  ],
+  [
+    "ejecutivos",
+    "AQ0MP0"
+  ],
+  [
+    "ejemplar",
+    "AQ0CS0"
+  ],
+  [
+    "ejemplares",
+    "AQ0CP0"
+  ],
+  [
+    "electoral",
+    "AQ0CS0"
+  ],
+  [
+    "electorales",
+    "AQ0CP0"
+  ],
+  [
+    "el√©ctrica",
+    "AQ0FS0"
+  ],
+  [
+    "el√©ctricas",
+    "AQ0FP0"
+  ],
+  [
+    "el√©ctrico",
+    "AQ0MS0"
+  ],
+  [
+    "el√©ctricos",
+    "AQ0MP0"
+  ],
+  [
+    "electromagn√©tica",
+    "AQ0FS0"
+  ],
+  [
+    "electromagn√©ticas",
+    "AQ0FP0"
+  ],
+  [
+    "electromagn√©tico",
+    "AQ0MS0"
+  ],
+  [
+    "electromagn√©ticos",
+    "AQ0MP0"
+  ],
+  [
+    "electr√≥nica",
+    "AQ0FS0"
+  ],
+  [
+    "electr√≥nicas",
+    "AQ0FP0"
+  ],
+  [
+    "electr√≥nico",
+    "AQ0MS0"
+  ],
+  [
+    "electr√≥nicos",
+    "AQ0MP0"
+  ],
+  [
+    "elegante",
+    "AQ0CS0"
+  ],
+  [
+    "elegantes",
+    "AQ0CP0"
+  ],
+  [
+    "elemental",
+    "AQ0CS0"
+  ],
+  [
+    "elementales",
+    "AQ0CP0"
+  ],
+  [
+    "elevada",
+    "AQ0FSP"
+  ],
+  [
+    "elevadas",
+    "AQ0FPP"
+  ],
+  [
+    "elevado",
+    "AQ0MSP"
+  ],
+  [
+    "elevados",
+    "AQ0MPP"
+  ],
+  [
+    "emocional",
+    "AQ0CS0"
+  ],
+  [
+    "emocionales",
+    "AQ0CP0"
+  ],
+  [
+    "emocionante",
+    "AQ0CS0"
+  ],
+  [
+    "emocionantes",
+    "AQ0CP0"
+  ],
+  [
+    "emp√≠rica",
+    "AQ0FS0"
+  ],
+  [
+    "emp√≠ricas",
+    "AQ0FP0"
+  ],
+  [
+    "emp√≠rico",
+    "AQ0MS0"
+  ],
+  [
+    "emp√≠ricos",
+    "AQ0MP0"
+  ],
+  [
+    "empresarial",
+    "AQ0CS0"
+  ],
+  [
+    "empresariales",
+    "AQ0CP0"
+  ],
+  [
+    "encontrada",
+    "AQ0FSP"
+  ],
+  [
+    "encontradas",
+    "AQ0FPP"
+  ],
+  [
+    "encontrado",
+    "AQ0MSP"
+  ],
+  [
+    "encontrados",
+    "AQ0MPP"
+  ],
+  [
+    "en√©rgica",
+    "AQ0FS0"
+  ],
+  [
+    "en√©rgicas",
+    "AQ0FP0"
+  ],
+  [
+    "en√©rgico",
+    "AQ0MS0"
+  ],
+  [
+    "en√©rgicos",
+    "AQ0MP0"
+  ],
+  [
+    "en√©sima",
+    "AO0FS0"
+  ],
+  [
+    "en√©simas",
+    "AO0FP0"
+  ],
+  [
+    "en√©simo",
+    "AO0MS0"
+  ],
+  [
+    "en√©simos",
+    "AO0MP0"
+  ],
+  [
+    "enferma",
+    "AQ0FS0"
+  ],
+  [
+    "enfermas",
+    "AQ0FP0"
+  ],
+  [
+    "enfermo",
+    "AQ0MS0"
+  ],
+  [
+    "enfermos",
+    "AQ0MP0"
+  ],
+  [
+    "enjuta",
+    "AQ0FS0"
+  ],
+  [
+    "enjutas",
+    "AQ0FP0"
+  ],
+  [
+    "enjuto",
+    "AQ0MS0"
+  ],
+  [
+    "enjutos",
+    "AQ0MP0"
+  ],
+  [
+    "enorme",
+    "AQ0CS0"
+  ],
+  [
+    "enormes",
+    "AQ0CP0"
+  ],
+  [
+    "entera",
+    "AQ0FS0"
+  ],
+  [
+    "enteras",
+    "AQ0FP0"
+  ],
+  [
+    "entero",
+    "AQ0MS0"
+  ],
+  [
+    "enteros",
+    "AQ0MP0"
+  ],
+  [
+    "equilibrada",
+    "AQ0FSP"
+  ],
+  [
+    "equilibradas",
+    "AQ0FPP"
+  ],
+  [
+    "equilibrado",
+    "AQ0MSP"
+  ],
+  [
+    "equilibrados",
+    "AQ0MPP"
+  ],
+  [
+    "equivalente",
+    "AQ0CS0"
+  ],
+  [
+    "equivalentes",
+    "AQ0CP0"
+  ],
+  [
+    "er√≥tica",
+    "AQ0FS0"
+  ],
+  [
+    "er√≥ticas",
+    "AQ0FP0"
+  ],
+  [
+    "er√≥tico",
+    "AQ0MS0"
+  ],
+  [
+    "er√≥ticos",
+    "AQ0MP0"
+  ],
+  [
+    "err√≥nea",
+    "AQ0FS0"
+  ],
+  [
+    "err√≥neas",
+    "AQ0FP0"
+  ],
+  [
+    "err√≥neo",
+    "AQ0MS0"
+  ],
+  [
+    "err√≥neos",
+    "AQ0MP0"
+  ],
+  [
+    "esbelta",
+    "AQ0FS0"
+  ],
+  [
+    "esbeltas",
+    "AQ0FP0"
+  ],
+  [
+    "esbelto",
+    "AQ0MS0"
+  ],
+  [
+    "esbeltos",
+    "AQ0MP0"
+  ],
+  [
+    "escasa",
+    "AQ0FS0"
+  ],
+  [
+    "escasas",
+    "AQ0FP0"
+  ],
+  [
+    "escaso",
+    "AQ0MS0"
+  ],
+  [
+    "escasos",
+    "AQ0MP0"
+  ],
+  [
+    "esc√©ptica",
+    "AQ0FS0"
+  ],
+  [
+    "esc√©pticas",
+    "AQ0FP0"
+  ],
+  [
+    "esc√©ptico",
+    "AQ0MS0"
+  ],
+  [
+    "esc√©pticos",
+    "AQ0MP0"
+  ],
+  [
+    "escolar",
+    "AQ0CS0"
+  ],
+  [
+    "escolares",
+    "AQ0CP0"
+  ],
+  [
+    "escrita",
+    "AQ0FSP"
+  ],
+  [
+    "escritas",
+    "AQ0FPP"
+  ],
+  [
+    "escrito",
+    "AQ0MSP"
+  ],
+  [
+    "escritos",
+    "AQ0MPP"
+  ],
+  [
+    "esencial",
+    "AQ0CS0"
+  ],
+  [
+    "esenciales",
+    "AQ0CP0"
+  ],
+  [
+    "espacial",
+    "AQ0CS0"
+  ],
+  [
+    "espaciales",
+    "AQ0CP0"
+  ],
+  [
+    "espantosa",
+    "AQ0FS0"
+  ],
+  [
+    "espantosas",
+    "AQ0FP0"
+  ],
+  [
+    "espantoso",
+    "AQ0MS0"
+  ],
+  [
+    "espantosos",
+    "AQ0MP0"
+  ],
+  [
+    "espa√±ol",
+    "AQ0MS0"
+  ],
+  [
+    "espa√±ola",
+    "AQ0FS0"
+  ],
+  [
+    "espa√±olas",
+    "AQ0FP0"
+  ],
+  [
+    "espa√±oles",
+    "AQ0MP0"
+  ],
+  [
+    "especial",
+    "AQ0CS0"
+  ],
+  [
+    "especiales",
+    "AQ0CP0"
+  ],
+  [
+    "espec√≠fica",
+    "AQ0FS0"
+  ],
+  [
+    "espec√≠ficas",
+    "AQ0FP0"
+  ],
+  [
+    "espec√≠fico",
+    "AQ0MS0"
+  ],
+  [
+    "espec√≠ficos",
+    "AQ0MP0"
+  ],
+  [
+    "espectacular",
+    "AQ0CS0"
+  ],
+  [
+    "espectaculares",
+    "AQ0CP0"
+  ],
+  [
+    "espesa",
+    "AQ0FS0"
+  ],
+  [
+    "espesas",
+    "AQ0FP0"
+  ],
+  [
+    "espeso",
+    "AQ0MS0"
+  ],
+  [
+    "espesos",
+    "AQ0MP0"
+  ],
+  [
+    "espinosa",
+    "AQ0FS0"
+  ],
+  [
+    "espinosas",
+    "AQ0FP0"
+  ],
+  [
+    "espinoso",
+    "AQ0MS0"
+  ],
+  [
+    "espinosos",
+    "AQ0MP0"
+  ],
+  [
+    "espiritual",
+    "AQ0CS0"
+  ],
+  [
+    "espirituales",
+    "AQ0CP0"
+  ],
+  [
+    "esplendida",
+    "AQ0FS0"
+  ],
+  [
+    "esplendidas",
+    "AQ0FP0"
+  ],
+  [
+    "esplendido",
+    "AQ0MS0"
+  ],
+  [
+    "esplendidos",
+    "AQ0MP0"
+  ],
+  [
+    "espont√°nea",
+    "AQ0FS0"
+  ],
+  [
+    "espont√°neas",
+    "AQ0FP0"
+  ],
+  [
+    "espont√°neo",
+    "AQ0MS0"
+  ],
+  [
+    "espont√°neos",
+    "AQ0MP0"
+  ],
+  [
+    "esquem√°tica",
+    "AQ0FS0"
+  ],
+  [
+    "esquem√°ticas",
+    "AQ0FP0"
+  ],
+  [
+    "esquem√°tico",
+    "AQ0MS0"
+  ],
+  [
+    "esquem√°ticos",
+    "AQ0MP0"
+  ],
+  [
+    "estable",
+    "AQ0CS0"
+  ],
+  [
+    "estables",
+    "AQ0CP0"
+  ],
+  [
+    "estad√≠stica",
+    "AQ0FS0"
+  ],
+  [
+    "estad√≠sticas",
+    "AQ0FP0"
+  ],
+  [
+    "estad√≠stico",
+    "AQ0MS0"
+  ],
+  [
+    "estad√≠sticos",
+    "AQ0MP0"
+  ],
+  [
+    "estadounidense",
+    "AQ0CS0"
+  ],
+  [
+    "estadounidenses",
+    "AQ0CP0"
+  ],
+  [
+    "est√°ndar",
+    "AQ0CS0"
+  ],
+  [
+    "est√°ndares",
+    "AQ0CP0"
+  ],
+  [
+    "estatal",
+    "AQ0CS0"
+  ],
+  [
+    "estatales",
+    "AQ0CP0"
+  ],
+  [
+    "est√©ril",
+    "AQ0CS0"
+  ],
+  [
+    "est√©riles",
+    "AQ0CP0"
+  ],
+  [
+    "est√©tica",
+    "AQ0FS0"
+  ],
+  [
+    "est√©ticas",
+    "AQ0FP0"
+  ],
+  [
+    "est√©tico",
+    "AQ0MS0"
+  ],
+  [
+    "est√©ticos",
+    "AQ0MP0"
+  ],
+  [
+    "estil√≠stica",
+    "AQ0FS0"
+  ],
+  [
+    "estil√≠sticas",
+    "AQ0FP0"
+  ],
+  [
+    "estil√≠stico",
+    "AQ0MS0"
+  ],
+  [
+    "estil√≠sticos",
+    "AQ0MP0"
+  ],
+  [
+    "estimulante",
+    "AQ0CS0"
+  ],
+  [
+    "estimulantes",
+    "AQ0CP0"
+  ],
+  [
+    "estival",
+    "AQ0CS0"
+  ],
+  [
+    "estivales",
+    "AQ0CP0"
+  ],
+  [
+    "estrat√≥gica",
+    "AQ0FS0"
+  ],
+  [
+    "estrat√≥gicas",
+    "AQ0FP0"
+  ],
+  [
+    "estrat√≥gico",
+    "AQ0MS0"
+  ],
+  [
+    "estrat√≥gicos",
+    "AQ0MP0"
+  ],
+  [
+    "estrecha",
+    "AQ0FS0"
+  ],
+  [
+    "estrechas",
+    "AQ0FP0"
+  ],
+  [
+    "estrecho",
+    "AQ0MS0"
+  ],
+  [
+    "estrechos",
+    "AQ0MP0"
+  ],
+  [
+    "estricta",
+    "AQ0FS0"
+  ],
+  [
+    "estrictas",
+    "AQ0FP0"
+  ],
+  [
+    "estricto",
+    "AQ0MS0"
+  ],
+  [
+    "estrictos",
+    "AQ0MP0"
+  ],
+  [
+    "estructural",
+    "AQ0CS0"
+  ],
+  [
+    "estructurales",
+    "AQ0CP0"
+  ],
+  [
+    "estupenda",
+    "AQ0FS0"
+  ],
+  [
+    "estupendas",
+    "AQ0FP0"
+  ],
+  [
+    "estupendo",
+    "AQ0MS0"
+  ],
+  [
+    "estupendos",
+    "AQ0MP0"
+  ],
+  [
+    "est√∫pida",
+    "AQ0FS0"
+  ],
+  [
+    "est√∫pidas",
+    "AQ0FP0"
+  ],
+  [
+    "est√∫pido",
+    "AQ0MS0"
+  ],
+  [
+    "est√∫pidos",
+    "AQ0MP0"
+  ],
+  [
+    "eterna",
+    "AQ0FS0"
+  ],
+  [
+    "eternas",
+    "AQ0FP0"
+  ],
+  [
+    "eterno",
+    "AQ0MS0"
+  ],
+  [
+    "eternos",
+    "AQ0MP0"
+  ],
+  [
+    "√©tica",
+    "AQ0FS0"
+  ],
+  [
+    "√©ticas",
+    "AQ0FP0"
+  ],
+  [
+    "√©tico",
+    "AQ0MS0"
+  ],
+  [
+    "√©ticos",
+    "AQ0MP0"
+  ],
+  [
+    "√©tnica",
+    "AQ0FS0"
+  ],
+  [
+    "√©tnicas",
+    "AQ0FP0"
+  ],
+  [
+    "√©tnico",
+    "AQ0MS0"
+  ],
+  [
+    "√©tnicos",
+    "AQ0MP0"
+  ],
+  [
+    "europea",
+    "AQ0FS0"
+  ],
+  [
+    "europeas",
+    "AQ0FP0"
+  ],
+  [
+    "europeo",
+    "AQ0MS0"
+  ],
+  [
+    "europeos",
+    "AQ0MP0"
+  ],
+  [
+    "eventual",
+    "AQ0CS0"
+  ],
+  [
+    "eventuales",
+    "AQ0CP0"
+  ],
+  [
+    "evidente",
+    "AQ0CS0"
+  ],
+  [
+    "evidentes",
+    "AQ0CP0"
+  ],
+  [
+    "evolucionista",
+    "AQ0CS0"
+  ],
+  [
+    "evolucionistas",
+    "AQ0CP0"
+  ],
+  [
+    "evolutiva",
+    "AQ0FS0"
+  ],
+  [
+    "evolutivas",
+    "AQ0FP0"
+  ],
+  [
+    "evolutivo",
+    "AQ0MS0"
+  ],
+  [
+    "evolutivos",
+    "AQ0MP0"
+  ],
+  [
+    "ex_ante",
+    "AQ0CN0"
+  ],
+  [
+    "ex_post",
+    "AQ0CN0"
+  ],
+  [
+    "exacta",
+    "AQ0FS0"
+  ],
+  [
+    "exactas",
+    "AQ0FP0"
+  ],
+  [
+    "exacto",
+    "AQ0MS0"
+  ],
+  [
+    "exactos",
+    "AQ0MP0"
+  ],
+  [
+    "exagerada",
+    "AQ0FSP"
+  ],
+  [
+    "exageradas",
+    "AQ0FPP"
+  ],
+  [
+    "exagerado",
+    "AQ0MSP"
+  ],
+  [
+    "exagerados",
+    "AQ0MPP"
+  ],
+  [
+    "excelente",
+    "AQ0CS0"
+  ],
+  [
+    "excelentes",
+    "AQ0CP0"
+  ],
+  [
+    "excepcional",
+    "AQ0CS0"
+  ],
+  [
+    "excepcionales",
+    "AQ0CP0"
+  ],
+  [
+    "excesiva",
+    "AQ0FS0"
+  ],
+  [
+    "excesivas",
+    "AQ0FP0"
+  ],
+  [
+    "excesivo",
+    "AQ0MS0"
+  ],
+  [
+    "excesivos",
+    "AQ0MP0"
+  ],
+  [
+    "exclusiva",
+    "AQ0FS0"
+  ],
+  [
+    "exclusivas",
+    "AQ0FP0"
+  ],
+  [
+    "exclusivo",
+    "AQ0MS0"
+  ],
+  [
+    "exclusivos",
+    "AQ0MP0"
+  ],
+  [
+    "exhaustiva",
+    "AQ0FS0"
+  ],
+  [
+    "exhaustivas",
+    "AQ0FP0"
+  ],
+  [
+    "exhaustivo",
+    "AQ0MS0"
+  ],
+  [
+    "exhaustivos",
+    "AQ0MP0"
+  ],
+  [
+    "exigente",
+    "AQ0CS0"
+  ],
+  [
+    "exigentes",
+    "AQ0CP0"
+  ],
+  [
+    "existente",
+    "AQ0CS0"
+  ],
+  [
+    "existentes",
+    "AQ0CP0"
+  ],
+  [
+    "exitosa",
+    "AQ0FS0"
+  ],
+  [
+    "exitosas",
+    "AQ0FP0"
+  ],
+  [
+    "exitoso",
+    "AQ0MS0"
+  ],
+  [
+    "exitosos",
+    "AQ0MP0"
+  ],
+  [
+    "ex√≥tica",
+    "AQ0FS0"
+  ],
+  [
+    "ex√≥ticas",
+    "AQ0FP0"
+  ],
+  [
+    "ex√≥tico",
+    "AQ0MS0"
+  ],
+  [
+    "ex√≥ticos",
+    "AQ0MP0"
+  ],
+  [
+    "experimental",
+    "AQ0CS0"
+  ],
+  [
+    "experimentales",
+    "AQ0CP0"
+  ],
+  [
+    "explicable",
+    "AQ0CS0"
+  ],
+  [
+    "explicables",
+    "AQ0CP0"
+  ],
+  [
+    "explicativa",
+    "AQ0FS0"
+  ],
+  [
+    "explicativas",
+    "AQ0FP0"
+  ],
+  [
+    "explicativo",
+    "AQ0MS0"
+  ],
+  [
+    "explicativos",
+    "AQ0MP0"
+  ],
+  [
+    "expl√≠cita",
+    "AQ0FS0"
+  ],
+  [
+    "expl√≠citas",
+    "AQ0FP0"
+  ],
+  [
+    "expl√≠cito",
+    "AQ0MS0"
+  ],
+  [
+    "expl√≠citos",
+    "AQ0MP0"
+  ],
+  [
+    "explosiva",
+    "AQ0FS0"
+  ],
+  [
+    "explosivas",
+    "AQ0FP0"
+  ],
+  [
+    "explosivo",
+    "AQ0MS0"
+  ],
+  [
+    "explosivos",
+    "AQ0MP0"
+  ],
+  [
+    "expresiva",
+    "AQ0FS0"
+  ],
+  [
+    "expresivas",
+    "AQ0FP0"
+  ],
+  [
+    "expresivo",
+    "AQ0MS0"
+  ],
+  [
+    "expresivos",
+    "AQ0MP0"
+  ],
+  [
+    "exquisita",
+    "AQ0FS0"
+  ],
+  [
+    "exquisitas",
+    "AQ0FP0"
+  ],
+  [
+    "exquisito",
+    "AQ0MS0"
+  ],
+  [
+    "exquisitos",
+    "AQ0MP0"
+  ],
+  [
+    "extensa",
+    "AQ0FS0"
+  ],
+  [
+    "extensas",
+    "AQ0FP0"
+  ],
+  [
+    "extenso",
+    "AQ0MS0"
+  ],
+  [
+    "extensos",
+    "AQ0MP0"
+  ],
+  [
+    "exterior",
+    "AQ0CS0"
+  ],
+  [
+    "exteriores",
+    "AQ0CP0"
+  ],
+  [
+    "externa",
+    "AQ0FS0"
+  ],
+  [
+    "externas",
+    "AQ0FP0"
+  ],
+  [
+    "externo",
+    "AQ0MS0"
+  ],
+  [
+    "externos",
+    "AQ0MP0"
+  ],
+  [
+    "extranjera",
+    "AQ0FS0"
+  ],
+  [
+    "extranjeras",
+    "AQ0FP0"
+  ],
+  [
+    "extranjero",
+    "AQ0MS0"
+  ],
+  [
+    "extranjeros",
+    "AQ0MP0"
+  ],
+  [
+    "extra√±a",
+    "AQ0FS0"
+  ],
+  [
+    "extra√±as",
+    "AQ0FP0"
+  ],
+  [
+    "extra√±o",
+    "AQ0MS0"
+  ],
+  [
+    "extra√±os",
+    "AQ0MP0"
+  ],
+  [
+    "extraordinaria",
+    "AQ0FS0"
+  ],
+  [
+    "extraordinarias",
+    "AQ0FP0"
+  ],
+  [
+    "extraordinario",
+    "AQ0MS0"
+  ],
+  [
+    "extraordinarios",
+    "AQ0MP0"
+  ],
+  [
+    "extrema",
+    "AQ0FS0"
+  ],
+  [
+    "extremas",
+    "AQ0FP0"
+  ],
+  [
+    "extremo",
+    "AQ0MS0"
+  ],
+  [
+    "extremos",
+    "AQ0MP0"
+  ]
 ]

@@ -1,0 +1,151 @@
+{
+  "descripcion": "Escenario ficticio de laboratorio. No consulta ni modifica la agenda.",
+  "perfil": {
+    "memoriaMs": 600000,
+    "unidadesCantidad": [
+      "sesión",
+      "persona"
+    ],
+    "conceptos": {
+      "reserva": [
+        "cita",
+        "citas",
+        "reserva",
+        "reservas",
+        "sesión",
+        "sesiones"
+      ],
+      "enumeracion": [
+        "lista",
+        "listado",
+        "catálogo"
+      ],
+      "servicios": [
+        "servicio",
+        "servicios",
+        "actividad",
+        "actividades"
+      ]
+    },
+    "intenciones": [
+      {
+        "id": "reservas.crear",
+        "verbos": [
+          "reservar",
+          "apuntar"
+        ],
+        "camposRequeridos": [
+          "producto",
+          "fecha",
+          "hora"
+        ]
+      },
+      {
+        "id": "reservas.solicitar",
+        "verbos": [
+          "querer",
+          "necesitar",
+          "poner"
+        ],
+        "conceptos": [
+          "reserva"
+        ],
+        "camposRequeridos": [
+          "producto",
+          "fecha",
+          "hora"
+        ],
+        "excluyeVerbos": [
+          "reservar",
+          "apuntar",
+          "cambiar",
+          "adelantar",
+          "retrasar",
+          "pasar",
+          "anular",
+          "cancelar",
+          "listar",
+          "mostrar",
+          "consultar"
+        ]
+      },
+      {
+        "id": "reservas.cambiar",
+        "verbos": [
+          "cambiar",
+          "adelantar",
+          "retrasar",
+          "pasar"
+        ],
+        "permiteCambioProducto": true,
+        "camposRequeridos": [
+          "reserva",
+          "producto",
+          "fecha",
+          "hora"
+        ]
+      },
+      {
+        "id": "reservas.anular",
+        "verbos": [
+          "cancelar",
+          "anular"
+        ],
+        "camposRequeridos": [
+          "reserva"
+        ]
+      },
+      {
+        "id": "servicios.listar",
+        "conceptos": [
+          "enumeracion",
+          "servicios"
+        ],
+        "camposRequeridos": []
+      },
+      {
+        "id": "reservas.listar",
+        "verbos": [
+          "listar",
+          "mostrar",
+          "consultar"
+        ],
+        "conceptos": [
+          "reserva"
+        ],
+        "camposRequeridos": []
+      }
+    ]
+  },
+  "contexto": {
+    "empresaId": "LAB-GIMNASIO",
+    "clienteId": "LAB-CLIENTE",
+    "zonaHoraria": "Atlantic/Canary",
+    "catalogo": [
+      {
+        "id": "LAB-PESAS",
+        "nombre": "Técnica de pesas",
+        "aliases": [
+          "pesas"
+        ],
+        "usoAutomatico": true
+      },
+      {
+        "id": "LAB-CARDIO",
+        "nombre": "Sesión de cardio",
+        "aliases": [
+          "cardio"
+        ],
+        "usoAutomatico": true
+      },
+      {
+        "id": "LAB-MANUAL",
+        "nombre": "Servicio manual",
+        "aliases": [
+          "consulta privada"
+        ],
+        "usoAutomatico": false
+      }
+    ]
+  }
+}

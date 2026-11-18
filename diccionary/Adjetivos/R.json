@@ -1,221 +1,878 @@
 [
-  [ "racional", "AQ0CS0" ],
-  [ "racionales", "AQ0CP0" ],
-  [ "racista", "AQ0CS0" ],
-  [ "racistas", "AQ0CP0" ],
-  [ "radiante", "AQ0CS0" ],
-  [ "radiantes", "AQ0CP0" ],
-  [ "radical", "AQ0CS0" ],
-  [ "radicales", "AQ0CP0" ],
-  [ "rancia", "AQ0FS0" ],
-  [ "rancias", "AQ0FP0" ],
-  [ "rancio", "AQ0MS0" ],
-  [ "rancios", "AQ0MP0" ],
-  [ "rápida", "AQ0FS0" ],
-  [ "rápidas", "AQ0FP0" ],
-  [ "rápido", "AQ0MS0" ],
-  [ "rápidos", "AQ0MP0" ],
-  [ "rara", "AQ0FS0" ],
-  [ "raras", "AQ0FP0" ],
-  [ "raro", "AQ0MS0" ],
-  [ "raros", "AQ0MP0" ],
-  [ "razonable", "AQ0CS0" ],
-  [ "razonables", "AQ0CP0" ],
-  [ "real", "AQ0CS0" ],
-  [ "reales", "AQ0CP0" ],
-  [ "realista", "AQ0CS0" ],
-  [ "realistas", "AQ0CP0" ],
-  [ "rebelde", "AQ0CS0" ],
-  [ "rebeldes", "AQ0CP0" ],
-  [ "rebuscada", "AQ0FSP" ],
-  [ "rebuscadas", "AQ0FPP" ],
-  [ "rebuscado", "AQ0MSP" ],
-  [ "rebuscados", "AQ0MPP" ],
-  [ "reciente", "AQ0CS0" ],
-  [ "recientes", "AQ0CP0" ],
-  [ "recíproca", "AQ0FS0" ],
-  [ "recíprocas", "AQ0FP0" ],
-  [ "recíproco", "AQ0MS0" ],
-  [ "recíprocos", "AQ0MP0" ],
-  [ "recta", "AQ0FS0" ],
-  [ "rectangular", "AQ0CS0" ],
-  [ "rectangulares", "AQ0CP0" ],
-  [ "rectas", "AQ0FP0" ],
-  [ "recto", "AQ0MS0" ],
-  [ "rectos", "AQ0MP0" ],
-  [ "redactor", "AQ0MS0" ],
-  [ "redactora", "AQ0FS0" ],
-  [ "redactoras", "AQ0FP0" ],
-  [ "redactores", "AQ0MP0" ],
-  [ "redonda", "AQ0FS0" ],
-  [ "redondas", "AQ0FP0" ],
-  [ "redondo", "AQ0MS0" ],
-  [ "redondos", "AQ0MP0" ],
-  [ "referente", "AQ0CS0" ],
-  [ "referentes", "AQ0CP0" ],
-  [ "refleja", "AQ0FS0" ],
-  [ "reflejas", "AQ0FP0" ],
-  [ "reflejo", "AQ0MS0" ],
-  [ "reflejos", "AQ0MP0" ],
-  [ "regional", "AQ0CS0" ],
-  [ "regionales", "AQ0CP0" ],
-  [ "regulador", "AQ0MS0" ],
-  [ "reguladora", "AQ0FS0" ],
-  [ "reguladoras", "AQ0FP0" ],
-  [ "reguladores", "AQ0MP0" ],
-  [ "regular", "AQ0CS0" ],
-  [ "regulares", "AQ0CP0" ],
-  [ "relativa", "AQ0FS0" ],
-  [ "relativas", "AQ0FP0" ],
-  [ "relativo", "AQ0MS0" ],
-  [ "relativos", "AQ0MP0" ],
-  [ "relevante", "AQ0CS0" ],
-  [ "relevantes", "AQ0CP0" ],
-  [ "religiosa", "AQ0FS0" ],
-  [ "religiosas", "AQ0FP0" ],
-  [ "religioso", "AQ0MS0" ],
-  [ "religiosos", "AQ0MP0" ],
-  [ "reluciente", "AQ0CS0" ],
-  [ "relucientes", "AQ0CP0" ],
-  [ "remarcable", "AQ0CS0" ],
-  [ "remarcables", "AQ0CP0" ],
-  [ "remota", "AQ0FS0" ],
-  [ "remotas", "AQ0FP0" ],
-  [ "remoto", "AQ0MS0" ],
-  [ "remotos", "AQ0MP0" ],
-  [ "renovador", "AQ0MS0" ],
-  [ "renovadora", "AQ0FS0" ],
-  [ "renovadoras", "AQ0FP0" ],
-  [ "renovadores", "AQ0MP0" ],
-  [ "rentable", "AQ0CS0" ],
-  [ "rentables", "AQ0CP0" ],
-  [ "repentina", "AQ0FS0" ],
-  [ "repentinas", "AQ0FP0" ],
-  [ "repentino", "AQ0MS0" ],
-  [ "repentinos", "AQ0MP0" ],
-  [ "repetida", "AQ0FSP" ],
-  [ "repetidas", "AQ0FPP" ],
-  [ "repetido", "AQ0MSP" ],
-  [ "repetidos", "AQ0MPP" ],
-  [ "repleta", "AQ0FS0" ],
-  [ "repletas", "AQ0FP0" ],
-  [ "repleto", "AQ0MS0" ],
-  [ "repletos", "AQ0MP0" ],
-  [ "representativa", "AQ0FS0" ],
-  [ "representativas", "AQ0FP0" ],
-  [ "representativo", "AQ0MS0" ],
-  [ "representativos", "AQ0MP0" ],
-  [ "republicana", "AQ0FS0" ],
-  [ "republicanas", "AQ0FP0" ],
-  [ "republicano", "AQ0MS0" ],
-  [ "republicanos", "AQ0MP0" ],
-  [ "resistente", "AQ0CS0" ],
-  [ "resistentes", "AQ0CP0" ],
-  [ "respectiva", "AQ0FS0" ],
-  [ "respectivas", "AQ0FP0" ],
-  [ "respectivo", "AQ0MS0" ],
-  [ "respectivos", "AQ0MP0" ],
-  [ "respetable", "AQ0CS0" ],
-  [ "respetables", "AQ0CP0" ],
-  [ "respiratoria", "AQ0FS0" ],
-  [ "respiratorias", "AQ0FP0" ],
-  [ "respiratorio", "AQ0MS0" ],
-  [ "respiratorios", "AQ0MP0" ],
-  [ "responsable", "AQ0CS0" ],
-  [ "responsables", "AQ0CP0" ],
-  [ "restante", "AQ0CS0" ],
-  [ "restantes", "AQ0CP0" ],
-  [ "resultante", "AQ0CS0" ],
-  [ "resultantes", "AQ0CP0" ],
-  [ "retórica", "AQ0FS0" ],
-  [ "retóricas", "AQ0FP0" ],
-  [ "retórico", "AQ0MS0" ],
-  [ "retóricos", "AQ0MP0" ],
-  [ "revelador", "AQ0MS0" ],
-  [ "reveladora", "AQ0FS0" ],
-  [ "reveladoras", "AQ0FP0" ],
-  [ "reveladores", "AQ0MP0" ],
-  [ "revolucionaria", "AQ0FS0" ],
-  [ "revolucionarias", "AQ0FP0" ],
-  [ "revolucionario", "AQ0MS0" ],
-  [ "revolucionarios", "AQ0MP0" ],
-  [ "rica", "AQ0FS0" ],
-  [ "ricas", "AQ0FP0" ],
-  [ "rico", "AQ0MS0" ],
-  [ "ricos", "AQ0MP0" ],
-  [ "ridícula", "AQ0FS0" ],
-  [ "ridículas", "AQ0FP0" ],
-  [ "ridículo", "AQ0MS0" ],
-  [ "ridículos", "AQ0MP0" ],
-  [ "rígida", "AQ0FS0" ],
-  [ "rígidas", "AQ0FP0" ],
-  [ "rígido", "AQ0MS0" ],
-  [ "rígidos", "AQ0MP0" ],
-  [ "rigurosa", "AQ0FS0" ],
-  [ "rigurosas", "AQ0FP0" ],
-  [ "riguroso", "AQ0MS0" ],
-  [ "rigurosos", "AQ0MP0" ],
-  [ "ritual", "AQ0CS0" ],
-  [ "rituales", "AQ0CP0" ],
-  [ "rocosa", "AQ0FS0" ],
-  [ "rocosas", "AQ0FP0" ],
-  [ "rocoso", "AQ0MS0" ],
-  [ "rocosos", "AQ0MP0" ],
-  [ "roja", "AQ0FS0" ],
-  [ "rojas", "AQ0FP0" ],
-  [ "rojiza", "AQ0FS0" ],
-  [ "rojizas", "AQ0FP0" ],
-  [ "rojizo", "AQ0MS0" ],
-  [ "rojizos", "AQ0MP0" ],
-  [ "rojo", "AQ0MS0" ],
-  [ "rojos", "AQ0MP0" ],
-  [ "roll_on", "AQ0CN0" ],
-  [ "romana", "AQ0FS0" ],
-  [ "romanas", "AQ0FP0" ],
-  [ "románica", "AQ0FS0" ],
-  [ "románicas", "AQ0FP0" ],
-  [ "románico", "AQ0MS0" ],
-  [ "románicos", "AQ0MP0" ],
-  [ "romano", "AQ0MS0" ],
-  [ "romanos", "AQ0MP0" ],
-  [ "romántica", "AQ0FS0" ],
-  [ "románticas", "AQ0FP0" ],
-  [ "romántico", "AQ0MS0" ],
-  [ "románticos", "AQ0MP0" ],
-  [ "ronca", "AQ0FS0" ],
-  [ "roncas", "AQ0FP0" ],
-  [ "ronco", "AQ0MS0" ],
-  [ "roncos", "AQ0MP0" ],
-  [ "rosa", "AQ0CS0" ],
-  [ "rosada", "AQ0FS0" ],
-  [ "rosadas", "AQ0FP0" ],
-  [ "rosado", "AQ0MS0" ],
-  [ "rosados", "AQ0MP0" ],
-  [ "rosas", "AQ0CP0" ],
-  [ "rota", "AQ0FSP" ],
-  [ "rotas", "AQ0FPP" ],
-  [ "roto", "AQ0MSP" ],
-  [ "rotos", "AQ0MPP" ],
-  [ "rotunda", "AQ0FS0" ],
-  [ "rotundas", "AQ0FP0" ],
-  [ "rotundo", "AQ0MS0" ],
-  [ "rotundos", "AQ0MP0" ],
-  [ "rubia", "AQ0FS0" ],
-  [ "rubias", "AQ0FP0" ],
-  [ "rubio", "AQ0MS0" ],
-  [ "rubios", "AQ0MP0" ],
-  [ "ruidosa", "AQ0FS0" ],
-  [ "ruidosas", "AQ0FP0" ],
-  [ "ruidoso", "AQ0MS0" ],
-  [ "ruidosos", "AQ0MP0" ],
-  [ "rural", "AQ0CS0" ],
-  [ "rurales", "AQ0CP0" ],
-  [ "rusa", "AQ0FS0" ],
-  [ "rusas", "AQ0FP0" ],
-  [ "ruso", "AQ0MS0" ],
-  [ "rusos", "AQ0MP0" ],
-  [ "rutinaria", "AQ0FS0" ],
-  [ "rutinarias", "AQ0FP0" ],
-  [ "rutinario", "AQ0MS0" ],
-  [ "rutinarios", "AQ0MP0" ]
+  [
+    "racional",
+    "AQ0CS0"
+  ],
+  [
+    "racionales",
+    "AQ0CP0"
+  ],
+  [
+    "racista",
+    "AQ0CS0"
+  ],
+  [
+    "racistas",
+    "AQ0CP0"
+  ],
+  [
+    "radiante",
+    "AQ0CS0"
+  ],
+  [
+    "radiantes",
+    "AQ0CP0"
+  ],
+  [
+    "radical",
+    "AQ0CS0"
+  ],
+  [
+    "radicales",
+    "AQ0CP0"
+  ],
+  [
+    "rancia",
+    "AQ0FS0"
+  ],
+  [
+    "rancias",
+    "AQ0FP0"
+  ],
+  [
+    "rancio",
+    "AQ0MS0"
+  ],
+  [
+    "rancios",
+    "AQ0MP0"
+  ],
+  [
+    "rÃ¡pida",
+    "AQ0FS0"
+  ],
+  [
+    "rÃ¡pidas",
+    "AQ0FP0"
+  ],
+  [
+    "rÃ¡pido",
+    "AQ0MS0"
+  ],
+  [
+    "rÃ¡pidos",
+    "AQ0MP0"
+  ],
+  [
+    "rara",
+    "AQ0FS0"
+  ],
+  [
+    "raras",
+    "AQ0FP0"
+  ],
+  [
+    "raro",
+    "AQ0MS0"
+  ],
+  [
+    "raros",
+    "AQ0MP0"
+  ],
+  [
+    "razonable",
+    "AQ0CS0"
+  ],
+  [
+    "razonables",
+    "AQ0CP0"
+  ],
+  [
+    "real",
+    "AQ0CS0"
+  ],
+  [
+    "reales",
+    "AQ0CP0"
+  ],
+  [
+    "realista",
+    "AQ0CS0"
+  ],
+  [
+    "realistas",
+    "AQ0CP0"
+  ],
+  [
+    "rebelde",
+    "AQ0CS0"
+  ],
+  [
+    "rebeldes",
+    "AQ0CP0"
+  ],
+  [
+    "rebuscada",
+    "AQ0FSP"
+  ],
+  [
+    "rebuscadas",
+    "AQ0FPP"
+  ],
+  [
+    "rebuscado",
+    "AQ0MSP"
+  ],
+  [
+    "rebuscados",
+    "AQ0MPP"
+  ],
+  [
+    "reciente",
+    "AQ0CS0"
+  ],
+  [
+    "recientes",
+    "AQ0CP0"
+  ],
+  [
+    "recÃ­proca",
+    "AQ0FS0"
+  ],
+  [
+    "recÃ­procas",
+    "AQ0FP0"
+  ],
+  [
+    "recÃ­proco",
+    "AQ0MS0"
+  ],
+  [
+    "recÃ­procos",
+    "AQ0MP0"
+  ],
+  [
+    "recta",
+    "AQ0FS0"
+  ],
+  [
+    "rectangular",
+    "AQ0CS0"
+  ],
+  [
+    "rectangulares",
+    "AQ0CP0"
+  ],
+  [
+    "rectas",
+    "AQ0FP0"
+  ],
+  [
+    "recto",
+    "AQ0MS0"
+  ],
+  [
+    "rectos",
+    "AQ0MP0"
+  ],
+  [
+    "redactor",
+    "AQ0MS0"
+  ],
+  [
+    "redactora",
+    "AQ0FS0"
+  ],
+  [
+    "redactoras",
+    "AQ0FP0"
+  ],
+  [
+    "redactores",
+    "AQ0MP0"
+  ],
+  [
+    "redonda",
+    "AQ0FS0"
+  ],
+  [
+    "redondas",
+    "AQ0FP0"
+  ],
+  [
+    "redondo",
+    "AQ0MS0"
+  ],
+  [
+    "redondos",
+    "AQ0MP0"
+  ],
+  [
+    "referente",
+    "AQ0CS0"
+  ],
+  [
+    "referentes",
+    "AQ0CP0"
+  ],
+  [
+    "refleja",
+    "AQ0FS0"
+  ],
+  [
+    "reflejas",
+    "AQ0FP0"
+  ],
+  [
+    "reflejo",
+    "AQ0MS0"
+  ],
+  [
+    "reflejos",
+    "AQ0MP0"
+  ],
+  [
+    "regional",
+    "AQ0CS0"
+  ],
+  [
+    "regionales",
+    "AQ0CP0"
+  ],
+  [
+    "regulador",
+    "AQ0MS0"
+  ],
+  [
+    "reguladora",
+    "AQ0FS0"
+  ],
+  [
+    "reguladoras",
+    "AQ0FP0"
+  ],
+  [
+    "reguladores",
+    "AQ0MP0"
+  ],
+  [
+    "regular",
+    "AQ0CS0"
+  ],
+  [
+    "regulares",
+    "AQ0CP0"
+  ],
+  [
+    "relativa",
+    "AQ0FS0"
+  ],
+  [
+    "relativas",
+    "AQ0FP0"
+  ],
+  [
+    "relativo",
+    "AQ0MS0"
+  ],
+  [
+    "relativos",
+    "AQ0MP0"
+  ],
+  [
+    "relevante",
+    "AQ0CS0"
+  ],
+  [
+    "relevantes",
+    "AQ0CP0"
+  ],
+  [
+    "religiosa",
+    "AQ0FS0"
+  ],
+  [
+    "religiosas",
+    "AQ0FP0"
+  ],
+  [
+    "religioso",
+    "AQ0MS0"
+  ],
+  [
+    "religiosos",
+    "AQ0MP0"
+  ],
+  [
+    "reluciente",
+    "AQ0CS0"
+  ],
+  [
+    "relucientes",
+    "AQ0CP0"
+  ],
+  [
+    "remarcable",
+    "AQ0CS0"
+  ],
+  [
+    "remarcables",
+    "AQ0CP0"
+  ],
+  [
+    "remota",
+    "AQ0FS0"
+  ],
+  [
+    "remotas",
+    "AQ0FP0"
+  ],
+  [
+    "remoto",
+    "AQ0MS0"
+  ],
+  [
+    "remotos",
+    "AQ0MP0"
+  ],
+  [
+    "renovador",
+    "AQ0MS0"
+  ],
+  [
+    "renovadora",
+    "AQ0FS0"
+  ],
+  [
+    "renovadoras",
+    "AQ0FP0"
+  ],
+  [
+    "renovadores",
+    "AQ0MP0"
+  ],
+  [
+    "rentable",
+    "AQ0CS0"
+  ],
+  [
+    "rentables",
+    "AQ0CP0"
+  ],
+  [
+    "repentina",
+    "AQ0FS0"
+  ],
+  [
+    "repentinas",
+    "AQ0FP0"
+  ],
+  [
+    "repentino",
+    "AQ0MS0"
+  ],
+  [
+    "repentinos",
+    "AQ0MP0"
+  ],
+  [
+    "repetida",
+    "AQ0FSP"
+  ],
+  [
+    "repetidas",
+    "AQ0FPP"
+  ],
+  [
+    "repetido",
+    "AQ0MSP"
+  ],
+  [
+    "repetidos",
+    "AQ0MPP"
+  ],
+  [
+    "repleta",
+    "AQ0FS0"
+  ],
+  [
+    "repletas",
+    "AQ0FP0"
+  ],
+  [
+    "repleto",
+    "AQ0MS0"
+  ],
+  [
+    "repletos",
+    "AQ0MP0"
+  ],
+  [
+    "representativa",
+    "AQ0FS0"
+  ],
+  [
+    "representativas",
+    "AQ0FP0"
+  ],
+  [
+    "representativo",
+    "AQ0MS0"
+  ],
+  [
+    "representativos",
+    "AQ0MP0"
+  ],
+  [
+    "republicana",
+    "AQ0FS0"
+  ],
+  [
+    "republicanas",
+    "AQ0FP0"
+  ],
+  [
+    "republicano",
+    "AQ0MS0"
+  ],
+  [
+    "republicanos",
+    "AQ0MP0"
+  ],
+  [
+    "resistente",
+    "AQ0CS0"
+  ],
+  [
+    "resistentes",
+    "AQ0CP0"
+  ],
+  [
+    "respectiva",
+    "AQ0FS0"
+  ],
+  [
+    "respectivas",
+    "AQ0FP0"
+  ],
+  [
+    "respectivo",
+    "AQ0MS0"
+  ],
+  [
+    "respectivos",
+    "AQ0MP0"
+  ],
+  [
+    "respetable",
+    "AQ0CS0"
+  ],
+  [
+    "respetables",
+    "AQ0CP0"
+  ],
+  [
+    "respiratoria",
+    "AQ0FS0"
+  ],
+  [
+    "respiratorias",
+    "AQ0FP0"
+  ],
+  [
+    "respiratorio",
+    "AQ0MS0"
+  ],
+  [
+    "respiratorios",
+    "AQ0MP0"
+  ],
+  [
+    "responsable",
+    "AQ0CS0"
+  ],
+  [
+    "responsables",
+    "AQ0CP0"
+  ],
+  [
+    "restante",
+    "AQ0CS0"
+  ],
+  [
+    "restantes",
+    "AQ0CP0"
+  ],
+  [
+    "resultante",
+    "AQ0CS0"
+  ],
+  [
+    "resultantes",
+    "AQ0CP0"
+  ],
+  [
+    "retÃ³rica",
+    "AQ0FS0"
+  ],
+  [
+    "retÃ³ricas",
+    "AQ0FP0"
+  ],
+  [
+    "retÃ³rico",
+    "AQ0MS0"
+  ],
+  [
+    "retÃ³ricos",
+    "AQ0MP0"
+  ],
+  [
+    "revelador",
+    "AQ0MS0"
+  ],
+  [
+    "reveladora",
+    "AQ0FS0"
+  ],
+  [
+    "reveladoras",
+    "AQ0FP0"
+  ],
+  [
+    "reveladores",
+    "AQ0MP0"
+  ],
+  [
+    "revolucionaria",
+    "AQ0FS0"
+  ],
+  [
+    "revolucionarias",
+    "AQ0FP0"
+  ],
+  [
+    "revolucionario",
+    "AQ0MS0"
+  ],
+  [
+    "revolucionarios",
+    "AQ0MP0"
+  ],
+  [
+    "rica",
+    "AQ0FS0"
+  ],
+  [
+    "ricas",
+    "AQ0FP0"
+  ],
+  [
+    "rico",
+    "AQ0MS0"
+  ],
+  [
+    "ricos",
+    "AQ0MP0"
+  ],
+  [
+    "ridÃ­cula",
+    "AQ0FS0"
+  ],
+  [
+    "ridÃ­culas",
+    "AQ0FP0"
+  ],
+  [
+    "ridÃ­culo",
+    "AQ0MS0"
+  ],
+  [
+    "ridÃ­culos",
+    "AQ0MP0"
+  ],
+  [
+    "rÃ­gida",
+    "AQ0FS0"
+  ],
+  [
+    "rÃ­gidas",
+    "AQ0FP0"
+  ],
+  [
+    "rÃ­gido",
+    "AQ0MS0"
+  ],
+  [
+    "rÃ­gidos",
+    "AQ0MP0"
+  ],
+  [
+    "rigurosa",
+    "AQ0FS0"
+  ],
+  [
+    "rigurosas",
+    "AQ0FP0"
+  ],
+  [
+    "riguroso",
+    "AQ0MS0"
+  ],
+  [
+    "rigurosos",
+    "AQ0MP0"
+  ],
+  [
+    "ritual",
+    "AQ0CS0"
+  ],
+  [
+    "rituales",
+    "AQ0CP0"
+  ],
+  [
+    "rocosa",
+    "AQ0FS0"
+  ],
+  [
+    "rocosas",
+    "AQ0FP0"
+  ],
+  [
+    "rocoso",
+    "AQ0MS0"
+  ],
+  [
+    "rocosos",
+    "AQ0MP0"
+  ],
+  [
+    "roja",
+    "AQ0FS0"
+  ],
+  [
+    "rojas",
+    "AQ0FP0"
+  ],
+  [
+    "rojiza",
+    "AQ0FS0"
+  ],
+  [
+    "rojizas",
+    "AQ0FP0"
+  ],
+  [
+    "rojizo",
+    "AQ0MS0"
+  ],
+  [
+    "rojizos",
+    "AQ0MP0"
+  ],
+  [
+    "rojo",
+    "AQ0MS0"
+  ],
+  [
+    "rojos",
+    "AQ0MP0"
+  ],
+  [
+    "roll_on",
+    "AQ0CN0"
+  ],
+  [
+    "romana",
+    "AQ0FS0"
+  ],
+  [
+    "romanas",
+    "AQ0FP0"
+  ],
+  [
+    "romÃ¡nica",
+    "AQ0FS0"
+  ],
+  [
+    "romÃ¡nicas",
+    "AQ0FP0"
+  ],
+  [
+    "romÃ¡nico",
+    "AQ0MS0"
+  ],
+  [
+    "romÃ¡nicos",
+    "AQ0MP0"
+  ],
+  [
+    "romano",
+    "AQ0MS0"
+  ],
+  [
+    "romanos",
+    "AQ0MP0"
+  ],
+  [
+    "romÃ¡ntica",
+    "AQ0FS0"
+  ],
+  [
+    "romÃ¡nticas",
+    "AQ0FP0"
+  ],
+  [
+    "romÃ¡ntico",
+    "AQ0MS0"
+  ],
+  [
+    "romÃ¡nticos",
+    "AQ0MP0"
+  ],
+  [
+    "ronca",
+    "AQ0FS0"
+  ],
+  [
+    "roncas",
+    "AQ0FP0"
+  ],
+  [
+    "ronco",
+    "AQ0MS0"
+  ],
+  [
+    "roncos",
+    "AQ0MP0"
+  ],
+  [
+    "rosa",
+    "AQ0CS0"
+  ],
+  [
+    "rosada",
+    "AQ0FS0"
+  ],
+  [
+    "rosadas",
+    "AQ0FP0"
+  ],
+  [
+    "rosado",
+    "AQ0MS0"
+  ],
+  [
+    "rosados",
+    "AQ0MP0"
+  ],
+  [
+    "rosas",
+    "AQ0CP0"
+  ],
+  [
+    "rota",
+    "AQ0FSP"
+  ],
+  [
+    "rotas",
+    "AQ0FPP"
+  ],
+  [
+    "roto",
+    "AQ0MSP"
+  ],
+  [
+    "rotos",
+    "AQ0MPP"
+  ],
+  [
+    "rotunda",
+    "AQ0FS0"
+  ],
+  [
+    "rotundas",
+    "AQ0FP0"
+  ],
+  [
+    "rotundo",
+    "AQ0MS0"
+  ],
+  [
+    "rotundos",
+    "AQ0MP0"
+  ],
+  [
+    "rubia",
+    "AQ0FS0"
+  ],
+  [
+    "rubias",
+    "AQ0FP0"
+  ],
+  [
+    "rubio",
+    "AQ0MS0"
+  ],
+  [
+    "rubios",
+    "AQ0MP0"
+  ],
+  [
+    "ruidosa",
+    "AQ0FS0"
+  ],
+  [
+    "ruidosas",
+    "AQ0FP0"
+  ],
+  [
+    "ruidoso",
+    "AQ0MS0"
+  ],
+  [
+    "ruidosos",
+    "AQ0MP0"
+  ],
+  [
+    "rural",
+    "AQ0CS0"
+  ],
+  [
+    "rurales",
+    "AQ0CP0"
+  ],
+  [
+    "rusa",
+    "AQ0FS0"
+  ],
+  [
+    "rusas",
+    "AQ0FP0"
+  ],
+  [
+    "ruso",
+    "AQ0MS0"
+  ],
+  [
+    "rusos",
+    "AQ0MP0"
+  ],
+  [
+    "rutinaria",
+    "AQ0FS0"
+  ],
+  [
+    "rutinarias",
+    "AQ0FP0"
+  ],
+  [
+    "rutinario",
+    "AQ0MS0"
+  ],
+  [
+    "rutinarios",
+    "AQ0MP0"
+  ]
 ]

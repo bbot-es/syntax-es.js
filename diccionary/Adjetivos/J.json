@@ -1,29 +1,110 @@
 [
-  [ "izquierdos", "AQ0MP0" ],
-  [ "japonés", "AQ0MS0" ],
-  [ "japonesa", "AQ0FS0" ],
-  [ "japonesas", "AQ0FP0" ],
-  [ "japoneses", "AQ0MP0" ],
-  [ "joven", "AQ0CS0" ],
-  [ "jóvenes", "AQ0CP0" ],
-  [ "judía", "AQ0FS0" ],
-  [ "judías", "AQ0FP0" ],
-  [ "judicial", "AQ0CS0" ],
-  [ "judiciales", "AQ0CP0" ],
-  [ "judío", "AQ0MS0" ],
-  [ "judíos", "AQ0MP0" ],
-  [ "junta", "AQ0FS0" ],
-  [ "juntas", "AQ0FP0" ],
-  [ "junto", "AQ0MS0" ],
-  [ "juntos", "AQ0MP0" ],
-  [ "jurídica", "AQ0FS0" ],
-  [ "jurídicas", "AQ0FP0" ],
-  [ "jurídico", "AQ0MS0" ],
-  [ "jurídicos", "AQ0MP0" ],
-  [ "justa", "AQ0FS0" ],
-  [ "justas", "AQ0FP0" ],
-  [ "justo", "AQ0MS0" ],
-  [ "justos", "AQ0MP0" ],
-  [ "juvenil", "AQ0CS0" ],
-  [ "juveniles", "AQ0CP0" ]
+  [
+    "izquierdos",
+    "AQ0MP0"
+  ],
+  [
+    "japonÃ©s",
+    "AQ0MS0"
+  ],
+  [
+    "japonesa",
+    "AQ0FS0"
+  ],
+  [
+    "japonesas",
+    "AQ0FP0"
+  ],
+  [
+    "japoneses",
+    "AQ0MP0"
+  ],
+  [
+    "joven",
+    "AQ0CS0"
+  ],
+  [
+    "jÃ³venes",
+    "AQ0CP0"
+  ],
+  [
+    "judÃ­a",
+    "AQ0FS0"
+  ],
+  [
+    "judÃ­as",
+    "AQ0FP0"
+  ],
+  [
+    "judicial",
+    "AQ0CS0"
+  ],
+  [
+    "judiciales",
+    "AQ0CP0"
+  ],
+  [
+    "judÃ­o",
+    "AQ0MS0"
+  ],
+  [
+    "judÃ­os",
+    "AQ0MP0"
+  ],
+  [
+    "junta",
+    "AQ0FS0"
+  ],
+  [
+    "juntas",
+    "AQ0FP0"
+  ],
+  [
+    "junto",
+    "AQ0MS0"
+  ],
+  [
+    "juntos",
+    "AQ0MP0"
+  ],
+  [
+    "jurÃ­dica",
+    "AQ0FS0"
+  ],
+  [
+    "jurÃ­dicas",
+    "AQ0FP0"
+  ],
+  [
+    "jurÃ­dico",
+    "AQ0MS0"
+  ],
+  [
+    "jurÃ­dicos",
+    "AQ0MP0"
+  ],
+  [
+    "justa",
+    "AQ0FS0"
+  ],
+  [
+    "justas",
+    "AQ0FP0"
+  ],
+  [
+    "justo",
+    "AQ0MS0"
+  ],
+  [
+    "justos",
+    "AQ0MP0"
+  ],
+  [
+    "juvenil",
+    "AQ0CS0"
+  ],
+  [
+    "juveniles",
+    "AQ0CP0"
+  ]
 ]

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "nota": "Flexión regular conservadora; no determina género ni cubre nombres defectivos o excepciones. Cada forma añadida lleva estado hipótesis.",
+  "reglas": [
+    {
+      "patron": "[aeoáéó]$",
+      "sufijo": "s",
+      "id": "vocal_mas_s"
+    },
+    {
+      "patron": "z$",
+      "quitar": 1,
+      "sufijo": "ces",
+      "id": "z_ces"
+    },
+    {
+      "patron": "[lrndj]$",
+      "sufijo": "es",
+      "id": "consonante_mas_es"
+    },
+    {
+      "patron": "([áéíóú])([ns])$",
+      "destildar": true,
+      "sufijo": "es",
+      "id": "aguda_ns_mas_es"
+    },
+    {
+      "patron": "[íú]$",
+      "sufijo": "es",
+      "id": "vocal_tonica_mas_es"
+    }
+  ]
+}

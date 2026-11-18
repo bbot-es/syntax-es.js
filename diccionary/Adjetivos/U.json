@@ -1,47 +1,182 @@
 [
-  [ "ulterior", "AQ0CS0" ],
-  [ "ulteriores", "AQ0CP0" ],
-  [ "última", "AO0FS0" ],
-  [ "últimas", "AO0FP0" ],
-  [ "último", "AO0MS0" ],
-  [ "últimos", "AO0MP0" ],
-  [ "unánime", "AQ0CS0" ],
-  [ "unánimes", "AQ0CP0" ],
-  [ "undécima", "AO0FS0" ],
-  [ "undécimas", "AO0FP0" ],
-  [ "undécimo", "AO0MS0" ],
-  [ "undécimos", "AO0MP0" ],
-  [ "única", "AQ0FS0" ],
-  [ "únicas", "AQ0FP0" ],
-  [ "único", "AQ0MS0" ],
-  [ "únicos", "AQ0MP0" ],
-  [ "uniforme", "AQ0CS0" ],
-  [ "uniformes", "AQ0CP0" ],
-  [ "unitaria", "AQ0FS0" ],
-  [ "unitarias", "AQ0FP0" ],
-  [ "unitario", "AQ0MS0" ],
-  [ "unitarios", "AQ0MP0" ],
-  [ "universal", "AQ0CS0" ],
-  [ "universales", "AQ0CP0" ],
-  [ "universitaria", "AQ0FS0" ],
-  [ "universitarias", "AQ0FP0" ],
-  [ "universitario", "AQ0MS0" ],
-  [ "universitarios", "AQ0MP0" ],
-  [ "urbana", "AQ0FS0" ],
-  [ "urbanas", "AQ0FP0" ],
-  [ "urbano", "AQ0MS0" ],
-  [ "urbanos", "AQ0MP0" ],
-  [ "urbi_et_orbi", "AQ0CN0" ],
-  [ "urgente", "AQ0CS0" ],
-  [ "urgentes", "AQ0CP0" ],
-  [ "usual", "AQ0CS0" ],
-  [ "usuales", "AQ0CP0" ],
-  [ "útil", "AQ0CS0" ],
-  [ "útiles", "AQ0CP0" ],
-  [ "utilitaria", "AQ0FS0" ],
-  [ "utilitarias", "AQ0FP0" ],
-  [ "utilitario", "AQ0MS0" ],
-  [ "utilitarios", "AQ0MP0" ],
-  [ "utilizable", "AQ0CS0" ],
-  [ "utilizables", "AQ0CP0" ]
+  [
+    "ulterior",
+    "AQ0CS0"
+  ],
+  [
+    "ulteriores",
+    "AQ0CP0"
+  ],
+  [
+    "Ãºltima",
+    "AO0FS0"
+  ],
+  [
+    "Ãºltimas",
+    "AO0FP0"
+  ],
+  [
+    "Ãºltimo",
+    "AO0MS0"
+  ],
+  [
+    "Ãºltimos",
+    "AO0MP0"
+  ],
+  [
+    "unÃ¡nime",
+    "AQ0CS0"
+  ],
+  [
+    "unÃ¡nimes",
+    "AQ0CP0"
+  ],
+  [
+    "undÃ©cima",
+    "AO0FS0"
+  ],
+  [
+    "undÃ©cimas",
+    "AO0FP0"
+  ],
+  [
+    "undÃ©cimo",
+    "AO0MS0"
+  ],
+  [
+    "undÃ©cimos",
+    "AO0MP0"
+  ],
+  [
+    "Ãºnica",
+    "AQ0FS0"
+  ],
+  [
+    "Ãºnicas",
+    "AQ0FP0"
+  ],
+  [
+    "Ãºnico",
+    "AQ0MS0"
+  ],
+  [
+    "Ãºnicos",
+    "AQ0MP0"
+  ],
+  [
+    "uniforme",
+    "AQ0CS0"
+  ],
+  [
+    "uniformes",
+    "AQ0CP0"
+  ],
+  [
+    "unitaria",
+    "AQ0FS0"
+  ],
+  [
+    "unitarias",
+    "AQ0FP0"
+  ],
+  [
+    "unitario",
+    "AQ0MS0"
+  ],
+  [
+    "unitarios",
+    "AQ0MP0"
+  ],
+  [
+    "universal",
+    "AQ0CS0"
+  ],
+  [
+    "universales",
+    "AQ0CP0"
+  ],
+  [
+    "universitaria",
+    "AQ0FS0"
+  ],
+  [
+    "universitarias",
+    "AQ0FP0"
+  ],
+  [
+    "universitario",
+    "AQ0MS0"
+  ],
+  [
+    "universitarios",
+    "AQ0MP0"
+  ],
+  [
+    "urbana",
+    "AQ0FS0"
+  ],
+  [
+    "urbanas",
+    "AQ0FP0"
+  ],
+  [
+    "urbano",
+    "AQ0MS0"
+  ],
+  [
+    "urbanos",
+    "AQ0MP0"
+  ],
+  [
+    "urbi_et_orbi",
+    "AQ0CN0"
+  ],
+  [
+    "urgente",
+    "AQ0CS0"
+  ],
+  [
+    "urgentes",
+    "AQ0CP0"
+  ],
+  [
+    "usual",
+    "AQ0CS0"
+  ],
+  [
+    "usuales",
+    "AQ0CP0"
+  ],
+  [
+    "Ãºtil",
+    "AQ0CS0"
+  ],
+  [
+    "Ãºtiles",
+    "AQ0CP0"
+  ],
+  [
+    "utilitaria",
+    "AQ0FS0"
+  ],
+  [
+    "utilitarias",
+    "AQ0FP0"
+  ],
+  [
+    "utilitario",
+    "AQ0MS0"
+  ],
+  [
+    "utilitarios",
+    "AQ0MP0"
+  ],
+  [
+    "utilizable",
+    "AQ0CS0"
+  ],
+  [
+    "utilizables",
+    "AQ0CP0"
+  ]
 ]

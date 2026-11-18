@@ -1,80 +1,65 @@
 {
   "name": "syntax-es.js",
-  "version": "1.0.5",
+  "version": "2.0.0-beta.1",
   "private": false,
-  "description": "Analizador morfológico castellano",
-  "license": "MIT",
-  "repository": "Softman65/Syntax-es.js",
-  "author": {
-    "name": "Ricardo Benitez",
-    "email": "rbenitez2012@gmail.com"
+  "description": "Numerales, corrección ortográfica, morfología, sintaxis parcial y relaciones léxicas del castellano",
+  "author": "Ricardo Benitez",
+  "license": "(MIT AND CC-BY-3.0 AND LGPL-2.1-only)",
+  "main": "index.js",
+  "bin": {
+    "syntax-es": "cli.js"
   },
-  "bin": "cli.js", 
   "engines": {
-    "node": ">=16.2.0"
+    "node": ">=20"
   },
-  "scripts": {},
+  "scripts": {
+    "test": "node tests/all.js",
+    "analyse": "node cli.js"
+  },
+  "upstream": {
+    "version": "1.0.5",
+    "repository": "https://github.com/Softman65/Syntax-es.js"
+  },
   "files": [
     "index.js",
-    "prototypes/arrays.prototypes.js",
-    "prototypes/string.prototypes.js",
-    "diccionary/Adverbios.json",
-    "diccionary/Articulos.json",
-    "diccionary/Conjunciones.json",
-    "diccionary/Preposiciones.json",
-    "diccionary/Pronombres.json",
-    "diccionary/Numerales.json",
-    "diccionary/Adjetivos/A.json",
-    "diccionary/Adjetivos/B.json",
-    "diccionary/Adjetivos/C.json",
-    "diccionary/Adjetivos/D.json",
-    "diccionary/Adjetivos/E.json",
-    "diccionary/Adjetivos/F.json",
-    "diccionary/Adjetivos/G.json",
-    "diccionary/Adjetivos/H.json",
-    "diccionary/Adjetivos/I.json",
-    "diccionary/Adjetivos/J.json",
-    "diccionary/Adjetivos/L.json",
-    "diccionary/Adjetivos/M.json",
-    "diccionary/Adjetivos/N.json",
-    "diccionary/Adjetivos/O.json",
-    "diccionary/Adjetivos/P.json",
-    "diccionary/Adjetivos/Q.json",
-    "diccionary/Adjetivos/R.json",
-    "diccionary/Adjetivos/S.json",
-    "diccionary/Adjetivos/T.json",
-    "diccionary/Adjetivos/U.json",
-    "diccionary/Adjetivos/V.json",
-    "diccionary/Adjetivos/Z.json",
-    "diccionary/Verbos/A.json",
-    "diccionary/Verbos/B.json",
-    "diccionary/Verbos/C.json",
-    "diccionary/Verbos/D.json",
-    "diccionary/Verbos/E.json",
-    "diccionary/Verbos/F.json",
-    "diccionary/Verbos/G.json",
-    "diccionary/Verbos/H.json",
-    "diccionary/Verbos/I.json",
-    "diccionary/Verbos/J.json",
-    "diccionary/Verbos/L.json",
-    "diccionary/Verbos/M.json",
-    "diccionary/Verbos/N.json",
-    "diccionary/Verbos/O.json",
-    "diccionary/Verbos/P.json",
-    "diccionary/Verbos/Q.json",
-    "diccionary/Verbos/R.json",
-    "diccionary/Verbos/S.json",
-    "diccionary/Verbos/T.json",
-    "diccionary/Verbos/U.json",
-    "diccionary/Verbos/V.json",
-    "diccionary/Verbos/Z.json",
+    "numeral.js",
+    "lib/",
+    "rules/",
+    "diccionary/",
     "cli.js",
-    "test.js"
-  ],
-  "keywords": [
+    "examples/",
+    "tests/",
+    "README.md",
+    "PUBLICACION.md",
+    "CHANGELOG.md",
+    "CRITERIOS.md",
+    "LICENSE",
+    "UPSTREAM.json",
+    "tools/"
   ],
   "dependencies": {
-    "@nlpjs/lang-es": "^4.22.0",
-    "lodash": "^4.17.11"
+    "dictionary-es": "4.0.0",
+    "nspell": "2.1.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/team-party/syntax-es.js.git"
+  },
+  "homepage": "https://gitlab.com/team-party/syntax-es.js#readme",
+  "bugs": {
+    "url": "https://gitlab.com/team-party/syntax-es.js/-/issues"
+  },
+  "keywords": [
+    "castellano",
+    "español",
+    "nlp",
+    "morfología",
+    "sintaxis",
+    "corrector",
+    "numerales"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "tag": "next"
   }
 }

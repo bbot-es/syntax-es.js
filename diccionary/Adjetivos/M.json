@@ -1,310 +1,1234 @@
 [
-  [ "luminosos", "AQ0MP0" ],
-  [ "macho", "AQ0MS0" ],
-  [ "machos", "AQ0MP0" ],
-  [ "madridista", "AQ0CS0" ],
-  [ "madridistas", "AQ0CP0" ],
-  [ "madrileÒa", "AQ0FS0" ],
-  [ "madrileÒas", "AQ0FP0" ],
-  [ "madrileÒo", "AQ0MS0" ],
-  [ "madrileÒos", "AQ0MP0" ],
-  [ "madura", "AQ0FS0" ],
-  [ "maduras", "AQ0FP0" ],
-  [ "maduro", "AQ0MS0" ],
-  [ "maduros", "AQ0MP0" ],
-  [ "m·gica", "AQ0FS0" ],
-  [ "m·gicas", "AQ0FP0" ],
-  [ "m·gico", "AQ0MS0" ],
-  [ "m·gicos", "AQ0MP0" ],
-  [ "magnÌfica", "AQ0FS0" ],
-  [ "magnÌficas", "AQ0FP0" ],
-  [ "magnÌfico", "AQ0MS0" ],
-  [ "magnÌficos", "AQ0MP0" ],
-  [ "mala", "AQ0FS0" ],
-  [ "malas", "AQ0FP0" ],
-  [ "maldita", "AQ0FS0" ],
-  [ "malditas", "AQ0FP0" ],
-  [ "maldito", "AQ0MS0" ],
-  [ "malditos", "AQ0MP0" ],
-  [ "mallorquÌn", "AQ0MS0" ],
-  [ "mallorquina", "AQ0FS0" ],
-  [ "mallorquinas", "AQ0FP0" ],
-  [ "mallorquines", "AQ0MP0" ],
-  [ "malo", "AQ0MS0" ],
-  [ "malos", "AQ0MP0" ],
-  [ "manifiesta", "AQ0FS0" ],
-  [ "manifiestas", "AQ0FP0" ],
-  [ "manifiesto", "AQ0MS0" ],
-  [ "manifiestos", "AQ0MP0" ],
-  [ "manual", "AQ0CS0" ],
-  [ "manuales", "AQ0CP0" ],
-  [ "maravillosa", "AQ0FS0" ],
-  [ "maravillosas", "AQ0FP0" ],
-  [ "maravilloso", "AQ0MS0" ],
-  [ "maravillosos", "AQ0MP0" ],
-  [ "marcada", "AQ0FSP" ],
-  [ "marcadas", "AQ0FPP" ],
-  [ "marcado", "AQ0MSP" ],
-  [ "marcados", "AQ0MPP" ],
-  [ "marginal", "AQ0CS0" ],
-  [ "marginales", "AQ0CP0" ],
-  [ "mariana", "AQ0FS0" ],
-  [ "marianas", "AQ0FP0" ],
-  [ "mariano", "AQ0MS0" ],
-  [ "marianos", "AQ0MP0" ],
-  [ "marina", "AQ0FS0" ],
-  [ "marinas", "AQ0FP0" ],
-  [ "marino", "AQ0MS0" ],
-  [ "marinos", "AQ0MP0" ],
-  [ "marÌtima", "AQ0FS0" ],
-  [ "marÌtimas", "AQ0FP0" ],
-  [ "marÌtimo", "AQ0MS0" ],
-  [ "marÌtimos", "AQ0MP0" ],
-  [ "marrÛn", "AQ0MS0" ],
-  [ "marrones", "AQ0MP0" ],
-  [ "marxista", "AQ0CS0" ],
-  [ "marxistas", "AQ0CP0" ],
-  [ "masculina", "AQ0FS0" ],
-  [ "masculinas", "AQ0FP0" ],
-  [ "masculino", "AQ0MS0" ],
-  [ "masculinos", "AQ0MP0" ],
-  [ "masiva", "AQ0FS0" ],
-  [ "masivas", "AQ0FP0" ],
-  [ "masivo", "AQ0MS0" ],
-  [ "masivos", "AQ0MP0" ],
-  [ "mate", "AQ0CS0" ],
-  [ "matem·tica", "AQ0FS0" ],
-  [ "matem·ticas", "AQ0FP0" ],
-  [ "matem·tico", "AQ0MS0" ],
-  [ "matem·ticos", "AQ0MP0" ],
-  [ "material", "AQ0CS0" ],
-  [ "materiales", "AQ0CP0" ],
-  [ "materna", "AQ0FS0" ],
-  [ "maternas", "AQ0FP0" ],
-  [ "materno", "AQ0MS0" ],
-  [ "maternos", "AQ0MP0" ],
-  [ "mates", "AQ0CP0" ],
-  [ "m·xima", "AQ0FS0" ],
-  [ "m·ximas", "AQ0FP0" ],
-  [ "m·ximo", "AQ0MS0" ],
-  [ "m·ximos", "AQ0MP0" ],
-  [ "mayor", "AQ0CS0" ],
-  [ "mayores", "AQ0CP0" ],
-  [ "mayoritaria", "AQ0FS0" ],
-  [ "mayoritarias", "AQ0FP0" ],
-  [ "mayoritario", "AQ0MS0" ],
-  [ "mayoritarios", "AQ0MP0" ],
-  [ "mec·nica", "AQ0FS0" ],
-  [ "mec·nicas", "AQ0FP0" ],
-  [ "mec·nico", "AQ0MS0" ],
-  [ "mec·nicos", "AQ0MP0" ],
-  [ "media", "AQ0FS0" ],
-  [ "mediana", "AQ0FS0" ],
-  [ "medianas", "AQ0FP0" ],
-  [ "mediano", "AQ0MS0" ],
-  [ "medianos", "AQ0MP0" ],
-  [ "medias", "AQ0FP0" ],
-  [ "mÈdica", "AQ0FS0" ],
-  [ "mÈdicas", "AQ0FP0" ],
-  [ "mÈdico", "AQ0MS0" ],
-  [ "mÈdicos", "AQ0MP0" ],
-  [ "medieval", "AQ0CS0" ],
-  [ "medievales", "AQ0CP0" ],
-  [ "medio", "AQ0MS0" ],
-  [ "mediocre", "AQ0CS0" ],
-  [ "mediocres", "AQ0CP0" ],
-  [ "medios", "AQ0MP0" ],
-  [ "mediterr·nea", "AQ0FS0" ],
-  [ "mediterr·neas", "AQ0FP0" ],
-  [ "mediterr·neo", "AQ0MS0" ],
-  [ "mediterr·neos", "AQ0MP0" ],
-  [ "mejor", "AQCCS0" ],
-  [ "mejores", "AQCCP0" ],
-  [ "melancÛlica", "AQ0FS0" ],
-  [ "melancÛlicas", "AQ0FP0" ],
-  [ "melancÛlico", "AQ0MS0" ],
-  [ "melancÛlicos", "AQ0MP0" ],
-  [ "menor", "AQ0CS0" ],
-  [ "menores", "AQ0CP0" ],
-  [ "mensurable", "AQ0CS0" ],
-  [ "mensurables", "AQ0CP0" ],
-  [ "mental", "AQ0CS0" ],
-  [ "mentales", "AQ0CP0" ],
-  [ "menuda", "AQ0FS0" ],
-  [ "menudas", "AQ0FP0" ],
-  [ "menudo", "AQ0MS0" ],
-  [ "menudos", "AQ0MP0" ],
-  [ "mera", "AQ0FS0" ],
-  [ "meras", "AQ0FP0" ],
-  [ "mercantil", "AQ0CS0" ],
-  [ "mercantiles", "AQ0CP0" ],
-  [ "meridional", "AQ0CS0" ],
-  [ "meridionales", "AQ0CP0" ],
-  [ "mero", "AQ0MS0" ],
-  [ "meros", "AQ0MP0" ],
-  [ "metaf·sica", "AQ0FS0" ],
-  [ "metaf·sicas", "AQ0FP0" ],
-  [ "metaf·sico", "AQ0MS0" ],
-  [ "metaf·sicos", "AQ0MP0" ],
-  [ "met·lica", "AQ0FS0" ],
-  [ "met·licas", "AQ0FP0" ],
-  [ "met·lico", "AQ0MS0" ],
-  [ "met·licos", "AQ0MP0" ],
-  [ "metodolÛgica", "AQ0FS0" ],
-  [ "metodolÛgicas", "AQ0FP0" ],
-  [ "metodolÛgico", "AQ0MS0" ],
-  [ "metodolÛgicos", "AQ0MP0" ],
-  [ "mexicana", "AQ0FS0" ],
-  [ "mexicanas", "AQ0FP0" ],
-  [ "mexicano", "AQ0MS0" ],
-  [ "mexicanos", "AQ0MP0" ],
-  [ "migratoria", "AQ0FS0" ],
-  [ "migratorias", "AQ0FP0" ],
-  [ "migratorio", "AQ0MS0" ],
-  [ "migratorios", "AQ0MP0" ],
-  [ "milagrosa", "AQ0FS0" ],
-  [ "milagrosas", "AQ0FP0" ],
-  [ "milagroso", "AQ0MS0" ],
-  [ "milagrosos", "AQ0MP0" ],
-  [ "milÈsima", "AO0FS0" ],
-  [ "milÈsimas", "AO0FP0" ],
-  [ "milÈsimo", "AO0MS0" ],
-  [ "milÈsimos", "AO0MP0" ],
-  [ "militar", "AQ0CS0" ],
-  [ "militares", "AQ0CP0" ],
-  [ "millonÈsima", "AO0FS0" ],
-  [ "millonÈsimas", "AO0FP0" ],
-  [ "millonÈsimo", "AO0MS0" ],
-  [ "millonÈsimos", "AO0MP0" ],
-  [ "milmillonÈsima", "AO0FS0" ],
-  [ "milmillonÈsimas", "AO0FP0" ],
-  [ "milmillonÈsimo", "AO0MS0" ],
-  [ "milmillonÈsimos", "AO0MP0" ],
-  [ "mineral", "AQ0CS0" ],
-  [ "minerales", "AQ0CP0" ],
-  [ "mÌnima", "AQ0FS0" ],
-  [ "mÌnimas", "AQ0FP0" ],
-  [ "mÌnimo", "AQ0MS0" ],
-  [ "mÌnimos", "AQ0MP0" ],
-  [ "minoritaria", "AQ0FS0" ],
-  [ "minoritarias", "AQ0FP0" ],
-  [ "minoritario", "AQ0MS0" ],
-  [ "minoritarios", "AQ0MP0" ],
-  [ "minuciosa", "AQ0FS0" ],
-  [ "minuciosas", "AQ0FP0" ],
-  [ "minucioso", "AQ0MS0" ],
-  [ "minuciosos", "AQ0MP0" ],
-  [ "min˙scula", "AQ0FS0" ],
-  [ "min˙sculas", "AQ0FP0" ],
-  [ "min˙sculo", "AQ0MS0" ],
-  [ "min˙sculos", "AQ0MP0" ],
-  [ "miserable", "AQ0CS0" ],
-  [ "miserables", "AQ0CP0" ],
-  [ "mismÌsima", "AQ0FS0" ],
-  [ "mismÌsimas", "AQ0FP0" ],
-  [ "mismÌsimo", "AQ0MS0" ],
-  [ "mismÌsimos", "AQ0MP0" ],
-  [ "misteriosa", "AQ0FS0" ],
-  [ "misteriosas", "AQ0FP0" ],
-  [ "misterioso", "AQ0MS0" ],
-  [ "misteriosos", "AQ0MP0" ],
-  [ "mÌtica", "AQ0FS0" ],
-  [ "mÌticas", "AQ0FP0" ],
-  [ "mÌtico", "AQ0MS0" ],
-  [ "mÌticos", "AQ0MP0" ],
-  [ "mixta", "AQ0FS0" ],
-  [ "mixtas", "AQ0FP0" ],
-  [ "mixto", "AQ0MS0" ],
-  [ "mixtos", "AQ0MP0" ],
-  [ "moderada", "AQ0FSP" ],
-  [ "moderadas", "AQ0FPP" ],
-  [ "moderado", "AQ0MSP" ],
-  [ "moderados", "AQ0MPP" ],
-  [ "moderna", "AQ0FS0" ],
-  [ "modernas", "AQ0FP0" ],
-  [ "modernista", "AQ0CS0" ],
-  [ "modernistas", "AQ0CP0" ],
-  [ "moderno", "AQ0MS0" ],
-  [ "modernos", "AQ0MP0" ],
-  [ "modesta", "AQ0FS0" ],
-  [ "modestas", "AQ0FP0" ],
-  [ "modesto", "AQ0MS0" ],
-  [ "modestos", "AQ0MP0" ],
-  [ "molesta", "AQ0FS0" ],
-  [ "molestas", "AQ0FP0" ],
-  [ "molesto", "AQ0MS0" ],
-  [ "molestos", "AQ0MP0" ],
-  [ "moment·nea", "AQ0FS0" ],
-  [ "moment·neas", "AQ0FP0" ],
-  [ "moment·neo", "AQ0MS0" ],
-  [ "moment·neos", "AQ0MP0" ],
-  [ "monetaria", "AQ0FS0" ],
-  [ "monetarias", "AQ0FP0" ],
-  [ "monetario", "AQ0MS0" ],
-  [ "monetarios", "AQ0MP0" ],
-  [ "monogr·fica", "AQ0FS0" ],
-  [ "monogr·ficas", "AQ0FP0" ],
-  [ "monogr·fico", "AQ0MS0" ],
-  [ "monogr·ficos", "AQ0MP0" ],
-  [ "montaÒera", "AQ0FS0" ],
-  [ "montaÒeras", "AQ0FP0" ],
-  [ "montaÒero", "AQ0MS0" ],
-  [ "montaÒeros", "AQ0MP0" ],
-  [ "montaÒosa", "AQ0FS0" ],
-  [ "montaÒosas", "AQ0FP0" ],
-  [ "montaÒoso", "AQ0MS0" ],
-  [ "montaÒosos", "AQ0MP0" ],
-  [ "monumental", "AQ0CS0" ],
-  [ "monumentales", "AQ0CP0" ],
-  [ "morada", "AQ0FSP" ],
-  [ "moradas", "AQ0FPP" ],
-  [ "morado", "AQ0MSP" ],
-  [ "morados", "AQ0MPP" ],
-  [ "moral", "AQ0CS0" ],
-  [ "morales", "AQ0CP0" ],
-  [ "morena", "AQ0FS0" ],
-  [ "morenas", "AQ0FP0" ],
-  [ "moreno", "AQ0MS0" ],
-  [ "morenos", "AQ0MP0" ],
-  [ "morfolÛgica", "AQ0FS0" ],
-  [ "morfolÛgicas", "AQ0FP0" ],
-  [ "morfolÛgico", "AQ0MS0" ],
-  [ "morfolÛgicos", "AQ0MP0" ],
-  [ "mortal", "AQ0CS0" ],
-  [ "mortales", "AQ0CP0" ],
-  [ "motor", "AQ0CS0" ],
-  [ "motores", "AQ0CP0" ],
-  [ "motu_proprio", "AQ0CN0" ],
-  [ "mÛvil", "AQ0CS0" ],
-  [ "mÛviles", "AQ0CP0" ],
-  [ "muchÌsima", "AQ0FS0" ],
-  [ "muchÌsimas", "AQ0FP0" ],
-  [ "muchÌsimo", "AQ0MS0" ],
-  [ "muchÌsimos", "AQ0MP0" ],
-  [ "muda", "AQ0FS0" ],
-  [ "mudas", "AQ0FP0" ],
-  [ "mudo", "AQ0MS0" ],
-  [ "mudos", "AQ0MP0" ],
-  [ "muerta", "AQ0FSP" ],
-  [ "muertas", "AQ0FPP" ],
-  [ "muerto", "AQ0MSP" ],
-  [ "muertos", "AQ0MPP" ],
-  [ "m˙ltiple", "AQ0CS0" ],
-  [ "m˙ltiples", "AQ0CP0" ],
-  [ "mundial", "AQ0CS0" ],
-  [ "mundiales", "AQ0CP0" ],
-  [ "municipal", "AQ0CS0" ],
-  [ "municipales", "AQ0CP0" ],
-  [ "mural", "AQ0CS0" ],
-  [ "murales", "AQ0CP0" ],
-  [ "musical", "AQ0CS0" ],
-  [ "musicales", "AQ0CP0" ],
-  [ "musulm·n", "AQ0MS0" ],
-  [ "musulmana", "AQ0FS0" ],
-  [ "musulmanas", "AQ0FP0" ],
-  [ "musulmanes", "AQ0MP0" ],
-  [ "mutua", "AQ0FS0" ],
-  [ "mutuas", "AQ0FP0" ],
-  [ "mutuo", "AQ0MS0" ],
-  [ "mutuos", "AQ0MP0" ]
+  [
+    "luminosos",
+    "AQ0MP0"
+  ],
+  [
+    "macho",
+    "AQ0MS0"
+  ],
+  [
+    "machos",
+    "AQ0MP0"
+  ],
+  [
+    "madridista",
+    "AQ0CS0"
+  ],
+  [
+    "madridistas",
+    "AQ0CP0"
+  ],
+  [
+    "madrile√±a",
+    "AQ0FS0"
+  ],
+  [
+    "madrile√±as",
+    "AQ0FP0"
+  ],
+  [
+    "madrile√±o",
+    "AQ0MS0"
+  ],
+  [
+    "madrile√±os",
+    "AQ0MP0"
+  ],
+  [
+    "madura",
+    "AQ0FS0"
+  ],
+  [
+    "maduras",
+    "AQ0FP0"
+  ],
+  [
+    "maduro",
+    "AQ0MS0"
+  ],
+  [
+    "maduros",
+    "AQ0MP0"
+  ],
+  [
+    "m√°gica",
+    "AQ0FS0"
+  ],
+  [
+    "m√°gicas",
+    "AQ0FP0"
+  ],
+  [
+    "m√°gico",
+    "AQ0MS0"
+  ],
+  [
+    "m√°gicos",
+    "AQ0MP0"
+  ],
+  [
+    "magn√≠fica",
+    "AQ0FS0"
+  ],
+  [
+    "magn√≠ficas",
+    "AQ0FP0"
+  ],
+  [
+    "magn√≠fico",
+    "AQ0MS0"
+  ],
+  [
+    "magn√≠ficos",
+    "AQ0MP0"
+  ],
+  [
+    "mala",
+    "AQ0FS0"
+  ],
+  [
+    "malas",
+    "AQ0FP0"
+  ],
+  [
+    "maldita",
+    "AQ0FS0"
+  ],
+  [
+    "malditas",
+    "AQ0FP0"
+  ],
+  [
+    "maldito",
+    "AQ0MS0"
+  ],
+  [
+    "malditos",
+    "AQ0MP0"
+  ],
+  [
+    "mallorqu√≠n",
+    "AQ0MS0"
+  ],
+  [
+    "mallorquina",
+    "AQ0FS0"
+  ],
+  [
+    "mallorquinas",
+    "AQ0FP0"
+  ],
+  [
+    "mallorquines",
+    "AQ0MP0"
+  ],
+  [
+    "malo",
+    "AQ0MS0"
+  ],
+  [
+    "malos",
+    "AQ0MP0"
+  ],
+  [
+    "manifiesta",
+    "AQ0FS0"
+  ],
+  [
+    "manifiestas",
+    "AQ0FP0"
+  ],
+  [
+    "manifiesto",
+    "AQ0MS0"
+  ],
+  [
+    "manifiestos",
+    "AQ0MP0"
+  ],
+  [
+    "manual",
+    "AQ0CS0"
+  ],
+  [
+    "manuales",
+    "AQ0CP0"
+  ],
+  [
+    "maravillosa",
+    "AQ0FS0"
+  ],
+  [
+    "maravillosas",
+    "AQ0FP0"
+  ],
+  [
+    "maravilloso",
+    "AQ0MS0"
+  ],
+  [
+    "maravillosos",
+    "AQ0MP0"
+  ],
+  [
+    "marcada",
+    "AQ0FSP"
+  ],
+  [
+    "marcadas",
+    "AQ0FPP"
+  ],
+  [
+    "marcado",
+    "AQ0MSP"
+  ],
+  [
+    "marcados",
+    "AQ0MPP"
+  ],
+  [
+    "marginal",
+    "AQ0CS0"
+  ],
+  [
+    "marginales",
+    "AQ0CP0"
+  ],
+  [
+    "mariana",
+    "AQ0FS0"
+  ],
+  [
+    "marianas",
+    "AQ0FP0"
+  ],
+  [
+    "mariano",
+    "AQ0MS0"
+  ],
+  [
+    "marianos",
+    "AQ0MP0"
+  ],
+  [
+    "marina",
+    "AQ0FS0"
+  ],
+  [
+    "marinas",
+    "AQ0FP0"
+  ],
+  [
+    "marino",
+    "AQ0MS0"
+  ],
+  [
+    "marinos",
+    "AQ0MP0"
+  ],
+  [
+    "mar√≠tima",
+    "AQ0FS0"
+  ],
+  [
+    "mar√≠timas",
+    "AQ0FP0"
+  ],
+  [
+    "mar√≠timo",
+    "AQ0MS0"
+  ],
+  [
+    "mar√≠timos",
+    "AQ0MP0"
+  ],
+  [
+    "marr√≥n",
+    "AQ0MS0"
+  ],
+  [
+    "marrones",
+    "AQ0MP0"
+  ],
+  [
+    "marxista",
+    "AQ0CS0"
+  ],
+  [
+    "marxistas",
+    "AQ0CP0"
+  ],
+  [
+    "masculina",
+    "AQ0FS0"
+  ],
+  [
+    "masculinas",
+    "AQ0FP0"
+  ],
+  [
+    "masculino",
+    "AQ0MS0"
+  ],
+  [
+    "masculinos",
+    "AQ0MP0"
+  ],
+  [
+    "masiva",
+    "AQ0FS0"
+  ],
+  [
+    "masivas",
+    "AQ0FP0"
+  ],
+  [
+    "masivo",
+    "AQ0MS0"
+  ],
+  [
+    "masivos",
+    "AQ0MP0"
+  ],
+  [
+    "mate",
+    "AQ0CS0"
+  ],
+  [
+    "matem√°tica",
+    "AQ0FS0"
+  ],
+  [
+    "matem√°ticas",
+    "AQ0FP0"
+  ],
+  [
+    "matem√°tico",
+    "AQ0MS0"
+  ],
+  [
+    "matem√°ticos",
+    "AQ0MP0"
+  ],
+  [
+    "material",
+    "AQ0CS0"
+  ],
+  [
+    "materiales",
+    "AQ0CP0"
+  ],
+  [
+    "materna",
+    "AQ0FS0"
+  ],
+  [
+    "maternas",
+    "AQ0FP0"
+  ],
+  [
+    "materno",
+    "AQ0MS0"
+  ],
+  [
+    "maternos",
+    "AQ0MP0"
+  ],
+  [
+    "mates",
+    "AQ0CP0"
+  ],
+  [
+    "m√°xima",
+    "AQ0FS0"
+  ],
+  [
+    "m√°ximas",
+    "AQ0FP0"
+  ],
+  [
+    "m√°ximo",
+    "AQ0MS0"
+  ],
+  [
+    "m√°ximos",
+    "AQ0MP0"
+  ],
+  [
+    "mayor",
+    "AQ0CS0"
+  ],
+  [
+    "mayores",
+    "AQ0CP0"
+  ],
+  [
+    "mayoritaria",
+    "AQ0FS0"
+  ],
+  [
+    "mayoritarias",
+    "AQ0FP0"
+  ],
+  [
+    "mayoritario",
+    "AQ0MS0"
+  ],
+  [
+    "mayoritarios",
+    "AQ0MP0"
+  ],
+  [
+    "mec√°nica",
+    "AQ0FS0"
+  ],
+  [
+    "mec√°nicas",
+    "AQ0FP0"
+  ],
+  [
+    "mec√°nico",
+    "AQ0MS0"
+  ],
+  [
+    "mec√°nicos",
+    "AQ0MP0"
+  ],
+  [
+    "media",
+    "AQ0FS0"
+  ],
+  [
+    "mediana",
+    "AQ0FS0"
+  ],
+  [
+    "medianas",
+    "AQ0FP0"
+  ],
+  [
+    "mediano",
+    "AQ0MS0"
+  ],
+  [
+    "medianos",
+    "AQ0MP0"
+  ],
+  [
+    "medias",
+    "AQ0FP0"
+  ],
+  [
+    "m√©dica",
+    "AQ0FS0"
+  ],
+  [
+    "m√©dicas",
+    "AQ0FP0"
+  ],
+  [
+    "m√©dico",
+    "AQ0MS0"
+  ],
+  [
+    "m√©dicos",
+    "AQ0MP0"
+  ],
+  [
+    "medieval",
+    "AQ0CS0"
+  ],
+  [
+    "medievales",
+    "AQ0CP0"
+  ],
+  [
+    "medio",
+    "AQ0MS0"
+  ],
+  [
+    "mediocre",
+    "AQ0CS0"
+  ],
+  [
+    "mediocres",
+    "AQ0CP0"
+  ],
+  [
+    "medios",
+    "AQ0MP0"
+  ],
+  [
+    "mediterr√°nea",
+    "AQ0FS0"
+  ],
+  [
+    "mediterr√°neas",
+    "AQ0FP0"
+  ],
+  [
+    "mediterr√°neo",
+    "AQ0MS0"
+  ],
+  [
+    "mediterr√°neos",
+    "AQ0MP0"
+  ],
+  [
+    "mejor",
+    "AQCCS0"
+  ],
+  [
+    "mejores",
+    "AQCCP0"
+  ],
+  [
+    "melanc√≥lica",
+    "AQ0FS0"
+  ],
+  [
+    "melanc√≥licas",
+    "AQ0FP0"
+  ],
+  [
+    "melanc√≥lico",
+    "AQ0MS0"
+  ],
+  [
+    "melanc√≥licos",
+    "AQ0MP0"
+  ],
+  [
+    "menor",
+    "AQ0CS0"
+  ],
+  [
+    "menores",
+    "AQ0CP0"
+  ],
+  [
+    "mensurable",
+    "AQ0CS0"
+  ],
+  [
+    "mensurables",
+    "AQ0CP0"
+  ],
+  [
+    "mental",
+    "AQ0CS0"
+  ],
+  [
+    "mentales",
+    "AQ0CP0"
+  ],
+  [
+    "menuda",
+    "AQ0FS0"
+  ],
+  [
+    "menudas",
+    "AQ0FP0"
+  ],
+  [
+    "menudo",
+    "AQ0MS0"
+  ],
+  [
+    "menudos",
+    "AQ0MP0"
+  ],
+  [
+    "mera",
+    "AQ0FS0"
+  ],
+  [
+    "meras",
+    "AQ0FP0"
+  ],
+  [
+    "mercantil",
+    "AQ0CS0"
+  ],
+  [
+    "mercantiles",
+    "AQ0CP0"
+  ],
+  [
+    "meridional",
+    "AQ0CS0"
+  ],
+  [
+    "meridionales",
+    "AQ0CP0"
+  ],
+  [
+    "mero",
+    "AQ0MS0"
+  ],
+  [
+    "meros",
+    "AQ0MP0"
+  ],
+  [
+    "metaf√°sica",
+    "AQ0FS0"
+  ],
+  [
+    "metaf√°sicas",
+    "AQ0FP0"
+  ],
+  [
+    "metaf√°sico",
+    "AQ0MS0"
+  ],
+  [
+    "metaf√°sicos",
+    "AQ0MP0"
+  ],
+  [
+    "met√°lica",
+    "AQ0FS0"
+  ],
+  [
+    "met√°licas",
+    "AQ0FP0"
+  ],
+  [
+    "met√°lico",
+    "AQ0MS0"
+  ],
+  [
+    "met√°licos",
+    "AQ0MP0"
+  ],
+  [
+    "metodol√≥gica",
+    "AQ0FS0"
+  ],
+  [
+    "metodol√≥gicas",
+    "AQ0FP0"
+  ],
+  [
+    "metodol√≥gico",
+    "AQ0MS0"
+  ],
+  [
+    "metodol√≥gicos",
+    "AQ0MP0"
+  ],
+  [
+    "mexicana",
+    "AQ0FS0"
+  ],
+  [
+    "mexicanas",
+    "AQ0FP0"
+  ],
+  [
+    "mexicano",
+    "AQ0MS0"
+  ],
+  [
+    "mexicanos",
+    "AQ0MP0"
+  ],
+  [
+    "migratoria",
+    "AQ0FS0"
+  ],
+  [
+    "migratorias",
+    "AQ0FP0"
+  ],
+  [
+    "migratorio",
+    "AQ0MS0"
+  ],
+  [
+    "migratorios",
+    "AQ0MP0"
+  ],
+  [
+    "milagrosa",
+    "AQ0FS0"
+  ],
+  [
+    "milagrosas",
+    "AQ0FP0"
+  ],
+  [
+    "milagroso",
+    "AQ0MS0"
+  ],
+  [
+    "milagrosos",
+    "AQ0MP0"
+  ],
+  [
+    "mil√©sima",
+    "AO0FS0"
+  ],
+  [
+    "mil√©simas",
+    "AO0FP0"
+  ],
+  [
+    "mil√©simo",
+    "AO0MS0"
+  ],
+  [
+    "mil√©simos",
+    "AO0MP0"
+  ],
+  [
+    "militar",
+    "AQ0CS0"
+  ],
+  [
+    "militares",
+    "AQ0CP0"
+  ],
+  [
+    "millon√©sima",
+    "AO0FS0"
+  ],
+  [
+    "millon√©simas",
+    "AO0FP0"
+  ],
+  [
+    "millon√©simo",
+    "AO0MS0"
+  ],
+  [
+    "millon√©simos",
+    "AO0MP0"
+  ],
+  [
+    "milmillon√©sima",
+    "AO0FS0"
+  ],
+  [
+    "milmillon√©simas",
+    "AO0FP0"
+  ],
+  [
+    "milmillon√©simo",
+    "AO0MS0"
+  ],
+  [
+    "milmillon√©simos",
+    "AO0MP0"
+  ],
+  [
+    "mineral",
+    "AQ0CS0"
+  ],
+  [
+    "minerales",
+    "AQ0CP0"
+  ],
+  [
+    "m√≠nima",
+    "AQ0FS0"
+  ],
+  [
+    "m√≠nimas",
+    "AQ0FP0"
+  ],
+  [
+    "m√≠nimo",
+    "AQ0MS0"
+  ],
+  [
+    "m√≠nimos",
+    "AQ0MP0"
+  ],
+  [
+    "minoritaria",
+    "AQ0FS0"
+  ],
+  [
+    "minoritarias",
+    "AQ0FP0"
+  ],
+  [
+    "minoritario",
+    "AQ0MS0"
+  ],
+  [
+    "minoritarios",
+    "AQ0MP0"
+  ],
+  [
+    "minuciosa",
+    "AQ0FS0"
+  ],
+  [
+    "minuciosas",
+    "AQ0FP0"
+  ],
+  [
+    "minucioso",
+    "AQ0MS0"
+  ],
+  [
+    "minuciosos",
+    "AQ0MP0"
+  ],
+  [
+    "min√∫scula",
+    "AQ0FS0"
+  ],
+  [
+    "min√∫sculas",
+    "AQ0FP0"
+  ],
+  [
+    "min√∫sculo",
+    "AQ0MS0"
+  ],
+  [
+    "min√∫sculos",
+    "AQ0MP0"
+  ],
+  [
+    "miserable",
+    "AQ0CS0"
+  ],
+  [
+    "miserables",
+    "AQ0CP0"
+  ],
+  [
+    "mism√≠sima",
+    "AQ0FS0"
+  ],
+  [
+    "mism√≠simas",
+    "AQ0FP0"
+  ],
+  [
+    "mism√≠simo",
+    "AQ0MS0"
+  ],
+  [
+    "mism√≠simos",
+    "AQ0MP0"
+  ],
+  [
+    "misteriosa",
+    "AQ0FS0"
+  ],
+  [
+    "misteriosas",
+    "AQ0FP0"
+  ],
+  [
+    "misterioso",
+    "AQ0MS0"
+  ],
+  [
+    "misteriosos",
+    "AQ0MP0"
+  ],
+  [
+    "m√≠tica",
+    "AQ0FS0"
+  ],
+  [
+    "m√≠ticas",
+    "AQ0FP0"
+  ],
+  [
+    "m√≠tico",
+    "AQ0MS0"
+  ],
+  [
+    "m√≠ticos",
+    "AQ0MP0"
+  ],
+  [
+    "mixta",
+    "AQ0FS0"
+  ],
+  [
+    "mixtas",
+    "AQ0FP0"
+  ],
+  [
+    "mixto",
+    "AQ0MS0"
+  ],
+  [
+    "mixtos",
+    "AQ0MP0"
+  ],
+  [
+    "moderada",
+    "AQ0FSP"
+  ],
+  [
+    "moderadas",
+    "AQ0FPP"
+  ],
+  [
+    "moderado",
+    "AQ0MSP"
+  ],
+  [
+    "moderados",
+    "AQ0MPP"
+  ],
+  [
+    "moderna",
+    "AQ0FS0"
+  ],
+  [
+    "modernas",
+    "AQ0FP0"
+  ],
+  [
+    "modernista",
+    "AQ0CS0"
+  ],
+  [
+    "modernistas",
+    "AQ0CP0"
+  ],
+  [
+    "moderno",
+    "AQ0MS0"
+  ],
+  [
+    "modernos",
+    "AQ0MP0"
+  ],
+  [
+    "modesta",
+    "AQ0FS0"
+  ],
+  [
+    "modestas",
+    "AQ0FP0"
+  ],
+  [
+    "modesto",
+    "AQ0MS0"
+  ],
+  [
+    "modestos",
+    "AQ0MP0"
+  ],
+  [
+    "molesta",
+    "AQ0FS0"
+  ],
+  [
+    "molestas",
+    "AQ0FP0"
+  ],
+  [
+    "molesto",
+    "AQ0MS0"
+  ],
+  [
+    "molestos",
+    "AQ0MP0"
+  ],
+  [
+    "moment√°nea",
+    "AQ0FS0"
+  ],
+  [
+    "moment√°neas",
+    "AQ0FP0"
+  ],
+  [
+    "moment√°neo",
+    "AQ0MS0"
+  ],
+  [
+    "moment√°neos",
+    "AQ0MP0"
+  ],
+  [
+    "monetaria",
+    "AQ0FS0"
+  ],
+  [
+    "monetarias",
+    "AQ0FP0"
+  ],
+  [
+    "monetario",
+    "AQ0MS0"
+  ],
+  [
+    "monetarios",
+    "AQ0MP0"
+  ],
+  [
+    "monogr√°fica",
+    "AQ0FS0"
+  ],
+  [
+    "monogr√°ficas",
+    "AQ0FP0"
+  ],
+  [
+    "monogr√°fico",
+    "AQ0MS0"
+  ],
+  [
+    "monogr√°ficos",
+    "AQ0MP0"
+  ],
+  [
+    "monta√±era",
+    "AQ0FS0"
+  ],
+  [
+    "monta√±eras",
+    "AQ0FP0"
+  ],
+  [
+    "monta√±ero",
+    "AQ0MS0"
+  ],
+  [
+    "monta√±eros",
+    "AQ0MP0"
+  ],
+  [
+    "monta√±osa",
+    "AQ0FS0"
+  ],
+  [
+    "monta√±osas",
+    "AQ0FP0"
+  ],
+  [
+    "monta√±oso",
+    "AQ0MS0"
+  ],
+  [
+    "monta√±osos",
+    "AQ0MP0"
+  ],
+  [
+    "monumental",
+    "AQ0CS0"
+  ],
+  [
+    "monumentales",
+    "AQ0CP0"
+  ],
+  [
+    "morada",
+    "AQ0FSP"
+  ],
+  [
+    "moradas",
+    "AQ0FPP"
+  ],
+  [
+    "morado",
+    "AQ0MSP"
+  ],
+  [
+    "morados",
+    "AQ0MPP"
+  ],
+  [
+    "moral",
+    "AQ0CS0"
+  ],
+  [
+    "morales",
+    "AQ0CP0"
+  ],
+  [
+    "morena",
+    "AQ0FS0"
+  ],
+  [
+    "morenas",
+    "AQ0FP0"
+  ],
+  [
+    "moreno",
+    "AQ0MS0"
+  ],
+  [
+    "morenos",
+    "AQ0MP0"
+  ],
+  [
+    "morfol√≥gica",
+    "AQ0FS0"
+  ],
+  [
+    "morfol√≥gicas",
+    "AQ0FP0"
+  ],
+  [
+    "morfol√≥gico",
+    "AQ0MS0"
+  ],
+  [
+    "morfol√≥gicos",
+    "AQ0MP0"
+  ],
+  [
+    "mortal",
+    "AQ0CS0"
+  ],
+  [
+    "mortales",
+    "AQ0CP0"
+  ],
+  [
+    "motor",
+    "AQ0CS0"
+  ],
+  [
+    "motores",
+    "AQ0CP0"
+  ],
+  [
+    "motu_proprio",
+    "AQ0CN0"
+  ],
+  [
+    "m√≥vil",
+    "AQ0CS0"
+  ],
+  [
+    "m√≥viles",
+    "AQ0CP0"
+  ],
+  [
+    "much√≠sima",
+    "AQ0FS0"
+  ],
+  [
+    "much√≠simas",
+    "AQ0FP0"
+  ],
+  [
+    "much√≠simo",
+    "AQ0MS0"
+  ],
+  [
+    "much√≠simos",
+    "AQ0MP0"
+  ],
+  [
+    "muda",
+    "AQ0FS0"
+  ],
+  [
+    "mudas",
+    "AQ0FP0"
+  ],
+  [
+    "mudo",
+    "AQ0MS0"
+  ],
+  [
+    "mudos",
+    "AQ0MP0"
+  ],
+  [
+    "muerta",
+    "AQ0FSP"
+  ],
+  [
+    "muertas",
+    "AQ0FPP"
+  ],
+  [
+    "muerto",
+    "AQ0MSP"
+  ],
+  [
+    "muertos",
+    "AQ0MPP"
+  ],
+  [
+    "m√∫ltiple",
+    "AQ0CS0"
+  ],
+  [
+    "m√∫ltiples",
+    "AQ0CP0"
+  ],
+  [
+    "mundial",
+    "AQ0CS0"
+  ],
+  [
+    "mundiales",
+    "AQ0CP0"
+  ],
+  [
+    "municipal",
+    "AQ0CS0"
+  ],
+  [
+    "municipales",
+    "AQ0CP0"
+  ],
+  [
+    "mural",
+    "AQ0CS0"
+  ],
+  [
+    "murales",
+    "AQ0CP0"
+  ],
+  [
+    "musical",
+    "AQ0CS0"
+  ],
+  [
+    "musicales",
+    "AQ0CP0"
+  ],
+  [
+    "musulm√°n",
+    "AQ0MS0"
+  ],
+  [
+    "musulmana",
+    "AQ0FS0"
+  ],
+  [
+    "musulmanas",
+    "AQ0FP0"
+  ],
+  [
+    "musulmanes",
+    "AQ0MP0"
+  ],
+  [
+    "mutua",
+    "AQ0FS0"
+  ],
+  [
+    "mutuas",
+    "AQ0FP0"
+  ],
+  [
+    "mutuo",
+    "AQ0MS0"
+  ],
+  [
+    "mutuos",
+    "AQ0MP0"
+  ]
 ]

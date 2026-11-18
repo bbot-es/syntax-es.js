@@ -1,404 +1,1610 @@
 [
-  [ "a muerte", "AQ0CN0" ],
-  [ "a primera sangre", "AQ0CN0" ],
-  [ "abierta", "AQ0FSP" ],
-  [ "abiertas", "AQ0FPP" ],
-  [ "abierto", "AQ0MSP" ],
-  [ "abiertos", "AQ0MPP" ],
-  [ "abrumador", "AQ0MS0" ],
-  [ "abrumadora", "AQ0FS0" ],
-  [ "abrumadoras", "AQ0FP0" ],
-  [ "abrumadores", "AQ0MP0" ],
-  [ "abrupta", "AQ0FS0" ],
-  [ "abruptas", "AQ0FP0" ],
-  [ "abrupto", "AQ0MS0" ],
-  [ "abruptos", "AQ0MP0" ],
-  [ "absoluta", "AQ0FS0" ],
-  [ "absolutas", "AQ0FP0" ],
-  [ "absoluto", "AQ0MS0" ],
-  [ "absolutos", "AQ0MP0" ],
-  [ "abstracta", "AQ0FS0" ],
-  [ "abstractas", "AQ0FP0" ],
-  [ "abstracto", "AQ0MS0" ],
-  [ "abstractos", "AQ0MP0" ],
-  [ "absurda", "AQ0FS0" ],
-  [ "absurdas", "AQ0FP0" ],
-  [ "absurdo", "AQ0MS0" ],
-  [ "absurdos", "AQ0MP0" ],
-  [ "abundante", "AQ0CS0" ],
-  [ "abundantes", "AQ0CP0" ],
-  [ "abundosa", "AQ0FS0" ],
-  [ "abundosas", "AQ0FP0" ],
-  [ "abundoso", "AQ0MS0" ],
-  [ "abundosos", "AQ0MP0" ],
-  [ "acadÈmica", "AQ0FS0" ],
-  [ "acadÈmicas", "AQ0FP0" ],
-  [ "acadÈmico", "AQ0MS0" ],
-  [ "acadÈmicos", "AQ0MP0" ],
-  [ "aceptable", "AQ0CS0" ],
-  [ "aceptables", "AQ0CP0" ],
-  [ "acertada", "AQ0FSP" ],
-  [ "acertadas", "AQ0FPP" ],
-  [ "acertado", "AQ0MSP" ],
-  [ "acertados", "AQ0MPP" ],
-  [ "·cida", "AQ0FS0" ],
-  [ "·cidas", "AQ0FP0" ],
-  [ "·cido", "AQ0MS0" ],
-  [ "·cidos", "AQ0MP0" ],
-  [ "activa", "AQ0FS0" ],
-  [ "activas", "AQ0FP0" ],
-  [ "activo", "AQ0MS0" ],
-  [ "activos", "AQ0MP0" ],
-  [ "actual", "AQ0CS0" ],
-  [ "actuales", "AQ0CP0" ],
-  [ "acuosa", "AQ0FS0" ],
-  [ "acuosas", "AQ0FP0" ],
-  [ "acuoso", "AQ0MS0" ],
-  [ "acuosos", "AQ0MP0" ],
-  [ "adecuada", "AQ0FSP" ],
-  [ "adecuadas", "AQ0FPP" ],
-  [ "adecuado", "AQ0MSP" ],
-  [ "adecuados", "AQ0MPP" ],
-  [ "adicional", "AQ0CS0" ],
-  [ "adicionales", "AQ0CP0" ],
-  [ "administrativa", "AQ0FS0" ],
-  [ "administrativas", "AQ0FP0" ],
-  [ "administrativo", "AQ0MS0" ],
-  [ "administrativos", "AQ0MP0" ],
-  [ "admirable", "AQ0CS0" ],
-  [ "admirables", "AQ0CP0" ],
-  [ "adolescente", "AQ0CS0" ],
-  [ "adolescentes", "AQ0CP0" ],
-  [ "aÈrea", "AQ0FS0" ],
-  [ "aÈreas", "AQ0FP0" ],
-  [ "aÈreo", "AQ0MS0" ],
-  [ "aÈreos", "AQ0MP0" ],
-  [ "afectiva", "AQ0FS0" ],
-  [ "afectivas", "AQ0FP0" ],
-  [ "afectivo", "AQ0MS0" ],
-  [ "afectivos", "AQ0MP0" ],
-  [ "af·n", "AQ0MS0" ],
-  [ "afines", "AQ0CP0" ],
-  [ "africana", "AQ0FS0" ],
-  [ "africanas", "AQ0FP0" ],
-  [ "africano", "AQ0MS0" ],
-  [ "africanos", "AQ0MP0" ],
-  [ "·gil", "AQ0CS0" ],
-  [ "·giles", "AQ0CP0" ],
-  [ "agradable", "AQ0CS0" ],
-  [ "agradables", "AQ0CP0" ],
-  [ "agraria", "AQ0FS0" ],
-  [ "agrarias", "AQ0FP0" ],
-  [ "agrario", "AQ0MS0" ],
-  [ "agrarios", "AQ0MP0" ],
-  [ "agresiva", "AQ0FS0" ],
-  [ "agresivas", "AQ0FP0" ],
-  [ "agresivo", "AQ0MS0" ],
-  [ "agresivos", "AQ0MP0" ],
-  [ "agria", "AQ0FS0" ],
-  [ "agrias", "AQ0FP0" ],
-  [ "agrÌcola", "AQ0CS0" ],
-  [ "agrÌcolas", "AQ0CP0" ],
-  [ "agrio", "AQ0MS0" ],
-  [ "agrios", "AQ0MP0" ],
-  [ "aguda", "AQ0FS0" ],
-  [ "agudas", "AQ0FP0" ],
-  [ "agudo", "AQ0MS0" ],
-  [ "agudos", "AQ0MP0" ],
-  [ "aislada", "AQ0FSP" ],
-  [ "aisladas", "AQ0FPP" ],
-  [ "aislado", "AQ0MSP" ],
-  [ "aislados", "AQ0MPP" ],
-  [ "ajena", "AQ0FS0" ],
-  [ "ajenas", "AQ0FP0" ],
-  [ "ajeno", "AQ0MS0" ],
-  [ "ajenos", "AQ0MP0" ],
-  [ "alarmante", "AQ0CS0" ],
-  [ "alarmantes", "AQ0CP0" ],
-  [ "alcohÛlica", "AQ0FS0" ],
-  [ "alcohÛlicas", "AQ0FP0" ],
-  [ "alcohÛlico", "AQ0MS0" ],
-  [ "alcohÛlicos", "AQ0MP0" ],
-  [ "alegre", "AQ0CS0" ],
-  [ "alegres", "AQ0CP0" ],
-  [ "alejada", "AQ0FSP" ],
-  [ "alejadas", "AQ0FPP" ],
-  [ "alejado", "AQ0MSP" ],
-  [ "alejados", "AQ0MPP" ],
-  [ "alem·n", "AQ0MS0" ],
-  [ "alemana", "AQ0FS0" ],
-  [ "alemanas", "AQ0FP0" ],
-  [ "alemanes", "AQ0MP0" ],
-  [ "algebraica", "AQ0FS0" ],
-  [ "algebraicas", "AQ0FP0" ],
-  [ "algebraico", "AQ0MS0" ],
-  [ "algebraicos", "AQ0MP0" ],
-  [ "algodonera", "AQ0FS0" ],
-  [ "algodoneras", "AQ0FP0" ],
-  [ "algodonero", "AQ0MS0" ],
-  [ "algodoneros", "AQ0MP0" ],
-  [ "alimentaria", "AQ0FS0" ],
-  [ "alimentarias", "AQ0FP0" ],
-  [ "alimentario", "AQ0MS0" ],
-  [ "alimentarios", "AQ0MP0" ],
-  [ "alpina", "AQ0FS0" ],
-  [ "alpinas", "AQ0FP0" ],
-  [ "alpino", "AQ0MS0" ],
-  [ "alpinos", "AQ0MP0" ],
-  [ "alta", "AQ0FS0" ],
-  [ "altas", "AQ0FP0" ],
-  [ "alternativa", "AQ0FS0" ],
-  [ "alternativas", "AQ0FP0" ],
-  [ "alternativo", "AQ0MS0" ],
-  [ "alternativos", "AQ0MP0" ],
-  [ "altiva", "AQ0FS0" ],
-  [ "altivas", "AQ0FP0" ],
-  [ "altivo", "AQ0MS0" ],
-  [ "altivos", "AQ0MP0" ],
-  [ "alto", "AQ0MS0" ],
-  [ "altos", "AQ0MP0" ],
-  [ "aluvial", "AQ0CS0" ],
-  [ "aluviales", "AQ0CP0" ],
-  [ "amable", "AQ0CS0" ],
-  [ "amables", "AQ0CP0" ],
-  [ "amarga", "AQ0FS0" ],
-  [ "amargas", "AQ0FP0" ],
-  [ "amargo", "AQ0MS0" ],
-  [ "amargos", "AQ0MP0" ],
-  [ "amarilla", "AQ0FS0" ],
-  [ "amarillas", "AQ0FP0" ],
-  [ "amarillo", "AQ0MS0" ],
-  [ "amarillos", "AQ0MP0" ],
-  [ "ambiciosa", "AQ0FS0" ],
-  [ "ambiciosas", "AQ0FP0" ],
-  [ "ambicioso", "AQ0MS0" ],
-  [ "ambiciosos", "AQ0MP0" ],
-  [ "ambiental", "AQ0CS0" ],
-  [ "ambientales", "AQ0CP0" ],
-  [ "ambigua", "AQ0FS0" ],
-  [ "ambiguas", "AQ0FP0" ],
-  [ "ambiguo", "AQ0MS0" ],
-  [ "ambiguos", "AQ0MP0" ],
-  [ "americana", "AQ0FS0" ],
-  [ "americanas", "AQ0FP0" ],
-  [ "americano", "AQ0MS0" ],
-  [ "americanos", "AQ0MP0" ],
-  [ "amiga", "AQ0FS0" ],
-  [ "amigas", "AQ0FP0" ],
-  [ "amigo", "AQ0MS0" ],
-  [ "amigos", "AQ0MP0" ],
-  [ "amistosa", "AQ0FS0" ],
-  [ "amistosas", "AQ0FP0" ],
-  [ "amistoso", "AQ0MS0" ],
-  [ "amistosos", "AQ0MP0" ],
-  [ "amorosa", "AQ0FS0" ],
-  [ "amorosas", "AQ0FP0" ],
-  [ "amoroso", "AQ0MS0" ],
-  [ "amorosos", "AQ0MP0" ],
-  [ "amplia", "AQ0FS0" ],
-  [ "amplias", "AQ0FP0" ],
-  [ "amplio", "AQ0MS0" ],
-  [ "amplios", "AQ0MP0" ],
-  [ "an·loga", "AQ0FS0" ],
-  [ "an·logas", "AQ0FP0" ],
-  [ "an·logo", "AQ0MS0" ],
-  [ "an·logos", "AQ0MP0" ],
-  [ "ancha", "AQ0FS0" ],
-  [ "anchas", "AQ0FP0" ],
-  [ "ancho", "AQ0MS0" ],
-  [ "anchos", "AQ0MP0" ],
-  [ "andaluces", "AQ0MP0" ],
-  [ "andaluz", "AQ0MS0" ],
-  [ "andaluza", "AQ0FS0" ],
-  [ "andaluzas", "AQ0FP0" ],
-  [ "andorrana", "AQ0FS0" ],
-  [ "andorranas", "AQ0FP0" ],
-  [ "andorrano", "AQ0MS0" ],
-  [ "andorranos", "AQ0MP0" ],
-  [ "angustiosa", "AQ0FS0" ],
-  [ "angustiosas", "AQ0FP0" ],
-  [ "angustioso", "AQ0MS0" ],
-  [ "angustiosos", "AQ0MP0" ],
-  [ "an·mala", "AQ0FS0" ],
-  [ "an·malas", "AQ0FP0" ],
-  [ "an·malo", "AQ0MS0" ],
-  [ "an·malos", "AQ0MP0" ],
-  [ "an·nima", "AQ0FS0" ],
-  [ "an·nimas", "AQ0FP0" ],
-  [ "an·nimo", "AQ0MS0" ],
-  [ "an·nimos", "AQ0MP0" ],
-  [ "anormal", "AQ0CS0" ],
-  [ "anormales", "AQ0CP0" ],
-  [ "ansiosa", "AQ0FS0" ],
-  [ "ansiosas", "AQ0FP0" ],
-  [ "ansioso", "AQ0MS0" ],
-  [ "ansiosos", "AQ0MP0" ],
-  [ "ant·rtica", "AQ0FS0" ],
-  [ "ant·rticas", "AQ0FP0" ],
-  [ "ant·rtico", "AQ0MS0" ],
-  [ "ant·rticos", "AQ0MP0" ],
-  [ "antepen˙ltima", "AO0FS0" ],
-  [ "antepen˙ltimas", "AO0FP0" ],
-  [ "antepen˙ltimo", "AO0MS0" ],
-  [ "antepen˙ltimos", "AO0MP0" ],
-  [ "anterior", "AQ0CS0" ],
-  [ "anteriores", "AQ0CP0" ],
-  [ "antigua", "AQ0FS0" ],
-  [ "antiguas", "AQ0FP0" ],
-  [ "antiguo", "AQ0MS0" ],
-  [ "antiguos", "AQ0MP0" ],
-  [ "anual", "AQ0CS0" ],
-  [ "anuales", "AQ0CP0" ],
-  [ "apacible", "AQ0CS0" ],
-  [ "apacibles", "AQ0CP0" ],
-  [ "aparente", "AQ0CS0" ],
-  [ "aparentes", "AQ0CP0" ],
-  [ "apasionante", "AQ0CS0" ],
-  [ "apasionantes", "AQ0CP0" ],
-  [ "aplicable", "AQ0CS0" ],
-  [ "aplicables", "AQ0CP0" ],
-  [ "aplicada", "AQ0FSP" ],
-  [ "aplicadas", "AQ0FPP" ],
-  [ "aplicado", "AQ0MSP" ],
-  [ "aplicados", "AQ0MPP" ],
-  [ "apropiada", "AQ0FSP" ],
-  [ "apropiadas", "AQ0FPP" ],
-  [ "apropiado", "AQ0MSP" ],
-  [ "apropiados", "AQ0MPP" ],
-  [ "aproximada", "AQ0FSP" ],
-  [ "aproximadas", "AQ0FPP" ],
-  [ "aproximado", "AQ0MSP" ],
-  [ "aproximados", "AQ0MPP" ],
-  [ "apuesta", "AQ0FS0" ],
-  [ "apuestas", "AQ0FP0" ],
-  [ "apuesto", "AQ0MS0" ],
-  [ "apuestos", "AQ0MP0" ],
-  [ "·rabe", "AQ0CS0" ],
-  [ "·rabes", "AQ0CP0" ],
-  [ "ar·biga", "AQ0FS0" ],
-  [ "ar·bigas", "AQ0FP0" ],
-  [ "ar·bigo", "AQ0MS0" ],
-  [ "ar·bigos", "AQ0MP0" ],
-  [ "arbÛrea", "AQ0FS0" ],
-  [ "arbÛreas", "AQ0FP0" ],
-  [ "arbÛreo", "AQ0MS0" ],
-  [ "arbÛreos", "AQ0MP0" ],
-  [ "arcaica", "AQ0FS0" ],
-  [ "arcaicas", "AQ0FP0" ],
-  [ "arcaico", "AQ0MS0" ],
-  [ "arcaicos", "AQ0MP0" ],
-  [ "ardiente", "AQ0CS0" ],
-  [ "ardientes", "AQ0CP0" ],
-  [ "arenosa", "AQ0FS0" ],
-  [ "arenosas", "AQ0FP0" ],
-  [ "arenoso", "AQ0MS0" ],
-  [ "arenosos", "AQ0MP0" ],
-  [ "argentina", "AQ0FS0" ],
-  [ "argentinas", "AQ0FP0" ],
-  [ "argentino", "AQ0MS0" ],
-  [ "argentinos", "AQ0MP0" ],
-  [ "·rida", "AQ0FS0" ],
-  [ "·ridas", "AQ0FP0" ],
-  [ "·rido", "AQ0MS0" ],
-  [ "·ridos", "AQ0MP0" ],
-  [ "arisca", "AQ0FS0" ],
-  [ "ariscas", "AQ0FP0" ],
-  [ "arisco", "AQ0MS0" ],
-  [ "ariscos", "AQ0MP0" ],
-  [ "aritmÈtica", "AQ0FS0" ],
-  [ "aritmÈticas", "AQ0FP0" ],
-  [ "aritmÈtico", "AQ0MS0" ],
-  [ "aritmÈticos", "AQ0MP0" ],
-  [ "arqueolÛgica", "AQ0FS0" ],
-  [ "arqueolÛgicas", "AQ0FP0" ],
-  [ "arqueolÛgico", "AQ0MS0" ],
-  [ "arqueolÛgicos", "AQ0MP0" ],
-  [ "artesanal", "AQ0CS0" ],
-  [ "artesanales", "AQ0CP0" ],
-  [ "·rtica", "AQ0FS0" ],
-  [ "·rticas", "AQ0FP0" ],
-  [ "·rtico", "AQ0MS0" ],
-  [ "·rticos", "AQ0MP0" ],
-  [ "artificial", "AQ0CS0" ],
-  [ "artificiales", "AQ0CP0" ],
-  [ "artÌstica", "AQ0FS0" ],
-  [ "artÌsticas", "AQ0FP0" ],
-  [ "artÌstico", "AQ0MS0" ],
-  [ "artÌsticos", "AQ0MP0" ],
-  [ "ascendente", "AQ0CS0" ],
-  [ "ascendentes", "AQ0CP0" ],
-  [ "asombrosa", "AQ0FS0" ],
-  [ "asombrosas", "AQ0FP0" ],
-  [ "asombroso", "AQ0MS0" ],
-  [ "asombrosos", "AQ0MP0" ],
-  [ "·spera", "AQ0FS0" ],
-  [ "·speras", "AQ0FP0" ],
-  [ "·spero", "AQ0MS0" ],
-  [ "·speros", "AQ0MP0" ],
-  [ "astuta", "AQ0FS0" ],
-  [ "astutas", "AQ0FP0" ],
-  [ "astuto", "AQ0MS0" ],
-  [ "astutos", "AQ0MP0" ],
-  [ "atenta", "AQ0FS0" ],
-  [ "atentas", "AQ0FP0" ],
-  [ "atento", "AQ0MS0" ],
-  [ "atentos", "AQ0MP0" ],
-  [ "atl·ntica", "AQ0FS0" ],
-  [ "atl·nticas", "AQ0FP0" ],
-  [ "atl·ntico", "AQ0MS0" ],
-  [ "atl·nticos", "AQ0MP0" ],
-  [ "atÛmica", "AQ0FS0" ],
-  [ "atÛmicas", "AQ0FP0" ],
-  [ "atÛmico", "AQ0MS0" ],
-  [ "atÛmicos", "AQ0MP0" ],
-  [ "·tona", "AQ0FS0" ],
-  [ "·tonas", "AQ0FP0" ],
-  [ "atÛnita", "AQ0FS0" ],
-  [ "atÛnitas", "AQ0FP0" ],
-  [ "atÛnito", "AQ0MS0" ],
-  [ "atÛnitos", "AQ0MP0" ],
-  [ "·tono", "AQ0MS0" ],
-  [ "·tonos", "AQ0MP0" ],
-  [ "atontada", "AQ0FSP" ],
-  [ "atontadas", "AQ0FPP" ],
-  [ "atontado", "AQ0MSP" ],
-  [ "atontados", "AQ0MPP" ],
-  [ "atractiva", "AQ0FS0" ],
-  [ "atractivas", "AQ0FP0" ],
-  [ "atractivo", "AQ0MS0" ],
-  [ "atractivos", "AQ0MP0" ],
-  [ "atribuible", "AQ0CS0" ],
-  [ "atribuibles", "AQ0CP0" ],
-  [ "atroces", "AQ0CP0" ],
-  [ "atroz", "AQ0CS0" ],
-  [ "audaces", "AQ0CP0" ],
-  [ "audaz", "AQ0CS0" ],
-  [ "ausente", "AQ0CS0" ],
-  [ "ausentes", "AQ0CP0" ],
-  [ "austral", "AQ0CS0" ],
-  [ "australes", "AQ0CP0" ],
-  [ "autÈntica", "AQ0FS0" ],
-  [ "autÈnticas", "AQ0FP0" ],
-  [ "autÈntico", "AQ0MS0" ],
-  [ "autÈnticos", "AQ0MP0" ],
-  [ "autÛctona", "AQ0FS0" ],
-  [ "autÛctonas", "AQ0FP0" ],
-  [ "autÛctono", "AQ0MS0" ],
-  [ "autÛctonos", "AQ0MP0" ],
-  [ "autom·tica", "AQ0FS0" ],
-  [ "autom·ticas", "AQ0FP0" ],
-  [ "autom·tico", "AQ0MS0" ],
-  [ "autom·ticos", "AQ0MP0" ],
-  [ "autÛnoma", "AQ0FS0" ],
-  [ "autÛnomas", "AQ0FP0" ],
-  [ "autonÛmica", "AQ0FS0" ],
-  [ "autonÛmicas", "AQ0FP0" ],
-  [ "autonÛmico", "AQ0MS0" ],
-  [ "autonÛmicos", "AQ0MP0" ],
-  [ "autÛnomo", "AQ0MS0" ],
-  [ "autÛnomos", "AQ0MP0" ],
-  [ "auxiliar", "AQ0CS0" ],
-  [ "auxiliares", "AQ0CP0" ],
-  [ "azul", "AQ0CS0" ],
-  [ "azules", "AQ0CP0" ]
+  [
+    "a muerte",
+    "AQ0CN0"
+  ],
+  [
+    "a primera sangre",
+    "AQ0CN0"
+  ],
+  [
+    "abierta",
+    "AQ0FSP"
+  ],
+  [
+    "abiertas",
+    "AQ0FPP"
+  ],
+  [
+    "abierto",
+    "AQ0MSP"
+  ],
+  [
+    "abiertos",
+    "AQ0MPP"
+  ],
+  [
+    "abrumador",
+    "AQ0MS0"
+  ],
+  [
+    "abrumadora",
+    "AQ0FS0"
+  ],
+  [
+    "abrumadoras",
+    "AQ0FP0"
+  ],
+  [
+    "abrumadores",
+    "AQ0MP0"
+  ],
+  [
+    "abrupta",
+    "AQ0FS0"
+  ],
+  [
+    "abruptas",
+    "AQ0FP0"
+  ],
+  [
+    "abrupto",
+    "AQ0MS0"
+  ],
+  [
+    "abruptos",
+    "AQ0MP0"
+  ],
+  [
+    "absoluta",
+    "AQ0FS0"
+  ],
+  [
+    "absolutas",
+    "AQ0FP0"
+  ],
+  [
+    "absoluto",
+    "AQ0MS0"
+  ],
+  [
+    "absolutos",
+    "AQ0MP0"
+  ],
+  [
+    "abstracta",
+    "AQ0FS0"
+  ],
+  [
+    "abstractas",
+    "AQ0FP0"
+  ],
+  [
+    "abstracto",
+    "AQ0MS0"
+  ],
+  [
+    "abstractos",
+    "AQ0MP0"
+  ],
+  [
+    "absurda",
+    "AQ0FS0"
+  ],
+  [
+    "absurdas",
+    "AQ0FP0"
+  ],
+  [
+    "absurdo",
+    "AQ0MS0"
+  ],
+  [
+    "absurdos",
+    "AQ0MP0"
+  ],
+  [
+    "abundante",
+    "AQ0CS0"
+  ],
+  [
+    "abundantes",
+    "AQ0CP0"
+  ],
+  [
+    "abundosa",
+    "AQ0FS0"
+  ],
+  [
+    "abundosas",
+    "AQ0FP0"
+  ],
+  [
+    "abundoso",
+    "AQ0MS0"
+  ],
+  [
+    "abundosos",
+    "AQ0MP0"
+  ],
+  [
+    "acad√©mica",
+    "AQ0FS0"
+  ],
+  [
+    "acad√©micas",
+    "AQ0FP0"
+  ],
+  [
+    "acad√©mico",
+    "AQ0MS0"
+  ],
+  [
+    "acad√©micos",
+    "AQ0MP0"
+  ],
+  [
+    "aceptable",
+    "AQ0CS0"
+  ],
+  [
+    "aceptables",
+    "AQ0CP0"
+  ],
+  [
+    "acertada",
+    "AQ0FSP"
+  ],
+  [
+    "acertadas",
+    "AQ0FPP"
+  ],
+  [
+    "acertado",
+    "AQ0MSP"
+  ],
+  [
+    "acertados",
+    "AQ0MPP"
+  ],
+  [
+    "√°cida",
+    "AQ0FS0"
+  ],
+  [
+    "√°cidas",
+    "AQ0FP0"
+  ],
+  [
+    "√°cido",
+    "AQ0MS0"
+  ],
+  [
+    "√°cidos",
+    "AQ0MP0"
+  ],
+  [
+    "activa",
+    "AQ0FS0"
+  ],
+  [
+    "activas",
+    "AQ0FP0"
+  ],
+  [
+    "activo",
+    "AQ0MS0"
+  ],
+  [
+    "activos",
+    "AQ0MP0"
+  ],
+  [
+    "actual",
+    "AQ0CS0"
+  ],
+  [
+    "actuales",
+    "AQ0CP0"
+  ],
+  [
+    "acuosa",
+    "AQ0FS0"
+  ],
+  [
+    "acuosas",
+    "AQ0FP0"
+  ],
+  [
+    "acuoso",
+    "AQ0MS0"
+  ],
+  [
+    "acuosos",
+    "AQ0MP0"
+  ],
+  [
+    "adecuada",
+    "AQ0FSP"
+  ],
+  [
+    "adecuadas",
+    "AQ0FPP"
+  ],
+  [
+    "adecuado",
+    "AQ0MSP"
+  ],
+  [
+    "adecuados",
+    "AQ0MPP"
+  ],
+  [
+    "adicional",
+    "AQ0CS0"
+  ],
+  [
+    "adicionales",
+    "AQ0CP0"
+  ],
+  [
+    "administrativa",
+    "AQ0FS0"
+  ],
+  [
+    "administrativas",
+    "AQ0FP0"
+  ],
+  [
+    "administrativo",
+    "AQ0MS0"
+  ],
+  [
+    "administrativos",
+    "AQ0MP0"
+  ],
+  [
+    "admirable",
+    "AQ0CS0"
+  ],
+  [
+    "admirables",
+    "AQ0CP0"
+  ],
+  [
+    "adolescente",
+    "AQ0CS0"
+  ],
+  [
+    "adolescentes",
+    "AQ0CP0"
+  ],
+  [
+    "a√©rea",
+    "AQ0FS0"
+  ],
+  [
+    "a√©reas",
+    "AQ0FP0"
+  ],
+  [
+    "a√©reo",
+    "AQ0MS0"
+  ],
+  [
+    "a√©reos",
+    "AQ0MP0"
+  ],
+  [
+    "afectiva",
+    "AQ0FS0"
+  ],
+  [
+    "afectivas",
+    "AQ0FP0"
+  ],
+  [
+    "afectivo",
+    "AQ0MS0"
+  ],
+  [
+    "afectivos",
+    "AQ0MP0"
+  ],
+  [
+    "af√°n",
+    "AQ0MS0"
+  ],
+  [
+    "afines",
+    "AQ0CP0"
+  ],
+  [
+    "africana",
+    "AQ0FS0"
+  ],
+  [
+    "africanas",
+    "AQ0FP0"
+  ],
+  [
+    "africano",
+    "AQ0MS0"
+  ],
+  [
+    "africanos",
+    "AQ0MP0"
+  ],
+  [
+    "√°gil",
+    "AQ0CS0"
+  ],
+  [
+    "√°giles",
+    "AQ0CP0"
+  ],
+  [
+    "agradable",
+    "AQ0CS0"
+  ],
+  [
+    "agradables",
+    "AQ0CP0"
+  ],
+  [
+    "agraria",
+    "AQ0FS0"
+  ],
+  [
+    "agrarias",
+    "AQ0FP0"
+  ],
+  [
+    "agrario",
+    "AQ0MS0"
+  ],
+  [
+    "agrarios",
+    "AQ0MP0"
+  ],
+  [
+    "agresiva",
+    "AQ0FS0"
+  ],
+  [
+    "agresivas",
+    "AQ0FP0"
+  ],
+  [
+    "agresivo",
+    "AQ0MS0"
+  ],
+  [
+    "agresivos",
+    "AQ0MP0"
+  ],
+  [
+    "agria",
+    "AQ0FS0"
+  ],
+  [
+    "agrias",
+    "AQ0FP0"
+  ],
+  [
+    "agr√≠cola",
+    "AQ0CS0"
+  ],
+  [
+    "agr√≠colas",
+    "AQ0CP0"
+  ],
+  [
+    "agrio",
+    "AQ0MS0"
+  ],
+  [
+    "agrios",
+    "AQ0MP0"
+  ],
+  [
+    "aguda",
+    "AQ0FS0"
+  ],
+  [
+    "agudas",
+    "AQ0FP0"
+  ],
+  [
+    "agudo",
+    "AQ0MS0"
+  ],
+  [
+    "agudos",
+    "AQ0MP0"
+  ],
+  [
+    "aislada",
+    "AQ0FSP"
+  ],
+  [
+    "aisladas",
+    "AQ0FPP"
+  ],
+  [
+    "aislado",
+    "AQ0MSP"
+  ],
+  [
+    "aislados",
+    "AQ0MPP"
+  ],
+  [
+    "ajena",
+    "AQ0FS0"
+  ],
+  [
+    "ajenas",
+    "AQ0FP0"
+  ],
+  [
+    "ajeno",
+    "AQ0MS0"
+  ],
+  [
+    "ajenos",
+    "AQ0MP0"
+  ],
+  [
+    "alarmante",
+    "AQ0CS0"
+  ],
+  [
+    "alarmantes",
+    "AQ0CP0"
+  ],
+  [
+    "alcoh√≥lica",
+    "AQ0FS0"
+  ],
+  [
+    "alcoh√≥licas",
+    "AQ0FP0"
+  ],
+  [
+    "alcoh√≥lico",
+    "AQ0MS0"
+  ],
+  [
+    "alcoh√≥licos",
+    "AQ0MP0"
+  ],
+  [
+    "alegre",
+    "AQ0CS0"
+  ],
+  [
+    "alegres",
+    "AQ0CP0"
+  ],
+  [
+    "alejada",
+    "AQ0FSP"
+  ],
+  [
+    "alejadas",
+    "AQ0FPP"
+  ],
+  [
+    "alejado",
+    "AQ0MSP"
+  ],
+  [
+    "alejados",
+    "AQ0MPP"
+  ],
+  [
+    "alem√°n",
+    "AQ0MS0"
+  ],
+  [
+    "alemana",
+    "AQ0FS0"
+  ],
+  [
+    "alemanas",
+    "AQ0FP0"
+  ],
+  [
+    "alemanes",
+    "AQ0MP0"
+  ],
+  [
+    "algebraica",
+    "AQ0FS0"
+  ],
+  [
+    "algebraicas",
+    "AQ0FP0"
+  ],
+  [
+    "algebraico",
+    "AQ0MS0"
+  ],
+  [
+    "algebraicos",
+    "AQ0MP0"
+  ],
+  [
+    "algodonera",
+    "AQ0FS0"
+  ],
+  [
+    "algodoneras",
+    "AQ0FP0"
+  ],
+  [
+    "algodonero",
+    "AQ0MS0"
+  ],
+  [
+    "algodoneros",
+    "AQ0MP0"
+  ],
+  [
+    "alimentaria",
+    "AQ0FS0"
+  ],
+  [
+    "alimentarias",
+    "AQ0FP0"
+  ],
+  [
+    "alimentario",
+    "AQ0MS0"
+  ],
+  [
+    "alimentarios",
+    "AQ0MP0"
+  ],
+  [
+    "alpina",
+    "AQ0FS0"
+  ],
+  [
+    "alpinas",
+    "AQ0FP0"
+  ],
+  [
+    "alpino",
+    "AQ0MS0"
+  ],
+  [
+    "alpinos",
+    "AQ0MP0"
+  ],
+  [
+    "alta",
+    "AQ0FS0"
+  ],
+  [
+    "altas",
+    "AQ0FP0"
+  ],
+  [
+    "alternativa",
+    "AQ0FS0"
+  ],
+  [
+    "alternativas",
+    "AQ0FP0"
+  ],
+  [
+    "alternativo",
+    "AQ0MS0"
+  ],
+  [
+    "alternativos",
+    "AQ0MP0"
+  ],
+  [
+    "altiva",
+    "AQ0FS0"
+  ],
+  [
+    "altivas",
+    "AQ0FP0"
+  ],
+  [
+    "altivo",
+    "AQ0MS0"
+  ],
+  [
+    "altivos",
+    "AQ0MP0"
+  ],
+  [
+    "alto",
+    "AQ0MS0"
+  ],
+  [
+    "altos",
+    "AQ0MP0"
+  ],
+  [
+    "aluvial",
+    "AQ0CS0"
+  ],
+  [
+    "aluviales",
+    "AQ0CP0"
+  ],
+  [
+    "amable",
+    "AQ0CS0"
+  ],
+  [
+    "amables",
+    "AQ0CP0"
+  ],
+  [
+    "amarga",
+    "AQ0FS0"
+  ],
+  [
+    "amargas",
+    "AQ0FP0"
+  ],
+  [
+    "amargo",
+    "AQ0MS0"
+  ],
+  [
+    "amargos",
+    "AQ0MP0"
+  ],
+  [
+    "amarilla",
+    "AQ0FS0"
+  ],
+  [
+    "amarillas",
+    "AQ0FP0"
+  ],
+  [
+    "amarillo",
+    "AQ0MS0"
+  ],
+  [
+    "amarillos",
+    "AQ0MP0"
+  ],
+  [
+    "ambiciosa",
+    "AQ0FS0"
+  ],
+  [
+    "ambiciosas",
+    "AQ0FP0"
+  ],
+  [
+    "ambicioso",
+    "AQ0MS0"
+  ],
+  [
+    "ambiciosos",
+    "AQ0MP0"
+  ],
+  [
+    "ambiental",
+    "AQ0CS0"
+  ],
+  [
+    "ambientales",
+    "AQ0CP0"
+  ],
+  [
+    "ambigua",
+    "AQ0FS0"
+  ],
+  [
+    "ambiguas",
+    "AQ0FP0"
+  ],
+  [
+    "ambiguo",
+    "AQ0MS0"
+  ],
+  [
+    "ambiguos",
+    "AQ0MP0"
+  ],
+  [
+    "americana",
+    "AQ0FS0"
+  ],
+  [
+    "americanas",
+    "AQ0FP0"
+  ],
+  [
+    "americano",
+    "AQ0MS0"
+  ],
+  [
+    "americanos",
+    "AQ0MP0"
+  ],
+  [
+    "amiga",
+    "AQ0FS0"
+  ],
+  [
+    "amigas",
+    "AQ0FP0"
+  ],
+  [
+    "amigo",
+    "AQ0MS0"
+  ],
+  [
+    "amigos",
+    "AQ0MP0"
+  ],
+  [
+    "amistosa",
+    "AQ0FS0"
+  ],
+  [
+    "amistosas",
+    "AQ0FP0"
+  ],
+  [
+    "amistoso",
+    "AQ0MS0"
+  ],
+  [
+    "amistosos",
+    "AQ0MP0"
+  ],
+  [
+    "amorosa",
+    "AQ0FS0"
+  ],
+  [
+    "amorosas",
+    "AQ0FP0"
+  ],
+  [
+    "amoroso",
+    "AQ0MS0"
+  ],
+  [
+    "amorosos",
+    "AQ0MP0"
+  ],
+  [
+    "amplia",
+    "AQ0FS0"
+  ],
+  [
+    "amplias",
+    "AQ0FP0"
+  ],
+  [
+    "amplio",
+    "AQ0MS0"
+  ],
+  [
+    "amplios",
+    "AQ0MP0"
+  ],
+  [
+    "an√°loga",
+    "AQ0FS0"
+  ],
+  [
+    "an√°logas",
+    "AQ0FP0"
+  ],
+  [
+    "an√°logo",
+    "AQ0MS0"
+  ],
+  [
+    "an√°logos",
+    "AQ0MP0"
+  ],
+  [
+    "ancha",
+    "AQ0FS0"
+  ],
+  [
+    "anchas",
+    "AQ0FP0"
+  ],
+  [
+    "ancho",
+    "AQ0MS0"
+  ],
+  [
+    "anchos",
+    "AQ0MP0"
+  ],
+  [
+    "andaluces",
+    "AQ0MP0"
+  ],
+  [
+    "andaluz",
+    "AQ0MS0"
+  ],
+  [
+    "andaluza",
+    "AQ0FS0"
+  ],
+  [
+    "andaluzas",
+    "AQ0FP0"
+  ],
+  [
+    "andorrana",
+    "AQ0FS0"
+  ],
+  [
+    "andorranas",
+    "AQ0FP0"
+  ],
+  [
+    "andorrano",
+    "AQ0MS0"
+  ],
+  [
+    "andorranos",
+    "AQ0MP0"
+  ],
+  [
+    "angustiosa",
+    "AQ0FS0"
+  ],
+  [
+    "angustiosas",
+    "AQ0FP0"
+  ],
+  [
+    "angustioso",
+    "AQ0MS0"
+  ],
+  [
+    "angustiosos",
+    "AQ0MP0"
+  ],
+  [
+    "an√°mala",
+    "AQ0FS0"
+  ],
+  [
+    "an√°malas",
+    "AQ0FP0"
+  ],
+  [
+    "an√°malo",
+    "AQ0MS0"
+  ],
+  [
+    "an√°malos",
+    "AQ0MP0"
+  ],
+  [
+    "an√°nima",
+    "AQ0FS0"
+  ],
+  [
+    "an√°nimas",
+    "AQ0FP0"
+  ],
+  [
+    "an√°nimo",
+    "AQ0MS0"
+  ],
+  [
+    "an√°nimos",
+    "AQ0MP0"
+  ],
+  [
+    "anormal",
+    "AQ0CS0"
+  ],
+  [
+    "anormales",
+    "AQ0CP0"
+  ],
+  [
+    "ansiosa",
+    "AQ0FS0"
+  ],
+  [
+    "ansiosas",
+    "AQ0FP0"
+  ],
+  [
+    "ansioso",
+    "AQ0MS0"
+  ],
+  [
+    "ansiosos",
+    "AQ0MP0"
+  ],
+  [
+    "ant√°rtica",
+    "AQ0FS0"
+  ],
+  [
+    "ant√°rticas",
+    "AQ0FP0"
+  ],
+  [
+    "ant√°rtico",
+    "AQ0MS0"
+  ],
+  [
+    "ant√°rticos",
+    "AQ0MP0"
+  ],
+  [
+    "antepen√∫ltima",
+    "AO0FS0"
+  ],
+  [
+    "antepen√∫ltimas",
+    "AO0FP0"
+  ],
+  [
+    "antepen√∫ltimo",
+    "AO0MS0"
+  ],
+  [
+    "antepen√∫ltimos",
+    "AO0MP0"
+  ],
+  [
+    "anterior",
+    "AQ0CS0"
+  ],
+  [
+    "anteriores",
+    "AQ0CP0"
+  ],
+  [
+    "antigua",
+    "AQ0FS0"
+  ],
+  [
+    "antiguas",
+    "AQ0FP0"
+  ],
+  [
+    "antiguo",
+    "AQ0MS0"
+  ],
+  [
+    "antiguos",
+    "AQ0MP0"
+  ],
+  [
+    "anual",
+    "AQ0CS0"
+  ],
+  [
+    "anuales",
+    "AQ0CP0"
+  ],
+  [
+    "apacible",
+    "AQ0CS0"
+  ],
+  [
+    "apacibles",
+    "AQ0CP0"
+  ],
+  [
+    "aparente",
+    "AQ0CS0"
+  ],
+  [
+    "aparentes",
+    "AQ0CP0"
+  ],
+  [
+    "apasionante",
+    "AQ0CS0"
+  ],
+  [
+    "apasionantes",
+    "AQ0CP0"
+  ],
+  [
+    "aplicable",
+    "AQ0CS0"
+  ],
+  [
+    "aplicables",
+    "AQ0CP0"
+  ],
+  [
+    "aplicada",
+    "AQ0FSP"
+  ],
+  [
+    "aplicadas",
+    "AQ0FPP"
+  ],
+  [
+    "aplicado",
+    "AQ0MSP"
+  ],
+  [
+    "aplicados",
+    "AQ0MPP"
+  ],
+  [
+    "apropiada",
+    "AQ0FSP"
+  ],
+  [
+    "apropiadas",
+    "AQ0FPP"
+  ],
+  [
+    "apropiado",
+    "AQ0MSP"
+  ],
+  [
+    "apropiados",
+    "AQ0MPP"
+  ],
+  [
+    "aproximada",
+    "AQ0FSP"
+  ],
+  [
+    "aproximadas",
+    "AQ0FPP"
+  ],
+  [
+    "aproximado",
+    "AQ0MSP"
+  ],
+  [
+    "aproximados",
+    "AQ0MPP"
+  ],
+  [
+    "apuesta",
+    "AQ0FS0"
+  ],
+  [
+    "apuestas",
+    "AQ0FP0"
+  ],
+  [
+    "apuesto",
+    "AQ0MS0"
+  ],
+  [
+    "apuestos",
+    "AQ0MP0"
+  ],
+  [
+    "√°rabe",
+    "AQ0CS0"
+  ],
+  [
+    "√°rabes",
+    "AQ0CP0"
+  ],
+  [
+    "ar√°biga",
+    "AQ0FS0"
+  ],
+  [
+    "ar√°bigas",
+    "AQ0FP0"
+  ],
+  [
+    "ar√°bigo",
+    "AQ0MS0"
+  ],
+  [
+    "ar√°bigos",
+    "AQ0MP0"
+  ],
+  [
+    "arb√≥rea",
+    "AQ0FS0"
+  ],
+  [
+    "arb√≥reas",
+    "AQ0FP0"
+  ],
+  [
+    "arb√≥reo",
+    "AQ0MS0"
+  ],
+  [
+    "arb√≥reos",
+    "AQ0MP0"
+  ],
+  [
+    "arcaica",
+    "AQ0FS0"
+  ],
+  [
+    "arcaicas",
+    "AQ0FP0"
+  ],
+  [
+    "arcaico",
+    "AQ0MS0"
+  ],
+  [
+    "arcaicos",
+    "AQ0MP0"
+  ],
+  [
+    "ardiente",
+    "AQ0CS0"
+  ],
+  [
+    "ardientes",
+    "AQ0CP0"
+  ],
+  [
+    "arenosa",
+    "AQ0FS0"
+  ],
+  [
+    "arenosas",
+    "AQ0FP0"
+  ],
+  [
+    "arenoso",
+    "AQ0MS0"
+  ],
+  [
+    "arenosos",
+    "AQ0MP0"
+  ],
+  [
+    "argentina",
+    "AQ0FS0"
+  ],
+  [
+    "argentinas",
+    "AQ0FP0"
+  ],
+  [
+    "argentino",
+    "AQ0MS0"
+  ],
+  [
+    "argentinos",
+    "AQ0MP0"
+  ],
+  [
+    "√°rida",
+    "AQ0FS0"
+  ],
+  [
+    "√°ridas",
+    "AQ0FP0"
+  ],
+  [
+    "√°rido",
+    "AQ0MS0"
+  ],
+  [
+    "√°ridos",
+    "AQ0MP0"
+  ],
+  [
+    "arisca",
+    "AQ0FS0"
+  ],
+  [
+    "ariscas",
+    "AQ0FP0"
+  ],
+  [
+    "arisco",
+    "AQ0MS0"
+  ],
+  [
+    "ariscos",
+    "AQ0MP0"
+  ],
+  [
+    "aritm√©tica",
+    "AQ0FS0"
+  ],
+  [
+    "aritm√©ticas",
+    "AQ0FP0"
+  ],
+  [
+    "aritm√©tico",
+    "AQ0MS0"
+  ],
+  [
+    "aritm√©ticos",
+    "AQ0MP0"
+  ],
+  [
+    "arqueol√≥gica",
+    "AQ0FS0"
+  ],
+  [
+    "arqueol√≥gicas",
+    "AQ0FP0"
+  ],
+  [
+    "arqueol√≥gico",
+    "AQ0MS0"
+  ],
+  [
+    "arqueol√≥gicos",
+    "AQ0MP0"
+  ],
+  [
+    "artesanal",
+    "AQ0CS0"
+  ],
+  [
+    "artesanales",
+    "AQ0CP0"
+  ],
+  [
+    "√°rtica",
+    "AQ0FS0"
+  ],
+  [
+    "√°rticas",
+    "AQ0FP0"
+  ],
+  [
+    "√°rtico",
+    "AQ0MS0"
+  ],
+  [
+    "√°rticos",
+    "AQ0MP0"
+  ],
+  [
+    "artificial",
+    "AQ0CS0"
+  ],
+  [
+    "artificiales",
+    "AQ0CP0"
+  ],
+  [
+    "art√≠stica",
+    "AQ0FS0"
+  ],
+  [
+    "art√≠sticas",
+    "AQ0FP0"
+  ],
+  [
+    "art√≠stico",
+    "AQ0MS0"
+  ],
+  [
+    "art√≠sticos",
+    "AQ0MP0"
+  ],
+  [
+    "ascendente",
+    "AQ0CS0"
+  ],
+  [
+    "ascendentes",
+    "AQ0CP0"
+  ],
+  [
+    "asombrosa",
+    "AQ0FS0"
+  ],
+  [
+    "asombrosas",
+    "AQ0FP0"
+  ],
+  [
+    "asombroso",
+    "AQ0MS0"
+  ],
+  [
+    "asombrosos",
+    "AQ0MP0"
+  ],
+  [
+    "√°spera",
+    "AQ0FS0"
+  ],
+  [
+    "√°speras",
+    "AQ0FP0"
+  ],
+  [
+    "√°spero",
+    "AQ0MS0"
+  ],
+  [
+    "√°speros",
+    "AQ0MP0"
+  ],
+  [
+    "astuta",
+    "AQ0FS0"
+  ],
+  [
+    "astutas",
+    "AQ0FP0"
+  ],
+  [
+    "astuto",
+    "AQ0MS0"
+  ],
+  [
+    "astutos",
+    "AQ0MP0"
+  ],
+  [
+    "atenta",
+    "AQ0FS0"
+  ],
+  [
+    "atentas",
+    "AQ0FP0"
+  ],
+  [
+    "atento",
+    "AQ0MS0"
+  ],
+  [
+    "atentos",
+    "AQ0MP0"
+  ],
+  [
+    "atl√°ntica",
+    "AQ0FS0"
+  ],
+  [
+    "atl√°nticas",
+    "AQ0FP0"
+  ],
+  [
+    "atl√°ntico",
+    "AQ0MS0"
+  ],
+  [
+    "atl√°nticos",
+    "AQ0MP0"
+  ],
+  [
+    "at√≥mica",
+    "AQ0FS0"
+  ],
+  [
+    "at√≥micas",
+    "AQ0FP0"
+  ],
+  [
+    "at√≥mico",
+    "AQ0MS0"
+  ],
+  [
+    "at√≥micos",
+    "AQ0MP0"
+  ],
+  [
+    "√°tona",
+    "AQ0FS0"
+  ],
+  [
+    "√°tonas",
+    "AQ0FP0"
+  ],
+  [
+    "at√≥nita",
+    "AQ0FS0"
+  ],
+  [
+    "at√≥nitas",
+    "AQ0FP0"
+  ],
+  [
+    "at√≥nito",
+    "AQ0MS0"
+  ],
+  [
+    "at√≥nitos",
+    "AQ0MP0"
+  ],
+  [
+    "√°tono",
+    "AQ0MS0"
+  ],
+  [
+    "√°tonos",
+    "AQ0MP0"
+  ],
+  [
+    "atontada",
+    "AQ0FSP"
+  ],
+  [
+    "atontadas",
+    "AQ0FPP"
+  ],
+  [
+    "atontado",
+    "AQ0MSP"
+  ],
+  [
+    "atontados",
+    "AQ0MPP"
+  ],
+  [
+    "atractiva",
+    "AQ0FS0"
+  ],
+  [
+    "atractivas",
+    "AQ0FP0"
+  ],
+  [
+    "atractivo",
+    "AQ0MS0"
+  ],
+  [
+    "atractivos",
+    "AQ0MP0"
+  ],
+  [
+    "atribuible",
+    "AQ0CS0"
+  ],
+  [
+    "atribuibles",
+    "AQ0CP0"
+  ],
+  [
+    "atroces",
+    "AQ0CP0"
+  ],
+  [
+    "atroz",
+    "AQ0CS0"
+  ],
+  [
+    "audaces",
+    "AQ0CP0"
+  ],
+  [
+    "audaz",
+    "AQ0CS0"
+  ],
+  [
+    "ausente",
+    "AQ0CS0"
+  ],
+  [
+    "ausentes",
+    "AQ0CP0"
+  ],
+  [
+    "austral",
+    "AQ0CS0"
+  ],
+  [
+    "australes",
+    "AQ0CP0"
+  ],
+  [
+    "aut√©ntica",
+    "AQ0FS0"
+  ],
+  [
+    "aut√©nticas",
+    "AQ0FP0"
+  ],
+  [
+    "aut√©ntico",
+    "AQ0MS0"
+  ],
+  [
+    "aut√©nticos",
+    "AQ0MP0"
+  ],
+  [
+    "aut√≥ctona",
+    "AQ0FS0"
+  ],
+  [
+    "aut√≥ctonas",
+    "AQ0FP0"
+  ],
+  [
+    "aut√≥ctono",
+    "AQ0MS0"
+  ],
+  [
+    "aut√≥ctonos",
+    "AQ0MP0"
+  ],
+  [
+    "autom√°tica",
+    "AQ0FS0"
+  ],
+  [
+    "autom√°ticas",
+    "AQ0FP0"
+  ],
+  [
+    "autom√°tico",
+    "AQ0MS0"
+  ],
+  [
+    "autom√°ticos",
+    "AQ0MP0"
+  ],
+  [
+    "aut√≥noma",
+    "AQ0FS0"
+  ],
+  [
+    "aut√≥nomas",
+    "AQ0FP0"
+  ],
+  [
+    "auton√≥mica",
+    "AQ0FS0"
+  ],
+  [
+    "auton√≥micas",
+    "AQ0FP0"
+  ],
+  [
+    "auton√≥mico",
+    "AQ0MS0"
+  ],
+  [
+    "auton√≥micos",
+    "AQ0MP0"
+  ],
+  [
+    "aut√≥nomo",
+    "AQ0MS0"
+  ],
+  [
+    "aut√≥nomos",
+    "AQ0MP0"
+  ],
+  [
+    "auxiliar",
+    "AQ0CS0"
+  ],
+  [
+    "auxiliares",
+    "AQ0CP0"
+  ],
+  [
+    "azul",
+    "AQ0CS0"
+  ],
+  [
+    "azules",
+    "AQ0CP0"
+  ]
 ]
