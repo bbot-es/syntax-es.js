@@ -1,3 +1,10 @@
+## 2.0.1 — 03-12-2026
+
+- Metadatos de npm orientados a descubrir el paquete: descripción en inglés y
+  castellano, y términos de búsqueda para español, corrección, gramática y PLN.
+- Guía de contribución disponible en el repositorio público.
+- Sin cambios en la API ni en el análisis lingüístico.
+
 ## 2.0.0 — 18-11-2026
 
 - Primera edición estable de la nueva API independiente.

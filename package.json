@@ -1,8 +1,8 @@
 {
   "name": "syntax-es.js",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": false,
-  "description": "Numerales, corrección ortográfica, morfología, sintaxis parcial y relaciones léxicas del castellano",
+  "description": "Spanish NLP toolkit for spell checking, morphology, syntax, numerals and lexical relations.",
   "author": "Ricardo Benitez",
   "license": "(MIT AND CC-BY-3.0 AND LGPL-2.1-only)",
   "main": "index.js",
@@ -50,12 +50,22 @@
     "url": "https://gitlab.com/team-party/syntax-es.js/-/issues"
   },
   "keywords": [
-    "castellano",
+    "spanish",
+    "espanol",
     "español",
+    "castellano",
     "nlp",
-    "morfología",
+    "natural-language-processing",
+    "linguistics",
+    "morphology",
+    "morfologia",
+    "syntax",
     "sintaxis",
+    "grammar",
+    "gramatica",
+    "spellcheck",
     "corrector",
+    "numerals",
     "numerales"
   ],
   "publishConfig": {

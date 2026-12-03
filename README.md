@@ -14,7 +14,7 @@ estructurada que tu aplicación puede consultar y explicar.
 [Corrector](#corrector-ortográfico) · [Numeral](#numeral-cantidades-por-frase) ·
 [Publicación en npm](PUBLICACION.md) · [Criterios y límites](CRITERIOS.md) · [Contribuir](CONTRIBUTING.md)
 
-> **Estado del proyecto.** `2.0.0` es la edición estable. Instálala con
+> **Estado del proyecto.** `2.0.1` es la edición estable. Instálala con
 > `npm install syntax-es.js`. Incluye la API completa, el corrector castellano
 > y el módulo ligero de numerales. Antes de cambiar reglas o recursos, consulta
 > [CONTRIBUTING.md](CONTRIBUTING.md) y [CRITERIOS.md](CRITERIOS.md).
