@@ -19,6 +19,11 @@ estructurada que tu aplicación puede consultar y explicar.
 > y el módulo ligero de numerales. Antes de cambiar reglas o recursos, consulta
 > [CONTRIBUTING.md](CONTRIBUTING.md) y [CRITERIOS.md](CRITERIOS.md).
 
+> **Proyecto comunitario.** Syntax-es.js es una herramienta local y abierta,
+> sin servicio remoto ni dependencia de BitBot. Buscamos sobre todo frases de
+> prueba, contraejemplos, correcciones documentadas y mejoras atribuibles de los
+> recursos lingüísticos.
+
 ## Qué puedes hacer
 
 | Necesitas… | Puedes consultar… |
