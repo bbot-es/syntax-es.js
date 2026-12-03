@@ -44,7 +44,7 @@ completo de valencias. Las tablas incluidas son una elaboración inicial y revis
 6. Confirmaciones y contexto son datos aportados por el llamador. Un nombre coincidente
    en el catálogo o una frase gramatical no autoriza reservar, cobrar ni anular.
 
-## Lo pendiente antes de una publicación pública
+## Trabajo pendiente para próximas publicaciones
 
 - Corpus independiente con orden libre, coordinación, subordinación, negación,
   correferencia, elipsis, construcciones pronominales y mensajes reales anonimizados
@@ -52,8 +52,8 @@ completo de valencias. Las tablas incluidas son una elaboración inicial y revis
 - Revisar variantes de valencia y distinguir argumentos de adjuntos con más evidencia.
 - Revisar y ampliar el léxico nominal MCR y sus flexiones conservando procedencia y licencia. No incorporar el tesauro
   completo como si los sinónimos fueran intercambiables en cualquier contexto.
-- Evaluar la API 1.0.5 frente a la nueva: hay cambios incompatibles. Mantener el paquete
-  privado hasta decidir la versión pública y preparar instrucciones de migración.
+- Evaluar la compatibilidad de la API 1.0.5 frente a la nueva y preparar
+  instrucciones de migración cuando corresponda.
 - Revisar contenido de `npm pack`, licencia, autoría y metadatos. Publicar solo el
   paquete lingüístico y ejemplos ficticios, nunca ficheros de empresas o secretos.
 

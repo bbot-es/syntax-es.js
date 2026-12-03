@@ -12,11 +12,12 @@ estructurada que tu aplicación puede consultar y explicar.
 [Primer análisis](#primer-análisis) · [API](#uso) ·
 [Sinónimos propios](#ampliar-el-tesauro-al-llamar-sinonimosextensiones) ·
 [Corrector](#corrector-ortográfico) · [Numeral](#numeral-cantidades-por-frase) ·
-[Publicación en npm](PUBLICACION.md) · [Criterios y límites](CRITERIOS.md)
+[Publicación en npm](PUBLICACION.md) · [Criterios y límites](CRITERIOS.md) · [Contribuir](CONTRIBUTING.md)
 
 > **Estado del proyecto.** `2.0.0` es la edición estable. Instálala con
 > `npm install syntax-es.js`. Incluye la API completa, el corrector castellano
-> y el módulo ligero de numerales.
+> y el módulo ligero de numerales. Antes de cambiar reglas o recursos, consulta
+> [CONTRIBUTING.md](CONTRIBUTING.md) y [CRITERIOS.md](CRITERIOS.md).
 
 ## Qué puedes hacer
 
