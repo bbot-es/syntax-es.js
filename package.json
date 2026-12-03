@@ -43,11 +43,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://gitlab.com/team-party/syntax-es.js.git"
+    "url": "git+https://github.com/bbot-es/syntax-es.js.git"
   },
-  "homepage": "https://gitlab.com/team-party/syntax-es.js#readme",
+  "homepage": "https://github.com/bbot-es/syntax-es.js#readme",
   "bugs": {
-    "url": "https://gitlab.com/team-party/syntax-es.js/-/issues"
+    "url": "https://github.com/bbot-es/syntax-es.js/issues"
   },
   "keywords": [
     "spanish",
