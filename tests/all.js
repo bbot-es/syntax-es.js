@@ -11,3 +11,6 @@ require('./semantica-empresa.js');
 require('./ampliacion-tesauro.js');
 require('./corrector.js');
 require('./numeral.js');
+
+require('./interjecciones.cjs');
+require('./objetos-homografos.cjs');
