@@ -14,3 +14,4 @@ require('./numeral.js');
 
 require('./interjecciones.cjs');
 require('./objetos-homografos.cjs');
+require('./posesivos-predicativos.cjs');
