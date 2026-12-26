@@ -1,11 +1,11 @@
-## Sin publicar — issues #1 y #2
+## 2.0.2 — 26-12-2026 (preparada para publicación)
 
 - Interjecciones iniciales ante un predicado: conservar el saludo como evidencia
   discursiva y no usar su lectura nominal como sujeto simultáneo (#1).
 - Imperativo con enclítico inmediatamente seguido de un grupo nominal final:
   no contar la lectura verbal homógrafa del objeto como otra orden (#2).
 - Conservar lecturas morfológicas, posiciones, negación y delimitadores;
-  añadir regresiones positivas y contraejemplos. Sin cambios de versión npm.
+  añadir regresiones positivas y contraejemplos.
 
 ## 2.0.1 — 03-12-2026
 

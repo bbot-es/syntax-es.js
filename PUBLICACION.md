@@ -1,6 +1,6 @@
 # De Syntax.es a su próxima versión en npm
 
-**Guía de recuperación, preparación y publicación** · Revisada el 18/11/2026
+**Guía de recuperación, preparación y publicación** · Actualizada el 26/12/2026
 
 [Volver al README](README.md) · [Cambios del laboratorio](CHANGELOG.md) ·
 [Criterios lingüísticos](CRITERIOS.md)
@@ -10,6 +10,26 @@ está identificado, el código se conserva en el proyecto privado de GitLab y la
 primera candidata con las mejoras se publicó en npm el 18/11/2026. Tras validarla,
 `2.0.0` se publicó como edición estable ese mismo día. Ricardo confirmó la cuenta
 `softman65` y activó 2FA para aprobar las publicaciones.
+
+## Entrega 2.0.2: flujo vigente
+
+El repositorio oficial actual es https://github.com/bbot-es/syntax-es.js.
+Las correcciones de las issues #1 y #2 se revisan en el PR #3. La versión
+2.0.2 corrige análisis sintáctico sin cambiar las responsabilidades del consumidor.
+
+Orden de entrega: reproducir el fallo, rama con regresiones, probar el paquete
+con el consumidor, revisar e integrar el PR, etiquetar la revisión y publicar
+ese paquete en npm. Después se actualiza el consumidor a la versión exacta.
+Nunca se corrige una instalación publicada como sustituto de este recorrido.
+
+La validación de integración utiliza Alma con empresas temporales y sus roles,
+el traductor Cofredata real y persistencia aislada. No envía mensajes a clientes.
+Los verbos que una aplicación asocia a sus comandos pertenecen a sus definiciones,
+no al paquete syntax-es.js.
+
+Los apartados siguientes conservan el historial de recuperación de noviembre;
+sus versiones, repositorios y sesiones describen aquella publicación, no el
+estado actual. Antes de publicar se consulta el registro y se verifica la sesión.
 
 ## 1. Punto de partida comprobado
 
