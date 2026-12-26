@@ -663,3 +663,13 @@ aplicación y del catálogo.
 
 En Alma, `quantities.js` conserva sólo la validación comercial y delega la lengua
 en esta entrada mediante `process.app.u.rqu()`. No se llama a Groq.
+
+### Correcciones en desarrollo: saludos y objetos nominales
+
+Las correcciones de [#1](https://github.com/bbot-es/syntax-es.js/issues/1) y
+[#2](https://github.com/bbot-es/syntax-es.js/issues/2) conservan las lecturas
+morfológicas mientras evitan advertencias espurias en «Hola necesito cambiar de
+idioma» y «proporcióname ayuda». El saludo inicial se expone en
+`resultado().sintaxis.clausulas[i].interjecciones`, con texto y posiciones.
+Consultar los límites en CRITERIOS.md. Son cambios pendientes de publicación;
+no implican que la versión npm instalada los contenga.

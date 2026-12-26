@@ -189,3 +189,25 @@ No se muta la entrada, no se escriben ficheros y no se contamina el tesauro com�
 Se conservan las entradas repetidas como grupos separados, sin escoger un sentido.
 No se deduce la relación inversa ni la transitiva. Negación, sintaxis e intención
 permanecen intactas. El adaptador empresarial previo sigue siendo opcional y separado.
+
+## Saludos y objetos homógrafos (issues #1 y #2)
+
+Una interjección reconocida al inicio, seguida de un predicado, se registra en
+`clausula.interjecciones` con su posición. Su posible lectura nominal no se usa
+simultáneamente como sujeto. Un determinante («el hola») mantiene la construcción
+nominal; no se descarta una palabra desconocida por parecer un saludo.
+
+En una misma cláusula, un imperativo con enclítico seguido inmediatamente de un
+grupo nominal que llega al final permite proponer ese grupo como objeto nominal
+sin contar su homógrafo verbal como una segunda orden («dame trabajo»). Se conservan
+las alternativas morfológicas; esta regla no basta para decidir CD/CI ni autoriza
+ninguna operación. No atraviesa puntuación o coordinación, ni absorbe un segundo
+predicado con complemento propio. Las construcciones fuera de ese patrón conservan
+sus dudas: no se desactiva globalmente `varios_verbos_finitos`.
+
+La cobertura es deliberadamente parcial. No se resuelven por esta regla todas las
+peticiones sin enclítico, objetos con adjuntos, elipsis o dos órdenes yuxtapuestas
+sin puntuación. Las regresiones prueban estos límites, no precisión universal.
+
+Seguimiento: https://github.com/bbot-es/syntax-es.js/issues/1 y
+https://github.com/bbot-es/syntax-es.js/issues/2.
