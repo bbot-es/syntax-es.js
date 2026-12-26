@@ -46,6 +46,13 @@ completo de valencias. Las tablas incluidas son una elaboración inicial y revis
 
 ## Trabajo pendiente para próximas publicaciones
 
+La corrección de #4 selecciona posesivos tónicos inmediatamente después de una
+cópula o del verbo «tener» (tabla `funciones.posesivosPredicativos`), sin cruzar
+puntuación. Evita inventar una oración con «miar» en «lo que tengas mío».
+Conserva las lecturas morfológicas y los usos verbales independientes («yo mío»).
+No resuelve de forma general todos los predicativos ni la coordinación; la
+aplicación consumidora sigue siendo responsable de interpretar las intenciones.
+
 - Corpus independiente con orden libre, coordinación, subordinación, negación,
   correferencia, elipsis, construcciones pronominales y mensajes reales anonimizados
   solo si se autorizan. Medir aciertos y errores por función, no solo pasar tests.
